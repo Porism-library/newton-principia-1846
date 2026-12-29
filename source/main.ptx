@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Isaac Newton, Newton's Principia: The Mathematical Principles of Natural Philosophy, New York, Daniel Adee, 1846. -->
+<!-- Catalog record: books/newton-principia-1846.yml.  Scan: internet-archive newtonspmathema00newtrich. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-newton-principia-1846">
+        <title>Newton's Principia: The Mathematical Principles of Natural Philosophy</title>
+        <subtitle>Translated by Andrew Motte; with a life of the author by N. W. Chittenden</subtitle>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Dedication, printed pages iii-iv -->
+            <xi:include href="entries/dedication.ptx"/>
+            <!-- Original: Introduction to the American edition, printed pages v-vii -->
+            <xi:include href="entries/introduction.ptx"/>
+            <!-- Original: Life of Sir Isaac Newton, printed pages 9-61 -->
+            <xi:include href="entries/life.ptx"/>
+            <!-- Original: The author's preface, printed pages lxvii-lxix -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Book I. Of the motion of bodies -->
+        <part xml:id="part-1">
+            <title>Book I. Of the motion of bodies</title>
+            <!-- Original: Definitions, printed pages 73-82 -->
+            <xi:include href="entries/ch1.ptx"/>
+            <!-- Original: Axioms, or laws of motion, printed pages 83-94 -->
+            <xi:include href="entries/ch2.ptx"/>
+            <!-- Original: I. Of the method of first and last ratios of quantities, by the help whereof we demonstrate the propositions that follow, printed pages 95-103 -->
+            <xi:include href="entries/ch3.ptx"/>
+            <!-- Original: II. Of the invention of centripetal forces, printed pages 103-116 -->
+            <xi:include href="entries/ch4.ptx"/>
+            <!-- Original: III. Of the motion of bodies in eccentric conic sections, printed pages 116-125 -->
+            <xi:include href="entries/ch5.ptx"/>
+            <!-- Original: IV. Of the finding of elliptic, parabolic, and hyperbolic orbits, from the focus given, printed pages 125-131 -->
+            <xi:include href="entries/ch6.ptx"/>
+            <!-- Original: V. How the orbits are to be found when neither focus is given, printed pages 131-153 -->
+            <xi:include href="entries/ch7.ptx"/>
+            <!-- Original: VI. How the motions are to be found in given orbits, printed pages 153-159 -->
+            <xi:include href="entries/ch8.ptx"/>
+            <!-- Original: VII. Concerning the rectilinear ascent and descent of bodies, printed pages 159-167 -->
+            <xi:include href="entries/ch9.ptx"/>
+            <!-- Original: VIII. Of the invention of orbits wherein bodies will revolve, being acted upon by any sort of centripetal force, printed pages 168-172 -->
+            <xi:include href="entries/ch10.ptx"/>
+            <!-- Original: IX. Of the motion of bodies in moveable orbits; and of the motion of the apsides, printed pages 172-182 -->
+            <xi:include href="entries/ch11.ptx"/>
+            <!-- Original: X. Of the motion of bodies in given superficies; and of the reciprocal motion of funependulous bodies, printed pages 182-194 -->
+            <xi:include href="entries/ch12.ptx"/>
+            <!-- Original: XI. Of the motions of bodies tending to each other with centripetal forces, printed pages 194-218 -->
+            <xi:include href="entries/ch13.ptx"/>
+            <!-- Original: XII. Of the attractive forces of spherical bodies, printed pages 218-233 -->
+            <xi:include href="entries/ch14.ptx"/>
+            <!-- Original: XIII. Of the attractive forces of bodies which are not of a spherical figure, printed pages 233-243 -->
+            <xi:include href="entries/ch15.ptx"/>
+            <!-- Original: XIV. Of the motion of very small bodies when agitated by centripetal forces tending to the several parts of any very great body, printed pages 243-248 -->
+            <xi:include href="entries/ch16.ptx"/>
+        </part>
+        <!-- Original: II. Book II. Of the motion of bodies -->
+        <part xml:id="part-2">
+            <title>Book II. Of the motion of bodies</title>
+            <!-- Original: I. Of the motion of bodies that are resisted in the ratio of the velocity, printed pages 251-258 -->
+            <xi:include href="entries/ch17.ptx"/>
+            <!-- Original: II. Of the motion of bodies that are resisted in the duplicate ratio of their velocities, printed pages 258-278 -->
+            <xi:include href="entries/ch18.ptx"/>
+            <!-- Original: III. Of the motions of bodies which are resisted partly in the ratio of the velocities, and partly in the duplicate of the same ratio, printed pages 279-286 -->
+            <xi:include href="entries/ch19.ptx"/>
+            <!-- Original: IV. Of the circular motion of bodies in resisting mediums, printed pages 287-292 -->
+            <xi:include href="entries/ch20.ptx"/>
+            <!-- Original: V. Of the density and compression of fluids; and of hydrostatics, printed pages 293-303 -->
+            <xi:include href="entries/ch21.ptx"/>
+            <!-- Original: VI. Of the motion and resistance of funependulous bodies, printed pages 303-322 -->
+            <xi:include href="entries/ch22.ptx"/>
+            <!-- Original: VII. Of the motion of fluids, and the resistance made to projected bodies, printed pages 323-356 -->
+            <xi:include href="entries/ch23.ptx"/>
+            <!-- Original: VIII. Of motion propagated through fluids, printed pages 356-370 -->
+            <xi:include href="entries/ch24.ptx"/>
+            <!-- Original: IX. Of the circular motion of fluids, printed pages 370-379 -->
+            <xi:include href="entries/ch25.ptx"/>
+        </part>
+        <!-- Original: III. Book III -->
+        <part xml:id="part-3">
+            <title>Book III</title>
+            <!-- Original: Introduction to Book III, printed pages 383 -->
+            <xi:include href="entries/ch26.ptx"/>
+            <!-- Original: Rules of reasoning in philosophy, printed pages 384-385 -->
+            <xi:include href="entries/ch27.ptx"/>
+            <!-- Original: Phaenomena, or appearances, printed pages 386-389 -->
+            <xi:include href="entries/ch28.ptx"/>
+            <!-- Original: Propositions (I-XXXIII), printed pages 390-437 -->
+            <xi:include href="entries/ch29.ptx"/>
+            <!-- Original: Of the motion of the moon's nodes, printed pages 437-440 -->
+            <xi:include href="entries/ch30.ptx"/>
+            <!-- Original: Propositions (XXXIV-XLII), printed pages 440-503 -->
+            <xi:include href="entries/ch31.ptx"/>
+            <!-- Original: General scholium, printed pages 503-507 -->
+            <xi:include href="entries/ch32.ptx"/>
+        </part>
+        <!-- Original: The system of the world -->
+        <part xml:id="part-4">
+            <title>The system of the world</title>
+            <!-- Original: The system of the world, printed pages 511-572 -->
+            <xi:include href="entries/ch33.ptx"/>
+        </part>
+
+        <backmatter>
+            <!-- Original: Contents of the system of the world, printed pages 573-574 -->
+            <xi:include href="entries/appendix-a.ptx"/>
+            <!-- Original: Index to the Principia, printed pages 575-581 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
