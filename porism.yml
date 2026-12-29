@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: newton-principia-1846
+scan: {provider: internet-archive, provider_id: "newtonspmathema00newtrich", sha256: 07ff23e18f431ec812a6c954ce57c3ec1e92dbc2ea01e16f228eb22ba97de370}
