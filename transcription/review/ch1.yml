@@ -1,0 +1,22 @@
+entry: ch1
+decisions:
+  - pdf_page: 79
+    where: "Definition II, statement: 'the measure of the same, arising'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "Zoomed at 300 dpi, the mark after 'same' is a dot with no tail. The whole statement line is faintly inked: 'of' reads 'ef' twice, so a comma's tail failing to ink is the likely cause. A full stop in mid-sentence before lowercase 'arising' makes no sense, and Definitions I and VII print 'the same, arising/proportional'. The comma is kept, and a comment now records what the page shows. This does not change the sense, so it is no question and no correction."
+  - pdf_page: 84
+    where: "Scholium, III (Place): 'their superfices, by reason of'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'superfices'
+    corrected: 'superficies'
+    prints: '"superfices"'
+    means: '"superficies"'
+    note: "The zoom clearly shows 'superfices', a misspelling of 'superficies' (surfaces); no other reading works. The old 'As printed' comment is replaced by <!-- CORRECTED 1 -->."
+summary: "The reviewer's only finding (a dot after 'same' in Definition II) shows a comma whose tail did not ink on a faint line. The comma is kept, with a comment saying what the page shows. The misspelling 'superfices' (PDF 84) from the notes is sent for correction. The missing comma in Definition VI ('the same proportional') is missing punctuation, not a slip, and stays as printed with its comment. All three proposed book-wide rules are sound (definition with statement only, commentary after it; unnumbered Scholium as a remark titled 'Scholium'; Latin phrases as foreign xml:lang='la'). They have been added to conventions.md under 'Structure and markup'."
