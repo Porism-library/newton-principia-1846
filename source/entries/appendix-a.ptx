@@ -1,7 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="appendix-a" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Contents of the system of the world</title>
+    <title>Contents of the System of the World</title>
+    <!-- page 573 (PDF 579) -->
+    <!-- The original sets each item with a dot leader to its page number in the right margin.
+         The page numbers are pages of The System of the World (ch33). -->
     <p>
-        Not yet transcribed (printed pages 573-574).
+        <ul marker="">
+            <li>That the matter of the heavens is fluid, 511<!-- XREF: ch33, page 511 (PDF 517), the passage this item names --></li>
+            <li>The principle of circular motion in free spaces, 512<!-- XREF: ch33, page 512 (PDF 518), the passage this item names --></li>
+            <li>The effects of centripetal forces, 512<!-- XREF: ch33, page 512 (PDF 518), the passage this item names --></li>
+            <li>The certainty of the argument, 514<!-- XREF: ch33, page 514 (PDF 520), the passage this item names --></li>
+            <!-- The page shows "Wh.t": the a is broken. -->
+            <li>What follows from the supposed diurnal motion of the stars, 514<!-- XREF: ch33, page 514 (PDF 520), the passage this item names --></li>
+            <li>The incongruous consequences of this supposition, 514<!-- XREF: ch33, page 514 (PDF 520), the passage this item names --></li>
+            <li>That there is a centripetal force really directed to the centre of every planet, 515<!-- XREF: ch33, page 515 (PDF 521), the passage this item names --></li>
+            <li>Centripetal forces decrease in duplicate proportion of distances from the centre of every planet, 516<!-- XREF: ch33, page 516 (PDF 522), the passage this item names --></li>
+            <!-- The page shows "p.anets": the l is broken. -->
+            <li>That the superior planets are revolved about the sun, and by radii drawn to the sun describe areas proportional to the times, 517<!-- XREF: ch33, page 517 (PDF 523), the passage this item names --></li>
+            <li>That the force which governs the superior planets is directed not to the earth, but to the sun, 518<!-- XREF: ch33, page 518 (PDF 524), the passage this item names --></li>
+            <!-- The page shows "ci:cum-solar": the r is broken. -->
+            <li>That the circum-solar force throughout all the regions of the planets decreaseth in the duplicate proportion of the distances from the sun, 519<!-- XREF: ch33, page 519 (PDF 525), the passage this item names --></li>
+            <li>That the circum-terrestrial force decreases in the duplicate proportion of the distances from the earth proved in the hypothesis of the earth's being at rest, 519<!-- XREF: ch33, page 519 (PDF 525), the passage this item names --></li>
+            <li>The same proved in the hypothesis of the earth's motion, 520<!-- XREF: ch33, page 520 (PDF 526), the passage this item names --></li>
+            <li>The decrement of the forces in the duplicate proportion of the distances from the earth and planets, proved from the eccentricity of the planets, and the very slow motion of their apses, 520<!-- XREF: ch33, page 520 (PDF 526), the passage this item names --></li>
+            <li>The quantity of the forces tending towards the several planets: the circum-solar very great, 521<!-- XREF: ch33, page 521 (PDF 527), the passage this item names --></li>
+            <li>The circum-terrestrial force very small, 521<!-- XREF: ch33, page 521 (PDF 527), the passage this item names --></li>
+            <li>The apparent diameters of the planets, 521<!-- XREF: ch33, page 521 (PDF 527), the passage this item names --></li>
+            <li>The correction of the apparent diameters, 522<!-- XREF: ch33, page 522 (PDF 528), the passage this item names --></li>
+            <li>Why the density is greater in some of the planets and less in others; but the forces in all are as their quantities of matter, 524<!-- XREF: ch33, page 524 (PDF 530), the passage this item names --></li>
+            <li>Another analogy between the forces and bodies, proved in the celestial bodies, 525<!-- XREF: ch33, page 525 (PDF 531), the passage this item names --></li>
+            <li>Proved in terrestrial bodies, 525<!-- XREF: ch33, page 525 (PDF 531), the passage this item names --></li>
+            <li>The affinity of those analogies, 526<!-- XREF: ch33, page 526 (PDF 532), the passage this item names --></li>
+            <li>And coincidence, 526<!-- XREF: ch33, page 526 (PDF 532), the passage this item names --></li>
+            <li>That the forces of small bodies are insensible, 527<!-- XREF: ch33, page 527 (PDF 533), the passage this item names --></li>
+            <li>Which, notwithstanding, there are forces tending towards all terrestrial bodies proportional to their quantities of matter, 528<!-- XREF: ch33, page 528 (PDF 534), the passage this item names --></li>
+            <li>Proved that the same forces tend towards the celestial bodies, 528<!-- XREF: ch33, page 528 (PDF 534), the passage this item names --></li>
+            <!-- UNREADABLE: PDF page 579, the last figure of this page number is broken ("52" and a speck); 529 supplied, since it lies between 528 and the 529 two lines below. -->
+            <li>That from the surfaces of the planets, reckoning outward, their forces decrease in the duplicate; but, reckoning inward, in the simple proportion of the distances from their centres, 529<!-- XREF: ch33, page 529 (PDF 535), the passage this item names --></li>
+            <!-- UNREADABLE: PDF page 579, the last figure of this page number is broken; 529 supplied, as for the item above. -->
+            <li>The quantities of the forces and of the motions arising in the several cases, 529<!-- XREF: ch33, page 529 (PDF 535), the passage this item names --></li>
+            <li>That all the planets revolve about the sun, 529<!-- XREF: ch33, page 529 (PDF 535), the passage this item names --></li>
+            <li>That the common centre of gravity of all the planets is quiescent. That the sun is agitated with a very slow motion. This motion defined, 531<!-- XREF: ch33, page 531 (PDF 537), the passage this item names --></li>
+            <li>That the planets, nevertheless, are revolved in ellipses having their foci in the sun; and by radii drawn to the sun describe areas proportional to the times, 531<!-- XREF: ch33, page 531 (PDF 537), the passage this item names --></li>
+            <!-- The page shows "Jf": the O is broken. -->
+            <li>Of the dimensions of the orbits, and of the motions of their aphelions and nodes, 532<!-- XREF: ch33, page 532 (PDF 538), the passage this item names --></li>
+            <li>All the motions of the moon that have hitherto been observed by astronomers derived from the foregoing principles, 532<!-- XREF: ch33, page 532 (PDF 538), the passage this item names --></li>
+            <li>As also some other unequable motions that hitherto have not been observed, 533<!-- XREF: ch33, page 533 (PDF 539), the passage this item names --></li>
+            <li>And the distance of the moon from the earth to any given time, 533<!-- XREF: ch33, page 533 (PDF 539), the passage this item names --></li>
+            <li>The motions of the satellites of Jupiter and Saturn derived from the motions of our moon, 534<!-- XREF: ch33, page 534 (PDF 540), the passage this item names --></li>
+            <li>That the planets, in respect of the fixed stars, are revolved by equable motions about their proper axes. And that (perhaps) those motions are the most fit for the equation of time, 534<!-- XREF: ch33, page 534 (PDF 540), the passage this item names --></li>
+            <li>The moon likewise is revolved by a diurnal motion about its axis, and its libration thence arises, 535<!-- XREF: ch33, page 535 (PDF 541), the passage this item names --></li>
+            <!-- The page shows the t of "third" broken. -->
+            <li>That the sea ought twice to flow, and twice to ebb, every day; that the highest water must fall out in the third hour after the appulse of the luminaries to the meridian of the place, 535<!-- XREF: ch33, page 535 (PDF 541), the passage this item names --></li>
+            <!-- page 574 (PDF 580) -->
+            <!-- The page shows "planet" followed by a speck before the comma, the remains of a broken s; read "planets". -->
+            <li>The precession of the equinoxes, and the libratory motion of the axes of the earth and planets, 535<!-- XREF: ch33, page 535 (PDF 541), the passage this item names --></li>
+            <li>That the greatest tides happen in the syzygies of the luminaries, the least in their quadratures; and that at the third hour after the appulse of the moon to the meridian of the place. But<fn xml:id="appendix-a-corrected-1">The original prints <q>Bat</q>, an apparent typo for <q>But</q>.</fn> that out of the syzygies and quadratures those greatest and least tides deviate a little from that third hour towards the third hour after the appulse of the sun to the meridian, 536<!-- XREF: ch33, page 536 (PDF 542), the passage this item names --></li>
+            <li>That the tides are greatest when the luminaries are in their perigees, 536<!-- XREF: ch33, page 536 (PDF 542), the passage this item names --></li>
+            <li>That the tides are greatest about the equinoxes, 536<!-- XREF: ch33, page 536 (PDF 542), the passage this item names --></li>
+            <li>That out of the equator the tides are greater and less alternately, 537<!-- XREF: ch33, page 537 (PDF 543), the passage this item names --></li>
+            <!-- The page shows "menstı ual": the r is broken. -->
+            <li>That, by the conservation of the impressed motion, the difference of the tides is diminished; and that hence it may happen that the greatest menstrual tide will be the third after the syzygy, 538<!-- XREF: ch33, page 538 (PDF 544), the passage this item names --></li>
+            <!-- The page shows "motio s": the n is lost. -->
+            <li>That the motions of the sea may be retarded by impediments in its channels, 538<!-- XREF: ch33, page 538 (PDF 544), the passage this item names --></li>
+            <li>That from the impediments of channels and shores various phænomena do arise, as that the sea may flow but once every day, 539<!-- XREF: ch33, page 539 (PDF 545), the passage this item names --></li>
+            <li>That the times of the tides within the channels of rivers are more unequal than in the ocean, 540<!-- XREF: ch33, page 540 (PDF 546), the passage this item names --></li>
+            <!-- The page shows "of isla ds": the f is broken and the n lost. -->
+            <li>That the tides are greater in greater and deeper seas; greater on the shores of continents than of islands in the middle of the sea; and yet greater in shallow bays that open with wide inlets to the sea, 540<!-- XREF: ch33, page 540 (PDF 546), the passage this item names --></li>
+            <li>The force of the sun to disturb the motions of the moon, computed from the foregoing principles, 542<!-- XREF: ch33, page 542 (PDF 548), the passage this item names --></li>
+            <li>The force of the sun to move the sea computed, 543<!-- XREF: ch33, page 543 (PDF 549), the passage this item names --></li>
+            <li>The height of the tide under the equator arising from the force of the sun computed, 543<!-- XREF: ch33, page 543 (PDF 549), the passage this item names --></li>
+            <li>The height of the tides under the parallels arising from the sun's force computed, 544<!-- XREF: ch33, page 544 (PDF 550), the passage this item names --></li>
+            <li>The proportion of the tides under the equator, in the syzygies and quadratures, arising from the joint forces of both sun and moon, 545<!-- XREF: ch33, page 545 (PDF 551), the passage this item names --></li>
+            <li>The force of the moon to excite tides, and the height of the water thence arising, computed, 545<!-- XREF: ch33, page 545 (PDF 551), the passage this item names --></li>
+            <li>That those forces of the sun and moon are scarcely sensible by any other effect beside the tides which they raise in the sea, 546<!-- XREF: ch33, page 546 (PDF 552), the passage this item names --></li>
+            <li>That the body of the moon is about six times more dense than the body of the sun, 547<!-- XREF: ch33, page 547 (PDF 553), the passage this item names --></li>
+            <li>That the moon is more dense than the earth in a ratio of about three to two, 547<!-- XREF: ch33, page 547 (PDF 553), the passage this item names --></li>
+            <li>Of the distance of the fixed stars, 547<!-- XREF: ch33, page 547 (PDF 553), the passage this item names --></li>
+            <!-- The page shows "o ten": the f has left no ink. -->
+            <li>That the comets, as often as they become visible to us, are nearer than Jupiter, proved from their parallax in longitude, 548<!-- XREF: ch33, page 548 (PDF 554), the passage this item names --></li>
+            <li>The same proved from their parallax in latitude, 549<!-- XREF: ch33, page 549 (PDF 555), the passage this item names --></li>
+            <li>The same proved otherwise by the parallax, 550<!-- XREF: ch33, page 550 (PDF 556), the passage this item names --></li>
+            <li>From the light of the comets' heads it is proved that they descend to the orbit of Saturn, 550<!-- XREF: ch33, page 550 (PDF 556), the passage this item names --></li>
+            <li>And also below the orb of Jupiter, and sometimes below the orb of the earth, 551<!-- XREF: ch33, page 551 (PDF 557), the passage this item names --></li>
+            <li>The same proved from the extraordinary splendor of their tails when they are near the sun, 551<!-- XREF: ch33, page 551 (PDF 557), the passage this item names --></li>
+            <li>The same proved from the light of their heads, as being greater, <foreign xml:lang="la">cæteris paribus</foreign>, when they come near to the sun, 553<!-- XREF: ch33, page 553 (PDF 559), the passage this item names --></li>
+            <li>The same confirmed by the great number of comets seen in the region of the sun, 555<!-- XREF: ch33, page 555 (PDF 561), the passage this item names --></li>
+            <li>This also confirmed by the greater magnitude and splendor of the tails after the conjunction of the heads with the sun than before, 555<!-- XREF: ch33, page 555 (PDF 561), the passage this item names --></li>
+            <li>That the tails arise from the atmospheres of the comets, 556<!-- XREF: ch33, page 556 (PDF 562), the passage this item names --></li>
+            <li>That the air and vapour in the celestial spaces is of an immense rarity; and that a small quantity of vapour may be sufficient to explain all the phænomena of the tails of comets, 558<!-- XREF: ch33, page 558 (PDF 564), the passage this item names --></li>
+            <li>After what manner the tails of comets may arise from the atmospheres of their heads, 559<!-- XREF: ch33, page 559 (PDF 565), the passage this item names --></li>
+            <li>That the tails do indeed arise from those atmospheres, proved from several of their phænomena, 559<!-- XREF: ch33, page 559 (PDF 565), the passage this item names --></li>
+            <li>That comets do sometimes descend below the orbit of Mercury, proved from their tails, 560<!-- XREF: ch33, page 560 (PDF 566), the passage this item names --></li>
+            <li>That the comets move in conic sections, having one focus in the centre of the sun, and by radii drawn to that centre do describe areas proportional to the times, 561<!-- XREF: ch33, page 561 (PDF 567), the passage this item names --></li>
+            <li>That those conic sections are near to parabolas, proved from the velocity of the comets, 561<!-- XREF: ch33, page 561 (PDF 567), the passage this item names --></li>
+            <li>In what space of time comets describing parabolic trajectories pass through the sphere of the <foreign xml:lang="la">orbis magnus</foreign>, 562<!-- XREF: ch33, page 562 (PDF 568), the passage this item names --></li>
+            <li>At what time comets enter into and pass out of the sphere of the <foreign xml:lang="la">orbis magnus</foreign>, 563<!-- XREF: ch33, page 563 (PDF 569), the passage this item names --></li>
+            <li>With what velocity the comets of 1680 passed through the sphere of the <foreign xml:lang="la">orbis magnus</foreign>, 564<!-- XREF: ch33, page 564 (PDF 570), the passage this item names --></li>
+            <li>That these were not two, but one and the same comet. In what orbit and with what velocity this comet was carried through the heavens described more exactly, 564<!-- XREF: ch33, page 564 (PDF 570), the passage this item names --></li>
+            <li>With what velocity comets are carried, shewed by more examples, 565<!-- XREF: ch33, page 565 (PDF 571), the passage this item names --></li>
+            <li>The investigation of the trajectory of comets proposed, 566<!-- XREF: ch33, page 566 (PDF 572), the passage this item names --></li>
+            <li>Lemmas premised to the solution of the problem, 567<!-- XREF: ch33, page 567 (PDF 573), the Lemmas --></li>
+            <!-- The page shows "57C": the right half of the 0 is broken off at the edge of the print; read 570. -->
+            <li>The problem resolved, 570<!-- XREF: ch33, page 570 (PDF 576), the Problem --></li>
+        </ul>
     </p>
 </appendix>

@@ -1,0 +1,15 @@
+entry: appendix-a
+decisions:
+  - pdf_page: 580
+    where: "second item on page 574 (\"That the greatest tides happen in the syzygies ...\"), end of its second line"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Bat'
+    corrected: 'But'
+    prints: '"Bat"'
+    means: '"But"'
+    note: "zoomed at full size, the letter after B has an a's closed lower bowl and top hook, with a separate speck before it, not the two stems of a broken u; the sentence needs \"But\", and only that reading works. The old \"As printed\" comment is replaced by <!-- CORRECTED 1 -->"
+summary: "One finding, the page's own slip \"Bat\" for \"But\" on page 574 (PDF 580). It is confirmed on the zoomed scan and sent on as a misprint correction. The rest of the transcription was not disputed."
