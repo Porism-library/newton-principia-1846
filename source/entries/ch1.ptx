@@ -24,7 +24,7 @@
     <definition xml:id="ch1-definition-2">
         <statement>
             <p>
-                The <term>quantity of motion</term> is the measure of the same, arising from the velocity and quantity of matter conjunctly.
+                The <term>quantity of motion</term> is the measure of the same,<!-- The page shows only a dot after "same" (a comma whose tail did not ink: this line is faintly printed, its "of" twice reading "ef"); read as a comma, as in Definitions I and VII. --> arising from the velocity and quantity of matter conjunctly.
             </p>
         </statement>
     </definition>
@@ -176,7 +176,7 @@
         <p>
             III. <term>Place</term> is a part of space which a body takes up, and is according to the space, either absolute or relative.
             I say, a part of space; not the situation, nor the external surface of the body.
-            For the places of equal solids are always equal; but their superfices,<!-- As printed: "superfices", for "superficies". --> by reason of their dissimilar figures, are often unequal.
+            For the places of equal solids are always equal; but their superficies<fn xml:id="ch1-corrected-1">The original prints <q>superfices</q>, an apparent typo for <q>superficies</q>.</fn>, by reason of their dissimilar figures, are often unequal.
             Positions properly have no quantity, nor are they so much the places themselves, as the properties of places.
             The motion of the whole is the same thing with the sum of the motions of the parts; that is, the translation of the whole, out of its place, is the same thing with the sum of the translations of the parts out of their places; and therefore the place of the whole is the same thing with the sum of the places of the parts, and for that reason, it is internal, and in the whole body.
         </p>

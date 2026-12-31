@@ -16,3 +16,9 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **decimal comma**: The decimal separator is a comma, kept as printed: 10759,275 means 10759.275. Write: `10759{,}275`. (see PDF 394)
 - **Gemini ♊ / roman II; Cancer ♋ / '69'**: The comet tables also print Cancer (like '69' on its side) and Gemini, which looks exactly like a roman numeral II. Inside a longitude column, before degrees, II is the sign Gemini, not a numeral; in headings and citations it is the numeral. Write: `\gemini, \cancer (wasysym)`. (see PDF 506)
 - **full stops in tables (sexagesimal)**: In the comet tables full stops separate days, hours and minutes, or degrees, minutes and seconds ('13.12.55', '13.05.42', '10. 7. 6'); a space stands for a leading zero. They are not decimal points: keep them as printed and never turn them into commas. Write: `13.05.42`. (see PDF 506)
+
+## Structure and markup
+
+- **Numbered definitions**: "DEFINITION n." with its italic statement is a `definition` holding only the statement; the upright commentary after it is ordinary paragraphs after the block. Keep the printed numeral in a comment before it (`<!-- Original: Definition I -->`). (see PDF 79)
+- **Unnumbered Scholium**: a `remark` with `<title>Scholium</title>`, the same choice for every scholium in the book; it holds the scholium's paragraphs up to the next printed heading. (see PDF 83)
+- **Latin phrases in English text** (vis insita, vis inertiæ, in infinitum, vice versa): `<foreign xml:lang="la">`. Inside a defined term, the `foreign` goes inside the `term`. (see PDF 79, 80, 81)
