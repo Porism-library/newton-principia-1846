@@ -1,8 +1,218 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VIII. Of the invention of orbits wherein bodies will revolve, being acted upon by any sort of centripetal force -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 168 (PDF 174) -->
+    <!-- Original: Section VIII (printed "SECTION VIII."; the title is printed in italic with a final full stop) -->
     <title>Of the invention of orbits wherein bodies will revolve, being acted upon by any sort of centripetal force</title>
+
+    <!-- Original: Proposition XL. Theorem XIII. -->
+    <proposition xml:id="ch10-proposition-40">
+        <title>Theorem XIII</title>
+        <statement>
+            <p>
+                If a body, acted upon by any centripetal force, is any how moved, and another body ascends or descends in a right line, and their velocities be equal in any one case of equal altitudes, their velocities will be also equal at all equal altitudes.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 168 (PDF 174), set at the right of the text -->
+    <figure xml:id="ch10-figure-1">
+        <caption/>
+        <image source="ch10-figure-1" width="17%">
+            <description>
+                <p>
+                    A vertical right line runs from A at the top down through D and E to the centre C at the bottom.
+                    A curve descends from V, near the top, through I and K towards k at the lower left.
+                    Arcs of the concentric circles DI and EK join D to I and E to K.
+                    The line IC crosses the arc EK at N; a short perpendicular NT falls from N on the curve, with T between I and K.
+                    The lines IC and KC run down to C.
+                </p>
+            </description>
+        </image>
+    </figure>
+
     <p>
-        Not yet transcribed (printed pages 168-172).
+        Let a body descend from A through D and E, to the centre C; and let another body move from V in the curve line <m>\mathrm{VIK}k</m>.
+        From the centre C, with any distances, describe the concentric circles DI, EK, meeting the right line AC in D and E, and the curve VIK in I and K.
+        Draw IC meeting KE in N, and on IK let fall the perpendicular NT; and let the interval DE or IN between the circumferences of the circles be very small; and imagine the bodies in D and I to have equal velocities.
+        Then because the distances CD and CI are equal, the centripetal forces in D and I will be also equal.
+        Let those forces be expressed by the equal lineolæ DE and IN; and let the force IN (by Cor. 2<!-- XREF: ch2, Corollary II --> of the Laws of Motion) be resolved into two others, NT and IT.
+        Then the force NT acting in the direction of the line NT perpendicular to the path ITK of the body will not at all affect or change the velocity of the body in that path, but only draw it aside from a rectilinear course, and make it deflect perpetually from the tangent of the orbit, and proceed in the curvilinear path <m>\mathrm{ITK}k</m>.
+        That whole force, therefore, will be spent in producing this effect; but the other force IT, acting in the direction of the course of the body, will be all employed in accelerating it, and in the least given time will produce an acceleration proportional to itself.
+        Therefore the accelerations of the bodies in D and I, produced in equal times, are as the lines DE, IT (if we take the first ratios of the nascent lines DE, IN, IK, IT, NT); and in unequal times as those lines and the times conjunctly.
+        But the times in which DE and IK are described, are, by reason of the equal velocities (in D and I) as the spaces described DE and IK, and therefore the accelerations in the course of the bodies through the lines DE and IK are as DE and IT, and DE and IK conjunctly; that is, as the square of DE to the rectangle IT into IK.
+        But the rectangle <m>\mathrm{IT}\times\mathrm{IK}</m> is equal to the square of IN, that is, equal to the square of DE; and therefore the accelerations generated in the passage of the bodies from D and I to E and K are equal.
+        Therefore the velocities of the bodies in E and K are also equal. and<!-- As printed: a full stop, then lowercase "and"; either "equal, and" or "equal. And" is meant. --> by the same reasoning they will always be found equal in any subsequent equal distances.
+        Q.E.D.
+    </p>
+    <!-- page 169 (PDF 175) -->
+    <p>
+        By the same reasoning, bodies of equal velocities and equal distances from the centre will be equally retarded in their ascent to equal distances.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition XL) -->
+    <corollary xml:id="ch10-proposition-40-corollary-1">
+        <statement>
+            <p>
+                Therefore if a body either oscillates by hanging to a string, or by any polished and perfectly smooth impediment is forced to move in a curve line; and another body ascends or descends in a right line, and their velocities be equal at any one equal altitude, their velocities will be also equal at all other equal altitudes.
+                For by the string of the pendulous body, or by the impediment of a vessel perfectly smooth, the same thing will be effected as by the transverse force NT.
+                The body is neither accelerated nor retarded by it, but only is obliged to leave its rectilinear course.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition XL) -->
+    <corollary xml:id="ch10-proposition-40-corollary-2">
+        <statement>
+            <p>
+                Suppose the quantity P to be the greatest distance from the centre to which a body can ascend, whether it be oscillating, or revolving in a trajectory, and so the same projected upwards from any point of a trajectory with the velocity it has in that point.
+                Let the quantity A be the distance of the body from the centre in any other point of the orbit; and let the centripetal force be always as the power <m>\mathrm{A}^{n-1}</m>,<!-- The page sets the minus sign of the exponent low, nearly on the line of the A, and the 1 raised. --> of the quantity A, the index of which power <m>n-1</m> is any number <m>n</m> diminished by unity.
+                Then the velocity in every altitude A will be as <m>\sqrt{\mathrm{P}^n-\mathrm{A}^n}</m>, and therefore will be given.
+                For by Prop. XXXIX<!-- XREF: ch9, Proposition XXXIX -->, the velocity of a body ascending and descending in a right line is in that very ratio.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition XLI. Problem XXVIII. -->
+    <proposition xml:id="ch10-proposition-41">
+        <title>Problem XXVIII</title>
+        <statement>
+            <p>
+                Supposing a centripetal force of any kind, and granting the quadratures of curvilinear figures, it is required to find as well the trajectories in which bodies will move, as the times of their motions in the trajectories found.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 169 (PDF 175), set at the right of the text -->
+    <figure xml:id="ch10-figure-2">
+        <caption/>
+        <image source="ch10-figure-2" width="50%">
+            <description>
+                <p>
+                    From the centre C at the bottom, right lines rise to the circle VR, which arcs across the top from R on the left through Y, X and V to L.
+                    The line CV is vertical, with A above V and a short line AB joining it to B; D and E are on CV below V.
+                    The trajectory runs down from V through I and K to k at the lower left; arcs of circles join I to D and K, N to E.
+                    The line CNIX rises through N and I to X, and the line CKY through K to Y.
+                    A line from V runs right to a, and curves spread out from a and from L to the right of CV; the perpendicular through D carries the points b, F and c, and the one through E the points z, G and x.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let any centripetal force tend to the centre C, and let it be required to find the trajectory <m>\mathrm{VIK}k</m>.
+        Let there be given the circle VR, described from the centre C with any interval CV; and from the same centre describe any other circles ID, KE cutting the trajectory in I and K, and the right line CV in D and E.
+        Then draw the right line CNIX cutting the circles KE, VR in N and X, and the right line CKY meeting the<!-- The h of "the" is broken on the page and reads "tne". --> circle VR in Y.
+        Let the points I and K be indefinitely near; and let the body go on from V through I and K to <m>k</m>; and let the point A be the place from whence another<fn xml:id="ch10-corrected-1">The original prints <q>anothe</q>, an apparent typo for <q>another</q>.</fn> body is to fall, so as in the place D to acquire a velocity equal to the velocity of the first body in I.
+        And things remaining as in Prop. XXXIX<!-- XREF: ch9, Proposition XXXIX -->, the lineola IK, described in the least given time
+        <!-- page 170 (PDF 176) -->
+        will be as the velocity, and therefore as the right line whose square is equal to the area ABFD, and the triangle ICK proportional to the time will be given, and therefore KN will be reciprocally as the altitude IC; that is (if there be given any quantity Q, and the altitude IC be called A), as <m>\frac{\mathrm{Q}}{\mathrm{A}}</m>.
+        This quantity <m>\frac{\mathrm{Q}}{\mathrm{A}}</m> call Z, and suppose the magnitude of Q to be such that in some case <m>\sqrt{\mathrm{ABFD}}</m> may be to Z as IK to KN, and then in all cases <m>\sqrt{\mathrm{ABFD}}</m> will be to Z as IK to KN, and ABFD to ZZ as <m>\mathrm{IK}^2</m> to <m>\mathrm{KN}^2</m>, and by division <m>\mathrm{ABFD}-\mathrm{ZZ}</m> to ZZ as <m>\mathrm{IN}^2</m> to <m>\mathrm{KN}^2</m>, and therefore <m>\sqrt{\mathrm{ABFD}-\mathrm{ZZ}}</m> to Z, or <m>\frac{\mathrm{Q}}{\mathrm{A}}</m> as IN to KN; and therefore <m>\mathrm{A}\times\mathrm{KN}</m> will be equal to <m>\frac{\mathrm{Q}\times\mathrm{IN}}{\sqrt{\mathrm{ABFD}-\mathrm{ZZ}}}</m>.
+        Therefore since <m>\mathrm{YX}\times\mathrm{XC}</m> is to <m>\mathrm{A}\times\mathrm{KN}</m> as <m>\mathrm{CX}^2</m>, to AA, the rectangle <m>\mathrm{XY}\times\mathrm{XC}</m> will be equal to <m>\frac{\mathrm{Q}\times\mathrm{IN}\times\mathrm{CX}^2}{\mathrm{AA}\sqrt{\mathrm{ABFD}-\mathrm{ZZ}}}</m>.
+        Therefore in the perpendicular DF let there be taken continually <m>\mathrm{D}b</m>, <m>\mathrm{D}c</m> equal to <m>\frac{\mathrm{Q}}{2\sqrt{\mathrm{ABFD}-\mathrm{ZZ}}}</m>, <m>\frac{\mathrm{Q}\times\mathrm{CX}^2}{2\mathrm{AA}\sqrt{\mathrm{ABFD}-\mathrm{ZZ}}}</m> respectively, and let the curve lines <m>ab</m>, <m>ac</m>, the loci<fn xml:id="ch10-corrected-2">The original prints <q>foci</q>, an apparent typo for <q>loci</q>.</fn> of the points <m>b</m> and <m>c</m>, be described: and from the point V let the perpendicular <m>\mathrm{V}a</m> be erected to the line AC, cutting off the curvilinear areas <m>\mathrm{VD}ba</m>, <m>\mathrm{VD}ca</m>, and let the ordinates <m>\mathrm{E}z</m>, <m>\mathrm{E}x</m>, be erected also.
+        Then because the rectangle <m>\mathrm{D}b\times\mathrm{IN}</m> or <m>\mathrm{D}bz\mathrm{E}</m> is equal to half the rectangle <m>\mathrm{A}\times\mathrm{KN}</m>, or to the triangle ICK; and the rectangle <m>\mathrm{D}c\times\mathrm{IN}</m> or <m>\mathrm{D}cx\mathrm{E}</m> is equal to half the rectangle <m>\mathrm{YX}\times\mathrm{XC}</m>, or to the triangle XCY; that is, because the nascent particles <m>\mathrm{D}bz\mathrm{E}</m>, ICK of the areas <m>\mathrm{VD}ba</m>, VIC are always equal; and the nascent particles <m>\mathrm{D}cx\mathrm{E}</m>, XCY of the areas <m>\mathrm{VD}ca</m>, VCX are always equal: therefore the generated area <m>\mathrm{VD}ba</m> will be equal to the generated area VIC, and therefore proportional to the time; and the generated area <m>\mathrm{VD}ca</m> is equal to the generated sector VCX.
+        If, therefore, any time be given during which the body has been moving from V, there will be also given the area proportional to it <m>\mathrm{VD}ba</m>; and thence will be given the altitude of the body CD or CI; and the area <m>\mathrm{VD}ca</m>, and the sector VCX equal thereto,<!-- The first t of "thereto" is broken on the page, which shows "there'o". --> together with its angle VCI.
+        But the angle VCI, and the altitude CI being given, there is also given the place I, in which the body will be found at the end of that time.
+        Q.E.I.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition XLI) -->
+    <corollary xml:id="ch10-proposition-41-corollary-1">
+        <statement>
+            <p>
+                Hence the greatest and least altitudes of the bodies, that is, the apsides of the trajectories, may be found very readily.
+                For the <term>apsides</term> are those points in which a right line IC drawn through the centre falls perpendicularly upon the trajectory VIK; which comes to pass when the right lines IK and NK become equal; that is, when the area ABFD is equal to ZZ.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- page 171 (PDF 177) -->
+    <!-- Original: Cor. 2 (of Proposition XLI) -->
+    <corollary xml:id="ch10-proposition-41-corollary-2">
+        <statement>
+            <p>
+                So also the angle KIN, in which the trajectory at any place cuts the line IC, may be readily found by the given altitude IC of the body: to wit, by making the sine of that angle to radius as KN to IK<!-- As printed: no comma after "IK" at the end of the line. --> that is, as Z to the square root of the area ABFD.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition XLI) -->
+    <corollary xml:id="ch10-proposition-41-corollary-3">
+        <statement>
+            <p>
+                If to the centre C, and the principal vertex V, there be described a conic section VRS; and from any point thereof, as R, there be drawn the tangent RT meeting the axis CV indefinitely produced in the point T; and then joining CR there be drawn the right line CP, equal to the abscissa CT, making an angle VCP proportional to the sector VCR; and if a centripetal force, reciprocally proportional to the cubes of the distances of the places from the centre, tends to the centre C; and from the place V there sets out a body with a just velocity in the direction of a line perpendicular to the right line<!-- A speck stands between "right" and "line". --> CV; that body will proceed in a trajectory VPQ, which the point P will always touch; and therefore if the conic section VRS be an hyperbola<fn xml:id="ch10-corrected-3">The original prints <q>hyberbola</q>, an apparent typo for <q>hyperbola</q>.</fn>, the body will descend to the centre; but if it be an ellipsis, it will ascend perpetually, and go farther and farther off <foreign xml:lang="la">in infinitum</foreign>.
+                And, on the contrary, if a body endued with any velocity goes off from the place V, and according as it begins either to descend obliquely to the centre, or ascends obliquely from it, the figure VRS be either an hyperbola or an ellipsis, the trajectory may be found by increasing or diminishing the angle VCP in a given ratio.
+                And the centripetal force becoming centrifugal, the body will ascend obliquely in the trajectory VPQ, which is found by taking the angle VCP proportional to the elliptic sector VRC, and the length CP equal to the length CT, as before.
+                All these things follow from the foregoing Proposition, by the quadrature of a certain curve, the invention of which, as being easy enough, for brevity's sake I omit.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: unnumbered diagrams (two), page 171 (PDF 177), set at the right of Cor. 3 -->
+    <figure xml:id="ch10-figure-3">
+        <caption/>
+        <sidebyside widths="18% 29%" valign="bottom">
+            <image source="ch10-figure-3">
+                <description>
+                    <p>
+                        The first case. A vertical axis runs from C up through T to V.
+                        A conic section rises from V through R to S at the upper right, and the tangent at R meets the axis at T; the line CR joins C to R.
+                        A curve runs from V out to the right past P and back to Q, below C; the line CP joins C to P.
+                    </p>
+                </description>
+            </image>
+            <image source="ch10-figure-4">
+                <description>
+                    <p>
+                        The second case. A vertical axis rises from C through V to T.
+                        A conic section runs from V down to S, the tangent at R meeting the axis above V at T; the line CR joins C to R.
+                        The trajectory runs from V away to the left through P to Q at the lower left; the line CP joins C to P.
+                    </p>
+                </description>
+            </image>
+        </sidebyside>
+    </figure>
+
+    <!-- Original: Proposition XLII. Problem XXIX. -->
+    <proposition xml:id="ch10-proposition-42">
+        <title>Problem XXIX</title>
+        <statement>
+            <p>
+                The law of centripetal force being given, it is required to find the motion of a body setting out from a given place, with a given velocity, in the direction of a given right line.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 171 (PDF 177), set at the right of the text -->
+    <figure xml:id="ch10-figure-5">
+        <caption/>
+        <image source="ch10-figure-5" width="54%">
+            <description>
+                <p>
+                    A vertical right line runs from A at the top through P, D and e down to the centre C; a short line joins A to B, and from B a curve descends through F to g.
+                    From C right lines rise to the left through K, I and X and through k.
+                    A curve comes down from the upper left through I, K and k; arcs of circles join I to D and k to e, and N lies beside K.
+                    Lines across to the right from P and D carry the points Q, F, b, R and c; curves spread out from a at the upper right, and the line from e carries v, g and w.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Suppose the same things as in the three preceding propositions; and let the body go off from the place I in the direction of the little line, IK, with the same velocity as another body, by falling with an uniform centripetal force from the place P, may acquire in D; and let this uniform force be to the force with which the body
+        <!-- page 172 (PDF 178) -->
+        is at first urged in I, as DR to DF.
+        Let the body go on towards <m>k</m>; and about the centre C, with the interval <m>\mathrm{C}k</m>, describe the circle <m>ke</m>, meeting the right line PD in <m>e</m>, and let there be erected the lines <m>eg</m>, <m>ev</m>, <m>ew</m>, ordinately applied to the curves <m>\mathrm{BF}g</m>, <m>abv</m>, <m>acw</m>.
+        From the given rectangle PDRQ and the given law of centripetal force, by which the first body is acted on, the curve line <m>\mathrm{BF}g</m> is also given, by the construction of Prob. XXVII<!-- XREF: ch9, Proposition XXXIX --><fn xml:id="ch10-corrected-4">The original prints <q>Prop. XXVII</q>, an apparent typo for <q>Prob. XXVII</q>. The curve BFg and the rectangle PDRQ are constructed in Proposition XXXIX, which is Problem XXVII, and its Cor. 1. The next sentence cites <q>Prob. XXVIII</q> in the same way.</fn>, and its Cor. 1<!-- XREF: ch9, Proposition XXXIX, Cor. 1 -->.
+        Then from the given angle CIK is given the proportion of the nascent lines IK, KN; and thence, by the construction of <xref ref="ch10-proposition-41" text="custom">Prob. XXVIII</xref>, there is given the quantity Q, with the curve lines <m>abv</m>, <m>acw</m>; and therefore, at the end of any time <m>\mathrm{D}bve</m>, there is given both the altitude of the body <m>\mathrm{C}e</m> or <m>\mathrm{C}k</m>, and the area <m>\mathrm{D}cwe</m>, with the sector equal to it <m>\mathrm{XC}y</m>, the angle <m>\mathrm{IC}k</m>, and the place <m>k</m>, in which the body will then be found.
+        Q.E.I.
+    </p>
+    <p>
+        We suppose in these Propositions the centripetal force to vary in its recess from the centre according to some law, which any one may imagine at pleasure; but at equal distances from the centre to be everywhere the same.
+    </p>
+    <p>
+        I have hitherto considered the motions of bodies in immovable orbits.
+        It remains now to add something concerning their motions in orbits which revolve round the centres of force.
     </p>
 </chapter>

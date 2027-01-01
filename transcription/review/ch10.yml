@@ -1,0 +1,66 @@
+entry: ch10
+decisions:
+  - pdf_page: 174
+    where: "Prop. XL, end of the demonstration: 'are also equal. and by the same reasoning'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a full stop and then lowercase 'and', and the file already has that with a comment. This is punctuation, and two repairs are possible ('equal, and' / 'equal. And'), so it is not a slip to correct. Kept as printed."
+  - pdf_page: 175
+    where: "Prop. XLI, solution: 'from whence anothe body'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'whence anothe'
+    corrected: 'whence another'
+    prints: '"anothe"'
+    means: '"another"'
+    note: "the page shows 'anothe' with a gap where the r did not print; only 'another' fits. The 'As printed' comment was taken out."
+  - pdf_page: 176
+    where: "Prop. XLI, solution: 'the curve lines ab, ac, the foci of the points b and c'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'the foci'
+    corrected: 'the loci'
+    prints: '"foci"'
+    means: '"loci"'
+    note: "the page clearly prints 'foci'. The curves ab, ac are the loci of the points b and c, so 'loci' is the only reading that works. The 'As printed' comment was taken out."
+  - pdf_page: 177
+    where: "Prop. XLI, Cor. 3: 'be an hyberbola'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'hyberbola'
+    corrected: 'hyperbola'
+    prints: '"hyberbola"'
+    means: '"hyperbola"'
+    note: "the page prints 'hyberbola', and four lines below it prints 'hyperbola'. The 'As printed' comment was taken out, and the marker now stands straight after the word, before the comma."
+  - pdf_page: 178
+    where: "Prop. XLII, solution: XREF comments on 'Prop. XXVII, and its Cor. 1'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: reference
+    note: "The construction of the curve BFg from the rectangle PDRQ is in Prop. XXXIX (Problem XXVII), Cor. 1, in Section VII (PDF 171-173). Proposition XXVII in ch7 has nothing to do with it. Both XREF comments now point to ch9, Proposition XXXIX (and its Cor. 1)."
+  - pdf_page: 178
+    where: "Prop. XLII, solution: 'by the construction of Prop. XXVII'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Prop. XXVII'
+    corrected: 'Prob. XXVII'
+    prints: '"Prop. XXVII"'
+    means: '"Prob. XXVII"'
+    reason: 'The curve BFg and the rectangle PDRQ are constructed in Proposition XXXIX, which is Problem XXVII, and its Cor. 1. The next sentence cites "Prob. XXVIII" in the same way.'
+    note: "The page clearly prints 'Prop. XXVII'. PDF 171 shows 'PROPOSITION XXXIX. PROBLEM XXVII.', and the curve BFG and the rectangle PDRQ are set up there and in its Cor. 1 (PDF 172-173). Changing the one letter p to b gives the book's own form of reference, as in 'Prob. XXVIII' on the next line. The XREF target already points to ch9, Proposition XXXIX (see the decision above)."
+summary: "The transcription matches the scan throughout. The only real transcription error was the XREF target on PDF 178, now ch9 Prop. XXXIX, and it was fixed. Four slips of the original go to the correction step: 'Prop.' for 'Prob. XXVII', 'foci', 'hyberbola' and 'anothe'. The odd 'equal. and' on PDF 174 stays as printed."
