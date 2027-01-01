@@ -1,0 +1,204 @@
+entry: ch11
+decisions:
+  - pdf_page: 179
+    where: "Prop. XLIII, demonstration, first lines of the page"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'may be made to describe an immovable plane'
+    corrected: 'may be made to describe in an immovable plane'
+    prints: '"describe an immovable plane"'
+    means: '"describe in an immovable plane"'
+    reason: 'The curve is described in the plane, as in "describes in an immovable plane" two lines below.'
+    note: "the page clearly prints 'describe an immovable plane'; the word 'in' is missing, as the same phrase two lines below shows"
+  - pdf_page: 179
+    where: "Prop. XLIV, demonstration, \"of the utmost smallness Let fall\""
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'of the utmost smallness'
+    corrected: 'of the utmost smallness.'
+    prints: 'no full stop after "smallness"'
+    reason: 'A new sentence begins with "Let".'
+    note: "zoomed: no stop after 'smallness', and the next word 'Let' opens a new sentence Left as printed: the decision does not say what the note should give."
+  - pdf_page: 180
+    where: "Prop. XLIV, demonstration, first word of the page"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '<m>v\mathrm{C}</m>'
+    corrected: '<m>p\mathrm{C}</m>'
+    prints: '$v\mathrm{C}$'
+    means: '$p\mathrm{C}$'
+    reason: 'The body $p$ acquires its distance from the line $p\mathrm{C}$, to which $kr$ is perpendicular.'
+    note: "the zoom shows an italic v with no descender (a wrong or broken letter); only pC makes sense, the line named just before at the foot of PDF 179"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 181
+    where: "Prop. XLIV, Cor. 2, lines 3-4"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'we suppose the the'
+    corrected: 'we suppose the'
+    prints: '"the the"'
+    means: '"the"'
+    reason: 'The word is printed twice across a line break.'
+    note: "'the' ends one line and begins the next"
+  - pdf_page: 183
+    where: "Prop. XLIV, Cor. 6, \"Cor. 3, Prop XLI\""
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'Cor. 3, Prop XLI'
+    corrected: 'Cor. 3, Prop. XLI'
+    prints: 'no full stop after "Prop"'
+    reason: 'The abbreviation has its full stop everywhere else.'
+    note: "zoomed: 'Prop' at the line end has no stop Left as printed: the decision does not say what the note should give."
+  - pdf_page: 183
+    where: "Prop. XLV, Example 1, \"as −FFX to 3TTX + 3TXX − X³\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: settled
+    source: page
+    printed: 'to <m>3\mathrm{TTX}'
+    corrected: 'to <m>-3\mathrm{TTX}'
+    prints: 'no minus sign before $3\mathrm{TTX}$'
+    reason: 'The terms not given in the numerator $\mathrm{T}^3-3\mathrm{TTX}+3\mathrm{TXX}-\mathrm{X}^3$ begin with $-3\mathrm{TTX}$, and dividing by $\mathrm{X}$ gives the next ratio $-3\mathrm{TT}+3\mathrm{TX}-\mathrm{XX}$.'
+    note: "The full-size photograph shows the line clearly: 'FFX to 3TTX + 3TXX − X³, or as −FF to −3TT + 3TX − XX'. There is no minus before 3TTX, just a blank where it belongs. The numerator above (T³ − 3TTX + ...) and the ratio after it (−3TT, got by dividing by X) both require −3TTX. This is the same doubt as the question on PDF 184, Example 2 (a character left out of a formula that the formula next to it forces). That question decides this place too. The correction above is ready if the answer there is A."
+  - pdf_page: 183
+    where: "Prop. XLV, Example 1, \"as RGG to T²\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '<m>\mathrm{T}^2</m>'
+    corrected: '<m>\mathrm{T}^3</m>'
+    prints: '$\mathrm{T}^2$'
+    means: '$\mathrm{T}^3$'
+    reason: 'The ratio comes from $\mathrm{RGG}-\mathrm{RFF}+\mathrm{TFF}$ to $\mathrm{T}^3$, and with $\mathrm{R}=\mathrm{T}$ it must give the following "GG to TT".'
+    note: "the zoom shows a clear superscript 2; the ratio it reduces and the 'GG to TT' that follows force T³"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 184
+    where: "Prop. XLV, Example 2, \"so FF to nTⁿ⁻\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '<m>n\mathrm{T}^{n-}</m>'
+    corrected: '<m>n\mathrm{T}^{n-1}</m>'
+    prints: 'no $1$ in the exponent $n-$'
+    reason: 'It is the last ratio of $-n\mathrm{T}^{n-1}$ just before, and the next clause has $n\mathrm{T}^{n-1}$.'
+    about: reading
+    note: "The full-size photograph is clear: 'so FF to nTⁿ— ;' with a blank before the semicolon where the 1 belongs. The same line prints 'Tⁿ—¹ to nTⁿ—¹' in full. This ratio is the last ratio of −nT^(n−1) just before, so nT^(n−1) is forced. What is printed is not in doubt. The only open point is whether a character that the page leaves out, and the formula next to it forces, should be corrected as a misprint with a note. (The earlier misprint entry, following the rule for something left out, gave no replacement for the note, and so was not applied.) The same question covers two more places of the same kind: PDF 183, with no minus before 3TTX, and PDF 185, with no sign between mbXT^(m−1) and ncXT^(n−1). Both are decided 'settled' and point here."
+    card:
+      ask: "In three formulas of this section the page leaves out a character that the formula next to it plainly needs. Should each be corrected as a misprint, with a note giving what the page prints?"
+      place: "Prop. XLV, Example 2, p. 178"
+      after: "or as GG to Tⁿ⁻¹, so FF to"
+      box: [40, 842, 680, 26]
+      marks: [[246, 844, 32, 20]]
+      compare:
+        - pdf_page: 183
+          box: [40, 968, 670, 30]
+          marks: [[114, 972, 14, 24]]
+          shows: "the second place: no minus before 3TTX, though the ratio after it begins −3TT"
+          place: "p. 177, Example 1"
+        - pdf_page: 185
+          box: [40, 816, 690, 44]
+          marks: [[280, 820, 22, 28]]
+          shows: "the third place: a blank with no sign between mbXT^(m−1) and ncXT^(n−1)"
+          place: "p. 179, Example 3"
+      ours: "$n\\mathrm{T}^{n-}$, as printed. The same answer applies on p. 177, where the text has $3\\mathrm{TTX}$ with no minus (the numerator above and the next ratio need $-3\\mathrm{TTX}$), and on p. 179, where nothing stands between $mb\\mathrm{XT}^{m-1}$ and $nc\\mathrm{XT}^{n-1}$ (the expansion and the comparison after it need a minus)."
+      choices:
+        - "Misprints. All three are corrected, to $n\\mathrm{T}^{n-1}$, $-3\\mathrm{TTX}$ and $mb\\mathrm{XT}^{m-1} - nc\\mathrm{XT}^{n-1}$, each with a note giving what the page prints."
+        - "Keep all three as printed, with no note."
+      suggest: A
+      why: "At each place the page is clear and has an empty space where the character belongs. In each case the formula next to it (here, the same line's $\\mathrm{T}^{n-1}$ to $n\\mathrm{T}^{n-1}$) allows only that one correction, and nothing later relies on the printed form."
+    number: 1
+    printed_page: '178'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/9
+  - pdf_page: 185
+    where: "Prop. XLV, Example 2, \"reciprocally as A 11/4\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: '<m>\mathrm{A}\,\frac{11}{4}</m>'
+    corrected: '<m>\mathrm{A}^{\frac{11}{4}}</m>'
+    prints: '$\mathrm{A}\,\frac{11}{4}$, with the fraction on the line'
+    means: '$\mathrm{A}^{\frac{11}{4}}$'
+    reason: 'The text calls it the biquadrate root of the eleventh power of the altitude, and the next formula is $\frac{1}{\mathrm{A}^{\frac{11}{4}}}$.'
+    note: "zoomed: 11/4 is set full size on the baseline after A, the same size as the fraction 1/A^(11/4) beside it, not raised"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 185
+    where: "Prop. XLV, Example 3, the series (display)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: settled
+    source: page
+    printed: 'mb\mathrm{XT}^{m-1}\quad nc'
+    corrected: 'mb\mathrm{XT}^{m-1} - nc'
+    prints: 'no sign between $mb\mathrm{XT}^{m-1}$ and $nc\mathrm{XT}^{n-1}$'
+    reason: 'The expansion of $c$ into $\overline{\mathrm{T}-\mathrm{X}}|^{n}$ has $-nc\mathrm{XT}^{n-1}$, and the comparison that follows has $-nc\mathrm{T}^{n-1}$.'
+    note: "The full-size photograph shows a clear blank, with no sign at all, between 'mbXT^(m−1)' and 'ncXT^(n−1)' in the first line of the series. The expansion of c into (T − X)^n gives −ncXT^(n−1), and the comparison that follows has −ncT^(n−1). This is the same doubt as the question on PDF 184, Example 2 (a character left out of a formula that the formula next to it forces). That question decides this place too. The correction above is ready if the answer there is A."
+  - pdf_page: 185
+    where: "Prop. XLV, Example 3, \"GG to FF as bT^(m−1) + cT^(n−1) to mbT^(n−1) + ncT^(n−1)\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'mb\mathrm{T}^{n-1}'
+    corrected: 'mb\mathrm{T}^{m-1}'
+    prints: '$mb\mathrm{T}^{n-1}$'
+    means: '$mb\mathrm{T}^{m-1}$'
+    reason: 'The proportion only interchanges the terms of the one just before, which has $mb\mathrm{T}^{m-1}$.'
+    note: "zoomed: the exponent of mbT is clearly n−1 here and m−1 in the line above"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 188
+    where: "Prop. XLV, Cor. 2, \"b will be equal to 1. m equal to 1\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 12
+    source: page
+    printed: 'will be equal to 1.'
+    corrected: 'will be equal to 1,'
+    prints: 'a full stop after "1"'
+    means: 'a comma'
+    reason: 'The list goes on with "m equal to 1, and n equal to 4".'
+    note: "zoomed: a clear full stop at the line end, not a broken comma; the sentence continues in lower case"
+  - pdf_page: 188
+    where: "Prop. XLV, Cor. 2, \"44 sec , and\""
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'angular motion of 180 deg., 45 min., 44 sec'
+    corrected: 'angular motion of 180 deg., 45 min., 44 sec.'
+    prints: 'no full stop after "sec"'
+    reason: 'The abbreviation has its full stop everywhere else on the page.'
+    note: "zoomed: 'sec ,' with a space where the stop belongs (compare '44 sec.' two lines above) Left as printed: the decision does not say what the note should give."
+  - pdf_page: 188
+    where: "Prop. XLV, Cor. 2, last sentence"
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'twice as swift'
+    corrected: 'twice as swift.'
+    prints: 'no full stop after "swift"'
+    reason: 'The sentence ends the paragraph.'
+    note: "zoomed: nothing follows 'swift' at the end of the paragraph Left as printed: the decision does not say what the note should give."
+summary: "The one reviewer found no transcription errors, only 14 slips of the original. I checked every one on zooms, and the page prints each exactly as the entry has it. All 14 are now misprint decisions, with CORRECTED 1-14 markers in place of the old 'As printed' comments. The text stays as printed; the other notes on broken glyphs are kept."
