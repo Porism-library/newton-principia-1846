@@ -1,0 +1,34 @@
+entry: ch12
+decisions:
+  - pdf_page: 199
+    where: "Prop. LVI, first paragraph of the solution: 'whose orthographic projection in the plane BDO is AP'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    note: "The full-size photograph prints 'BDO' plainly; the reading is certain. The figure beside it letters the rim of the bowl B, A, Q, P, O, L and has no D anywhere, and the text calls the same plane 'AOP' three lines later and throughout Prop. LV. So it is very likely a slip, but the page alone does not decide the correction: 'BLO' (one letter changed, the three rim letters B, O, L of the figure) is the likeliest, yet 'BAO', 'BPO' or 'AOP' would name the same plane. Someone who can check the Latin or another edition of this translation can settle it. The text keeps 'BDO' as printed."
+    reading: 1
+    reader_note: 'The original prints "the plane BDO", but the figure has no point D. The plane meant is the plane of the rim through B, O and L, which the text calls AOP just below.'
+    card:
+      ask: "The page prints 'the plane BDO', but the figure has no point D. Is this a misprint, and if so, for what?"
+      place: "Prop. LVI, first paragraph of the solution"
+      after: "whose orthographic projection in the plane"
+      box: [30, 928, 400, 36]
+      marks: [[308, 934, 50, 26]]
+      compare:
+        - pdf_page: 199
+          box: [420, 850, 310, 90]
+          marks: [[427, 880, 16, 16], [551, 873, 16, 16], [660, 879, 16, 16]]
+          shows: "the figure beside the text: the rim is lettered B, A, O, L, and there is no D"
+          place: "p. 193, figure to Prop. LVI"
+      ours: "the plane BDO (as printed, with a note to the reader that the figure has no D)"
+      choices:
+        - "Not a misprint to correct. The text stays \"BDO\" with the reader's note."
+        - "A misprint for \"BLO\". The text changes to \"the plane BLO\", with a note giving what was printed."
+        - "A misprint for \"AOP\". The text changes to \"the plane AOP\", with a note giving what was printed."
+      suggest: B
+      why: "B, O and L are the figure's letters for the rim plane, and BLO differs from the print by one letter; the text elsewhere calls this plane AOP."
+    number: 1
+    printed_page: '193'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/11
+summary: "The single finding (the plane 'BDO' on PDF 199, with no D in the figure) is left as a question with a reader note. The page prints BDO clearly, and the intended letters (BLO, BOL or AOP) cannot be settled. The other 'as printed' comments (missing full stops, 'Prop. 1') are not slips to correct."

@@ -555,7 +555,7 @@
     </figure>
 
     <p>
-        The last construction remaining, let the body T go from the given place S, in the direction of a line given by position, and turn into the trajectory sought STR, whose orthographic projection in the plane BDO<!-- As printed: "BDO"; the diagram has no point D, and the projection is said to lie in the plane AOP below. --> is AP.
+        The last construction remaining, let the body T go from the given place S, in the direction of a line given by position, and turn into the trajectory sought STR, whose orthographic projection in the plane BDO<fn xml:id="ch12-reading-1">The original prints <q>the plane BDO</q>, but the figure has no point D. The plane meant is the plane of the rim through B, O and L, which the text calls AOP just below. <url href="https://github.com/Porism-library/newton-principia-1846/issues/11" visual="the question on GitHub">See the question on GitHub</url></fn><!-- As printed: "BDO"; the diagram has no point D, and the projection is said to lie in the plane AOP below. --> is AP.
         And from the given velocity of the body in the altitude SC, its velocity in any other altitude TC will be also given.
         With that velocity, in a given moment of time, let the body describe the particle <m>\mathrm{T}t</m> of its trajectory, and let <m>\mathrm{P}p</m> be the projection of that particle described in the plane AOP.
         Join <m>\mathrm{O}p</m>, and a little circle being described upon the curve superficies about the centre T
