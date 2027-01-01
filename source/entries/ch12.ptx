@@ -1,8 +1,571 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: X. Of the motion of bodies in given superficies; and of the reciprocal motion of funependulous bodies -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Of the motion of bodies in given superficies; and of the reciprocal motion of funependulous bodies</title>
+    <!-- page 182 (PDF 188) -->
+    <!-- Original: Section X (printed "SECTION X."; the title is printed in italic, with a comma after "superficies" and a final full stop) -->
+    <title>Of the motion of bodies in given superficies, and of the reciprocal motion of funependulous bodies</title>
+
+    <!-- Original: Proposition XLVI. Problem XXXII. -->
+    <proposition xml:id="ch12-proposition-46">
+        <title>Problem XXXII</title>
+        <statement>
+            <p>
+                Any kind of centripetal force being supposed, and the centre of force, and any plane whatsoever in which the body revolves, being given, and the quadratures of curvilinear figures being allowed; it is required to determine the motion of a body going off from a given place, with a given velocity, in the direction of a given right line in that plane.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- page 183 (PDF 189) -->
+    <!-- Original: unnumbered diagram, page 183 (PDF 189), set at the right of the text -->
+    <figure xml:id="ch12-figure-1">
+        <caption/>
+        <image source="ch12-figure-1" width="41%">
+            <description>
+                <p>
+                    A wide ellipse, the trajectory PQR, lies in a plane: P is on its upper left, Q at its left end and R at its right end.
+                    A short right line PZ touches the ellipse at P and runs out to Z at the left.
+                    A horizontal right line runs from Q to C, a point inside the ellipse; from C a right line runs straight down, out of the ellipse, through T to S.
+                    A right line runs from Q down to S, crossing the lower part of the ellipse, and a short horizontal line VT joins the point V on QS to the point T on CS.
+                </p>
+            </description>
+        </image>
+    </figure>
+
     <p>
-        Not yet transcribed (printed pages 182-194).
+        Let S be the centre of force, SC the least distance of that centre from the given plane, P a body issuing from the place P in the direction of the right line PZ, Q the same body revolving in its trajectory, and PQR the trajectory itself which is required to be found, described in that given plane.
+        Join CQ, QS, and if in QS we take SV proportional to the centripetal force with which the body is attracted towards the centre S, and draw VT parallel to CQ, and meeting SC in T; then will the force SV be resolved into two (by Cor. 2<!-- XREF: ch2, Corollary II -->, of the Laws of Motion), the force ST, and the force TV; of which ST attracting<!-- The first t of "attracting" is broken on the page. --> the body in the direction of a line perpendicular to that plane, does not at all change its motion in that plane.
+        But the action of<!-- The o of "of" is broken on the page. --> the other force TV, coinciding with the position of the plane itself, attracts the body directly towards the given point C in that plane; and therefore<!-- The h and o of "therefore" are broken on the page. --> causes the body to move in this plane in the same manner as if the force ST<!-- The T of "ST" is broken on the page. --> were taken away, and the body were to revolve in free space about the centre C by means of the force TV alone.
+        But there being given the centripetal force TV with which the body Q revolves in free space about the given centre C, there is given (by <xref ref="ch10-proposition-42" text="custom">Prop. XLII</xref>) the trajectory PQR which the body describes; the place Q, in which the body will be found at any given time; and, lastly, the velocity of the body in that place Q.
+        And so <foreign xml:lang="la">è contra</foreign>.
+        Q.E.I.
+    </p>
+
+    <!-- Original: Proposition XLVII. Theorem XV. -->
+    <proposition xml:id="ch12-proposition-47">
+        <title>Theorem XV</title>
+        <statement>
+            <p>
+                Supposing the centripetal force to be proportional to the distance of the body from the centre; all bodies revolving in any planes whatsoever will describe ellipses, and complete their revolutions in equal times; and those which move in right lines, running backwards and forwards alternately, will complete their several<!-- The a of "several" is worn on the page and looks like u. --> periods of going and returning in the same times.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For letting all things stand as in <xref ref="ch12-proposition-46" text="custom">the foregoing Proposition</xref>, the force SV, with which the body Q revolving in any plane PQR is attracted towards the centre S, is as the distance SQ; and therefore because SV and SQ, TV and CQ are proportional, the force TV with which the body is attracted towards the given point C in the plane of the orbit is as the distance CQ.
+        Therefore the forces with which bodies found in the plane PQR are attracted towards the point C, are in proportion to the distances equal to the forces with which the same bodies are attracted every way towards the centre S; and therefore the bodies will move in the same times, and in the same figures, in any plane PQR about the point C,<!-- The mark after "C" is faint and could be a comma or a full stop; read as a comma, since the sentence runs on. --> as they
+        <!-- page 184 (PDF 190) -->
+        would do in free spaces about the centre S; and therefore (by Cor. 2, Prop. X<!-- XREF: ch4, Proposition X, Cor. 2 -->, and<!-- The n of "and" is broken on the page. --> Cor. 2, Prop. XXXVIII<!-- XREF: ch9, Proposition XXXVIII, Cor. 2 -->.) they will in equal times either describe ellipses<!-- "ellipses" is partly broken on the page. --> in that plane about the centre C, or move to and fro in right lines passing through the centre C in that plane; completing the same periods of time in all cases.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Scholium (unnumbered) -->
+    <remark xml:id="ch12-scholium">
+        <title>Scholium</title>
+        <p>
+            The ascent and descent of bodies in curve superficies has a near relation to these motions we have been speaking of.
+            Imagine curve lines to be described on any plane, and to revolve about any given axes passing through the centre of force, and by that revolution to describe curve superficies; and that the bodies move in such sort that their centres may be always found in those superficies.
+            If those bodies reciprocate to and fro with an oblique ascent and descent, their motions will be performed in planes passing through the axis, and therefore in the curve lines, by whose revolution those curve superficies were generated.
+            In those cases, therefore, it will be sufficient to consider the motion in those curve lines.
+        </p>
+    </remark>
+
+    <!-- Original: Proposition XLVIII. Theorem XVI. -->
+    <proposition xml:id="ch12-proposition-48">
+        <title>Theorem XVI</title>
+        <statement>
+            <p>
+                If a wheel stands upon the outside of a globe at right angles thereto, and revolving about its own axis goes forward in a great circle, the length of the curvilinear path which any point, given in the perimeter of the wheel, hath described since the time that it touched the globe (which curvilinear path we may call the <term>cycloid</term> or <term>epicycloid</term>), will be to double the versed sine of half the arc which since that time has touched the globe in passing over it, as the sum of the diameters of the globe and the wheel to the semi-diameter of the globe.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: Proposition XLIX. Theorem XVII. -->
+    <proposition xml:id="ch12-proposition-49">
+        <title>Theorem XVII</title>
+        <statement>
+            <p>
+                If a wheel stand upon the inside of a concave globe at right angles thereto, and revolving about its own axis go forward in one of the great circles of the globe, the length of the curvilinear path which any point, given in the perimeter of the wheel, hath described since it touched the globe, will be to the double of the versed sine of half the arc which in all that time has touched the globe in passing over it, as the difference of the diameters of the globe and the wheel to the semi-diameter of the globe.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let ABL be the globe, C its centre, BPV the wheel insisting<!-- The i of "insisting" is broken on the page. --> thereon, E the centre of the wheel, B the point of contact, and P the given point in the perimeter of the wheel.
+        Imagine this wheel to proceed in the great circle ABL from A through B towards L, and in its progress to revolve in such a manner that the arcs AB, PB may be always equal one to the other, and the given point P in the perimeter of the wheel may describe in the
+    </p>
+
+    <!-- page 185 (PDF 191) -->
+    <!-- Original: two unnumbered diagrams, page 185 (PDF 191), one above the other at the head of the page -->
+    <figure xml:id="ch12-figure-2">
+        <caption/>
+        <image source="ch12-figure-2" width="80%">
+            <description>
+                <p>
+                    The wheel outside the globe (Proposition XLVIII).
+                    The globe is a large circle about the centre C, drawn from L at the left, over its top through B, down to A at the right.
+                    The wheel, a smaller circle with centre E, stands on the outside of the globe and touches it at B; V is the top of the wheel, on the right line CB produced through E.
+                    The path AP of the point P of the wheel, drawn as a large arch, rises from A, passes through P on the right side of the wheel and through m below it, reaches its highest point S above the wheel, and comes down again to L.
+                    Right lines join C to B and V, C to P produced to F, B to P, and E to P.
+                    Near P and V, small lines mark the points H, G, F, K and I: PH and VH meet at H, VF is drawn through G, and short perpendiculars mark I and K on VP.
+                    Dotted lines from P mark the small arcs through n and o, and the points q and m.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch12-figure-3">
+        <caption/>
+        <image source="ch12-figure-3" width="64%">
+            <description>
+                <p>
+                    The wheel inside the globe (Proposition XLIX).
+                    The globe is a large arc drawn from L at the left, over its top through B, down past A at the right.
+                    The wheel, a circle with centre E, stands inside the globe and touches it at B at the top; V is the lowest point of the wheel, on the right line from B through E and V down to C.
+                    The path of the point P runs from A, through P on the right side of the wheel, then to the left through V and S, where a small tick marks it, and on to L.
+                    Right lines join B to P, E to P, and C to P produced to A; at the bottom the points F, I, K, H and G are marked by the lines VF, PH, VH and the short perpendiculars on VP.
+                    The points o, n, q and m are marked near P, with dotted lines.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        mean time the curvilinear path AP.
+        Let AP be the whole curvilinear path described since the wheel touched the globe in A, and the length of<!-- The o of "of" is broken on the page. --> this path AP will be to twice the versed sine of the arc <m>\frac{1}{2}\mathrm{PB}</m> as 2CE to CB.
+        For let the right line CE (produced if need be) meet the wheel in V, and join CP, BP, EP, VP; produce CP, and let fall thereon the perpendicular VF.
+        Let PH, VH, meeting in H, touch the circle in P and V, and let PH cut VF in G, and to VP let fall the perpendiculars GI, HK.
+        From the centre C with any interval let there be described the circle <m>nom</m>, cutting the right line CP in <m>n</m>, the perimeter of the wheel BP in <m>o</m>, and the curvilinear path AP in <m>m</m>; and from the centre V with the interval <m>\mathrm{V}o</m> let there be described a circle cutting VP produced in <m>q</m>.
+    </p>
+
+    <p>
+        Because the wheel in its progress always revolves about the point of contact B, it is manifest that the right line BP is perpendicular to that curve line AP which the point P of the wheel describes, and therefore that the right line VP will touch this curve in the point P.
+        Let the radius of the circle <m>nom</m> be gradually increased or diminished so that at last it become equal to the distance CP; and by reason of the similitude of the evanescent figure <m>\mathrm{P}nomq</m>, and the figure PFGVI, the ultimate ratio of the evanescent lineolæ <m>\mathrm{P}m</m>, <m>\mathrm{P}n</m>, <m>\mathrm{P}o</m>, <m>\mathrm{P}q</m>, that is, the ratio of the momentary mutations of the curve AP, the right line CP, the circular arc BP, and the right line VP, will be<!-- "be" is broken on the page. -->
+        <!-- page 186 (PDF 192) -->
+        the same as of the lines PV, PF, PG, PI, respectively.
+        But since VF is perpendicular to CF, and VH to CV, and therefore the angles HVG, VCF equal; and the angle VHG (because the angles of the quadrilateral figure HVEP are right in V and P) is equal to the angle CEP, the triangles VHG, CEP will be similar; and thence it will come to pass that as EP is to CE so is HG to HV or HP, and so KI to KP, and by composition or division as CB to CE so is PI to PK, and doubling the consequents as CB to 2CE so PI to PV, and so is <m>\mathrm{P}q</m> to <m>\mathrm{P}m</m>.
+        Therefore the decrement of the line VP, that is, the increment of the line <m>\mathrm{BV}-\mathrm{VP}</m> to the increment of the curve line AP is in a given ratio of CB to 2CE, and therefore (by Cor. Lem. IV<!-- XREF: ch3, Lemma IV, Cor. -->) the lengths <m>\mathrm{BV}-\mathrm{VP}</m> and AP, generated by those increments, are in the same ratio.
+        But if BV be radius, VP is the cosine of the angle BVP or <m>\frac{1}{2}\mathrm{BEP}</m>, and therefore <m>\mathrm{BV}-\mathrm{VP}</m> is the versed sine of the same angle, and therefore in this wheel, whose radius is <m>\frac{1}{2}\mathrm{BV}</m>, <m>\mathrm{BV}-\mathrm{VP}</m> will be double the versed sine of the arc <m>\frac{1}{2}\mathrm{BP}</m>.
+        Therefore AP is to double the versed sine of the arc <m>\frac{1}{2}\mathrm{BP}</m> as 2CE to CB.
+        Q.E.D.
+    </p>
+
+    <p>
+        The line AP in <xref ref="ch12-proposition-48" text="custom">the former of these Propositions</xref> we shall name the <term>cycloid without the globe</term>, the other in <xref ref="ch12-proposition-49" text="custom">the latter Proposition</xref> the <term>cycloid within the globe</term>, for distinction sake.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition XLIX) -->
+    <corollary xml:id="ch12-proposition-49-corollary-1">
+        <statement>
+            <p>
+                Hence if there be described the entire cycloid ASL, and the same be bisected in S, the length<!-- The g of "length" is broken on the page. --> of the part PS will be to the length PV (which is the double of the sine of the angle VBP, when EB is radius) as 2CE to CB, and therefore in a given ratio.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition XLIX) -->
+    <corollary xml:id="ch12-proposition-49-corollary-2">
+        <statement>
+            <p>
+                And the length of the semi-perimeter of the cycloid AS will be equal to a right line which is to the diameter<!-- The a of "diameter" is broken on the page. --> of the wheel BV as 2CE<!-- The lower bar of the E is worn on the page, so that it looks like F. --> to CB.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition L. Problem XXXIII. -->
+    <proposition xml:id="ch12-proposition-50">
+        <title>Problem XXXIII</title>
+        <statement>
+            <p>
+                To cause a pendulous body to oscillate in a given cycloid.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 186 (PDF 192), set at the left of the text -->
+    <figure xml:id="ch12-figure-4">
+        <caption/>
+        <image source="ch12-figure-4" width="35%">
+            <description>
+                <p>
+                    An arc of the exterior globe runs across the top through D, B, A and F.
+                    Below it, the lens-shaped space between two arcs: the upper arc, of the interior globe, runs from S at the left through V and O to Q at the right; the lower arc, the cycloid, runs from S through T and R to Q.
+                    Two concave semi-cycloids come down from A, one to S and one to Q.
+                    A long right line runs from A down through O and R to the centre C at the bottom, and another runs from B through E and V down to C.
+                    The thread runs from A along the semi-cycloid toward S as far as P, and then straight down through V to the body T on the cycloid; a short line joins T to W on the line BC, and a line joins B to P.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let there be given within the globe QVS described with the centre C, the cycloid QRS, bisected in R, and meeting the superficies of the globe with its extreme points Q and S on either hand.
+        Let there be drawn CR bisecting the arc QS in O, and let it be produced to A in such sort that CA may be to CO as CO to CR.
+        About the centre C, with the interval CA, let there be described an exterior globe DAF; and within this globe, by a wheel whose diameter is AO, let there be described two semi-cycloids AQ, AS, touching the interior globe in Q and S, and meeting the exterior globe in A.
+        From that point A, with a thread APT in length equal to the line AR, let the body T depend, and oscillate in such manner between the two
+        <!-- page 187 (PDF 193) -->
+        semi-cycloids AQ, AS, that, as often as the pendulum parts from the perpendicular AR, the upper part of the thread AP may be applied to that semi-cycloid APS towards which the motion tends, and fold itself round that curve line, as if it were some solid obstacle, the remaining part of the same thread PT which has not yet touched the semi-cycloid continuing straight.
+        Then will the weight T oscillate in the given cycloid QRS.
+        Q.E.F.
+    </p>
+
+    <p>
+        For let the thread PT meet the cycloid QRS in T, and the circle QOS in V, and let CV be drawn; and to the rectilinear part of the thread PT from the extreme points P and T let there be erected the perpendiculars BP, TW, meeting the right line CV in B and W.
+        It is evident, from the construction and generation of the similar figures AS, SR, that those perpendiculars PB, TW, cut off from CV the lengths VB, VW equal the diameters of the wheels OA, OR.
+        Therefore TP is to VP (which is double the sine of the angle VBP when <m>\frac{1}{2}\mathrm{BV}</m> is radius) as BW to BV, or <m>\mathrm{AO}+\mathrm{OR}</m> to AO, that is (since CA and CO, CO and CR, and by division AO and OR are proportional), as <m>\mathrm{CA}+\mathrm{CO}</m> to CA, or, if BV be bisected in E, as 2CE to CB.
+        Therefore (by <xref ref="ch12-proposition-49-corollary-1" text="custom">Cor. 1, Prop. XLIX</xref>), the length of the rectilinear part of the thread PT is always equal to the arc of the cycloid PS, and the whole thread APT is always equal to the half of the cycloid APS, that is (by <xref ref="ch12-proposition-49-corollary-2" text="custom">Cor. 2, Prop. XLIX</xref>), to the length AR.
+        And therefore contrariwise, if the string remain always equal to the length AR, the point T will always move in the given cycloid QRS.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. (of Proposition L) -->
+    <corollary xml:id="ch12-proposition-50-corollary">
+        <statement>
+            <p>
+                The string AR is equal to the semi-cycloid AS, and therefore has the same ratio to AC the semi-diameter of the exterior globe as the like semi-cycloid SR has to CO the semi-diameter of the interior globe.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition LI. Theorem XVIII. -->
+    <proposition xml:id="ch12-proposition-51">
+        <title>Theorem XVIII</title>
+        <statement>
+            <p>
+                If a centripetal force tending on all sides to the centre C of a globe, be in all places as the distance of the place from the centre, and by this force alone acting upon it, the body T oscillate (in the manner above described) in the perimeter of the cycloid QRS; I say, that all the oscillations, how unequal soever in themselves, will be performed in equal times.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For upon the tangent TW infinitely produced let fall the perpendicular CX, and join CT.
+        Because the centripetal force with which the body T is impelled towards C is as the distance CT, let this (by Cor. 2<!-- XREF: ch2, Corollary II -->, of the Laws) be resolved into the parts CX, TX, of which CX impelling the body directly from P stretches the thread PT, and by the resistance the thread makes to it is totally employed, producing no other effect; but the other part TX, impelling the body transversely or towards X, directly accelerates the motion in the cycloid.
+        Then it is plain that the acceleration of the body, proportional to this accelerating force, will be every
+        <!-- page 188 (PDF 194) -->
+        moment as the length TX, that is (because CV, WV, and TX, TW proportional to them are given), as the length TW, that is (by <xref ref="ch12-proposition-49-corollary-1" text="custom">Cor. 1, Prop. XLIX</xref>) as the length of the arc of the cycloid TR.
+        If therefore two pendulums APT, <m>\mathrm{A}pt</m>, be unequally drawn aside from the perpendicular AR, and let fall together, their accelerations will be always as the arcs to be described TR, <m>t\mathrm{R}</m>.
+        But the parts described at the beginning of the motion are as the accelerations, that is, as the wholes that are to be described at the beginning, and therefore the parts which remain to be described, and the subsequent accelerations proportional to those parts, are also as the wholes, and so on.
+        Therefore the accelerations, and consequently the velocities generated, and the parts described with those velocities, and the parts to be described, are always as the wholes; and therefore the parts to be described preserving a given ratio to each other will vanish together, that is, the two bodies oscillating will arrive together at the perpendicular AR.
+        And since on the other hand the ascent of the pendulums from the lowest place R through the same cycloidal arcs with a retrograde motion, is retarded in the several places they pass through by the same forces by which their descent was accelerated; it is plain that the velocities of their ascent and descent through the same arcs are equal, and consequently performed in equal times; and, therefore, since the two parts of the cycloid RS and RQ lying on either side of the perpendicular are similar and equal, the two pendulums will perform as well the wholes as the halves of their oscillations in the same times.
+        Q.E.D.
+    </p>
+
+    <!-- Original: unnumbered diagram, page 188 (PDF 194), set at the left of the text -->
+    <figure xml:id="ch12-figure-5">
+        <caption/>
+        <image source="ch12-figure-5" width="30%">
+            <description>
+                <p>
+                    The pendulum of Proposition L again, with two bodies.
+                    Two concave semi-cycloids come down from A at the top, to S at the left and to Q at the right; an arc through V joins their lower ends, and below it the cycloid runs from S through the bodies <m>t</m> and T, drawn as small balls, and through R to Q.
+                    A right line runs from A down through R to the centre C at the bottom.
+                    The thread APT wraps on the left semi-cycloid as far as P and then runs straight to the ball T; a second thread runs from <m>p</m> on the same semi-cycloid to the ball <m>t</m>.
+                    From T the tangent runs through W to X at the right, and a right line from C meets it at right angles at X; right lines join T and V to C.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. (of Proposition LI) -->
+    <corollary xml:id="ch12-proposition-51-corollary">
+        <statement>
+            <p>
+                The force with which the body T is accelerated or retarded in any place T of the cycloid, is to the whole weight of the same body in the highest place S or Q as the arc of the cycloid TR is to the arc SR or QR<!-- As printed: no full stop after "QR" at the end of the corollary. -->
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition LII. Problem XXXIV. -->
+    <proposition xml:id="ch12-proposition-52">
+        <title>Problem XXXIV</title>
+        <statement>
+            <p>
+                To define the velocities of the pendulums in the several places, and the times in which both the entire oscillations, and the several parts of them are performed.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 188 (PDF 194), set at the left of the text -->
+    <figure xml:id="ch12-figure-6">
+        <caption/>
+        <image source="ch12-figure-6" width="24%">
+            <description>
+                <p>
+                    The pendulum again, drawn small.
+                    Two concave semi-cycloids come down from A, to S at the left and to Q at the right; an arc through O joins their lower ends, and below it the cycloid runs from S through the body T, drawn as a small ball, and through R to Q.
+                    A right line runs from A down through O and R to C; the thread runs from A to T.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        About any centre G, with the interval GH equal to the arc of the cycloid RS, describe a semi-circle HKM bisected by the semi-diameter GK.
+        And if a centripetal force proportional to the distance of the places from the centre tend to the centre G, and it be in the perimeter HIK equal to the centripetal force in the perimeter of the globe QOS tending towards its centre, and at the same time that the pendulum T is let fall from the highest place S, a body, as L, is let fall from H to G; then because the
+        <!-- page 189 (PDF 195) -->
+        forces which act upon the bodies are equal at the beginning, and always proportional to the spaces to be described TR, LG, and therefore if TR and LG are equal, are also equal in the places T and L, it is plain that those bodies describe at the beginning equal spaces ST, HL, and therefore are still acted upon equally, and continue to describe equal spaces.
+        Therefore by Prop. XXXVIII<!-- XREF: ch9, Proposition XXXVIII -->, the time in which the body describes the arc ST is to the time of one oscillation, as the arc HI the time in which the body H arrives at L, to the semi-periphery HKM, the time in which the body H will come to M.
+        And the velocity of the pendulous body in the place T is to its velocity in the lowest place R, that is, the velocity of the body H in the place L to its velocity in the place G, or the momentary increment of the line HL to the momentary increment of the line HG (the arcs HI, HK increasing with an equable flux) as the ordinate LI to the radius GK, or as <m>\sqrt{\mathrm{SR}^2 - \mathrm{TR}^2}</m> to SR.
+        Hence, since in unequal oscillations there are described in equal time arcs proportional to the entire arcs of the oscillations, there are obtained from the times given, both the velocities and the arcs described in all the oscillations universally.
+        Which was first required.
+    </p>
+
+    <!-- Original: unnumbered diagram, page 189 (PDF 195), set at the right of the text -->
+    <figure xml:id="ch12-figure-7">
+        <caption/>
+        <image source="ch12-figure-7" width="28%">
+            <description>
+                <p>
+                    A semicircle stands on its diameter MH, with the centre G; M is at the left end, and L and Y lie between G and H.
+                    The semi-diameter GK rises to the top K of the semicircle; the ordinate LI rises from the body L, drawn as a small ball, to I on the arc; and the short perpendicular YZ rises from Y to Z on the arc near H.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let now any pendulous bodies oscillate in different cycloids described within different globes, whose absolute forces are also different; and if the absolute force of any globe QOS be called V, the accelerative force with which the pendulum is acted on in the circumference of this globe, when it begins to move directly towards its centre, will be as the distance of the pendulous body from that centre and the absolute force of the globe conjunctly, that is, as <m>\mathrm{CO} \times \mathrm{V}</m>.
+        Therefore the lineola HY, which is as this accelerated force <m>\mathrm{CO} \times \mathrm{V}</m>, will be described in a given time; and if there be erected the perpendicular YZ meeting the circumference in Z, the nascent arc HZ will denote that given time.
+        But that nascent arc HZ is in the subduplicate ratio of the rectangle GHY, and therefore as <m>\sqrt{\mathrm{GH} \times \mathrm{CO} \times \mathrm{V}}</m><!-- As printed: no full stop after this formula, though the next word "Whence" begins a new sentence. -->
+        Whence the time of an entire oscillation in the cycloid QRS (it being as the semi-periphery HKM, which denotes that entire oscillation, directly; and as the arc HZ which in like manner denotes a given time inversely) will be as GH directly and <m>\sqrt{\mathrm{GH} \times \mathrm{CO} \times \mathrm{V}}</m> inversely; that is, because GH and SR are equal, as <m>\sqrt{\frac{\mathrm{SR}}{\mathrm{CO} \times \mathrm{V}}}</m>, or (by <xref ref="ch12-proposition-50-corollary" text="custom">Cor. Prop. L</xref>,) as <m>\sqrt{\frac{\mathrm{AR}}{\mathrm{AC} \times \mathrm{V}}}</m>.
+        Therefore the oscillations in all globes and cycloids, performed with what absolute forces soever, are in a ratio compounded of the subduplicate ratio of the length of the string directly, and the subduplicate ratio of the distance between the point of suspension and the centre of the globe inversely, and the subduplicate ratio of the absolute force of the globe inversely also<!-- As printed: no full stop after "also" before "Q.E.I." -->
+        Q.E.I.
+    </p>
+
+    <!-- page 190 (PDF 196) -->
+    <!-- Original: Cor. 1 (of Proposition LII) -->
+    <corollary xml:id="ch12-proposition-52-corollary-1">
+        <statement>
+            <p>
+                Hence also the times of oscillating, falling, and revolving bodies may be compared among themselves.
+                For if the diameter of the wheel with which the cycloid is described within the globe is supposed equal to the semi-diameter of the globe, the cycloid will become a right line passing through the centre of the globe, and the oscillation will be changed into a descent and subsequent ascent in that right line.
+                Whence there is given both the time of the descent from any place to the centre, and the time equal to it in which the body revolving uniformly about the centre of the globe at any distance describes an arc of a quadrant<!-- As printed: no full stop after "quadrant" before "For". -->
+                For this time (by Case 2) is to the time of half the oscillation in any cycloid QRS as 1 to
+                <!-- The formula stands alone on the next line, at the left margin. -->
+                <md>
+                    \sqrt{\frac{\mathrm{AR}}{\mathrm{AC}}}.
+                </md>
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition LII) -->
+    <corollary xml:id="ch12-proposition-52-corollary-2">
+        <statement>
+            <p>
+                Hence also follow what Sir <em>Christopher Wren</em> and M. <em>Huygens</em> have discovered concerning the vulgar cycloid.
+                For if the diameter of the globe be infinitely increased, its sphærical superficies will be changed into a plane, and the centripetal force will act uniformly in the direction of lines perpendicular to that plane, and this cycloid of our's will become the same with the common cycloid.
+                But in that case the length of the arc of the cycloid between that plane and the describing point will become equal to four times the versed sine of half the arc of the wheel between the same plane and the describing point, as was discovered by Sir <em>Christopher Wren</em>.
+                And a pendulum between two such cycloids will oscillate in a similar and equal cycloid in equal times, as M. <em>Huygens</em> demonstrated.
+                The descent of heavy bodies also in the time of one oscillation will be the same as M. <em>Huygens</em> exhibited.
+            </p>
+        </statement>
+    </corollary>
+
+    <p>
+        The propositions here demonstrated are adapted to the true constitution of the Earth, in so far as wheels moving in any of its great circles will describe, by the motions of nails fixed in their perimeters, cycloids without the globe; and pendulums, in mines and deep caverns of the Earth, must oscillate in cycloids within the globe, that those oscillations may be performed in equal times.
+        For gravity (as will be shewn in <xref ref="part-3" text="custom">the third book</xref>) decreases in its progress from the superficies of the Earth; upwards in a duplicate ratio of the distances from the centre of the Earth; downwards in a simple ratio of the same.
+    </p>
+
+    <!-- Original: Proposition LIII. Problem XXXV. -->
+    <proposition xml:id="ch12-proposition-53">
+        <title>Problem XXXV</title>
+        <statement>
+            <p>
+                Granting the quadratures of curvilinear figures, it is required to find the forces with which bodies moving in given curve lines may always perform their oscillations in equal times.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the body T oscillate in any curve line STRQ, whose axis is AR passing through the centre of force C.
+        Draw TX touching that curve in any place of the body T, and in that tangent TX take TY equal to the arc TR.
+        The length of that arc is known from the common methods used
+        <!-- page 191 (PDF 197) -->
+        for the quadratures of figures.
+        From the point Y draw the right line YZ perpendicular to the tangent.
+        Draw CT meeting that perpendicular in Z, and the centripetal force will be proportional to the right line TZ.
+        Q.E.I.
+    </p>
+
+    <!-- Original: unnumbered diagram, page 191 (PDF 197), set at the right of the text -->
+    <figure xml:id="ch12-figure-8">
+        <caption/>
+        <image source="ch12-figure-8" width="28%">
+            <description>
+                <p>
+                    Two concave curves come down from A at the top, one to each side; P is on the right-hand one.
+                    Below them the curve line runs from Q at the left through R to S at the right; the body T, drawn as a small ball, is on it to the right of R.
+                    The axis runs from A straight down through R to the centre C at the bottom.
+                    The thread runs from P down to T; the tangent at T runs down to the left through Y to X; a short perpendicular YZ drops from Y to Z on the right line TC.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For if the force with which the body is attracted from T towards C be expressed by the right line TZ taken proportional to it, that force will be resolved into two forces TY, YZ, of which YZ drawing the body in the direction of the length of the thread PT, does not at all change its motion; whereas the other force TY directly accelerates or retards its motion<!-- The o of "motion" is broken on the page. --> in the curve STRQ<!-- As printed: no full stop after "STRQ" before "Wherefore". -->
+        Wherefore since that force is as the space to be described TR, the accelerations or retardations of the body in describing two proportional parts (a greater and a less) of two oscillations, will be always as those parts, and therefore will cause those parts to be described together.
+        But bodies which continually describe together parts proportional to the wholes, will describe the wholes together also.
+        Q.E.D.
+    </p>
+
+    <!-- Original: unnumbered diagram, page 191 (PDF 197), set at the right of Cor. 1 -->
+    <figure xml:id="ch12-figure-9">
+        <caption/>
+        <image source="ch12-figure-9" width="21%">
+            <description>
+                <p>
+                    A circular arc runs from Q at the left through R toward S at the upper right; the body T, drawn as a small ball, is on it near S.
+                    The thread AT runs from A at the top to T, and the vertical AR runs down from A through N to R.
+                    The sine TN is a horizontal right line from T to N.
+                    The tangent at T runs down to the left through Y; the perpendicular YZ and the line TZ meet at Z, below at the right.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. 1 (of Proposition LIII) -->
+    <corollary xml:id="ch12-proposition-53-corollary-1">
+        <statement>
+            <p>
+                Hence if the body T, hanging by a rectilinear thread AT from the centre A, describe the circular arc STRQ, and in the mean time be acted on by any force tending downwards with parallel directions, which is to the uniform force of gravity as the arc TR to its sine TN, the times of the several oscillations will be equal.
+                For because TZ, AR are parallel, the triangles ATN, ZTY are similar; and therefore TZ will be to AT as TY to TN; that is, if the uniform force of gravity be expressed by the given length AT, the force TZ, by which the oscillations become isochronous, will be to the force of gravity AT, as the arc TR equal to TY is to TN the sine of that arc.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition LIII) -->
+    <corollary xml:id="ch12-proposition-53-corollary-2">
+        <statement>
+            <p>
+                And therefore in clocks, if forces were impressed by some machine upon the pendulum which preserves the motion, and so compounded with the force of gravity that the whole force tending downwards should be always as a line produced by applying the rectangle under the arc TR and the radius AR to the sine TN, all the oscillations will become isochronous.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition LIV. Problem XXXVI. -->
+    <proposition xml:id="ch12-proposition-54">
+        <title>Problem XXXVI</title>
+        <statement>
+            <p>
+                Granting the quadratures of curvilinear figures, it is required to find the times in which bodies by means of any centripetal force will descend or ascend in any curve lines described in a plane passing through the centre of force.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the body descend from any place S, and move in any curve <m>\mathrm{ST}t\mathrm{R}</m> given in a plane passing through the centre of force C.
+        Join CS, and let
+        <!-- page 192 (PDF 198) -->
+        it be divided into innumerable equal parts, and let <m>\mathrm{D}d</m> be one of those parts.
+        From the centre C, with the intervals CD, <m>\mathrm{C}d</m>, let the circles DT, <m>dt</m> be described, meeting the curve line <m>\mathrm{ST}t\mathrm{R}</m> in T and <m>t</m>.
+        And because the law of centripetal force is given, and also the altitude CS from which the body at first fell, there will be given the velocity of the body in any other altitude CT (by Prop. XXXIX<!-- XREF: ch9, Proposition XXXIX -->).
+        But the time in which the body describes the lineola <m>\mathrm{T}t</m> is as the length of that lineola, that is, as the secant of the angle <m>t\mathrm{TC}</m> directly, and the velocity inversely.
+        Let the ordinate DN, proportional to this time, be made perpendicular to the right line CS at the point D, and because <m>\mathrm{D}d</m> is given, the rectangle <m>\mathrm{D}d \times \mathrm{DN}</m>, that is, the area <m>\mathrm{DN}nd</m>, will be proportional to the same time.
+        Therefore if <m>\mathrm{PN}n</m> be a curve line in which the point N is perpetually found, and its asymptote be the right line SQ standing upon the line CS at right angles, the area SQPND will be proportional to the time in which the body in its descent hath described the line ST; and therefore that area being found, the time is also given.
+        Q.E.I.
+    </p>
+
+    <!-- Original: unnumbered diagram, page 192 (PDF 198), set at the left of the text -->
+    <figure xml:id="ch12-figure-10">
+        <caption/>
+        <image source="ch12-figure-10" width="31%">
+            <description>
+                <p>
+                    The right line SC runs straight down from S at the top to the centre C at the bottom, and the asymptote SQ runs from S to the right.
+                    The curve the body descends runs from S down to the left through T and <m>t</m> to R.
+                    Dotted arcs about C join T to D and <m>t</m> to <m>d</m> on SC, and dotted lines run from T and <m>t</m> down to C.
+                    The ordinates DN and <m>dn</m> run to the right from D and <m>d</m> to the curve through N and <m>n</m>, which bends up toward Q.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Proposition LV. Theorem XIX. -->
+    <proposition xml:id="ch12-proposition-55">
+        <title>Theorem XIX</title>
+        <statement>
+            <p>
+                If a body move in any curve superficies, whose axis passes through the centre of force, and from the body a perpendicular be let fall upon the axis; and a line parallel and equal thereto be drawn from any given point of the axis; I say, that this parallel line will describe an area proportional to the time.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 192 (PDF 198), set at the left of the text -->
+    <figure xml:id="ch12-figure-11">
+        <caption/>
+        <image source="ch12-figure-11" width="38%">
+            <description>
+                <p>
+                    A bowl-shaped curve superficies, drawn as a half ellipsoid with its rim an ellipse through B at the left and L at the right.
+                    The axis runs from O at the middle of the rim straight down through M, N and K (the bottom of the bowl) to the centre C far below.
+                    On the inside of the bowl a dotted trajectory runs from S through the body T, drawn as a small ball, toward R.
+                    In the plane of the rim, dotted lines join O to A and to P, and a dotted curve, the projection, runs from A to P.
+                    A dotted line runs down from P through H and T to F, parallel to the axis; dotted lines join T to N and H to I and M.
+                    The right line TC runs from T down to C, with G on it; a short dotted line joins G to F.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let BKL be a curve superficies, T a body revolving in it, STR a trajectory which the body describes in the same, S the beginning of the trajectory, OMK the axis of the curve superficies, TN a right line let fall perpendicularly from the body to the axis; OP a line parallel and equal thereto drawn from the given point O in the axis; AP the orthographic projection of the trajectory described by the point P in the plane AOP in which the revolving line OP is found; A the beginning of that projection, answering to the point S; TC a right line drawn from the body to the centre; TG a part thereof proportional to the centripetal force with which the body tends towards the centre C; TM a right line perpendicular to the curve superficies; TI a part thereof proportional to the force of pressure with which the body urges
+        <!-- page 193 (PDF 199) -->
+        the superficies, and therefore with which it is again repelled by the superficies towards M; PTF a right line parallel to the axis and passing through the body, and GF, IH right lines let fall perpendicularly from the points G and I upon that parallel PHTF.
+        I say, now, that the area AOP, described by the radius OP from the beginning of the motion, is proportional to the time.
+        For the force TG (by Cor. 2<!-- XREF: ch2, Corollary II -->, of the Laws of Motion) is resolved into the forces TF, FG; and the force TI into the forces TH, HI; but the forces TF, TH, acting in the direction of the line PF perpendicular to the plane AOP, introduce no change in the motion of the body but in a direction perpendicular to that plane.
+        Therefore its motion, so far as it has the same direction with the position of the plane, that is, the motion of the point P, by which the projection AP of the trajectory is described in that plane, is the same as if the forces TF, TH were taken away, and the body were acted on by the forces FG, HI alone; that is, the same as if the body were to describe in the plane AOP the curve AP by means of a centripetal force tending to the centre O, and equal to the sum of the forces FG and HI.
+        But with such a force as that (by Prop. 1<!-- As printed: "Prop. 1", with an arabic figure where the book writes proposition numbers in roman numerals (Prop. I). --><!-- XREF: ch4, Proposition I -->) the area AOP will be described proportional to the time.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. (of Proposition LV) -->
+    <corollary xml:id="ch12-proposition-55-corollary">
+        <statement>
+            <p>
+                By the same reasoning, if a body, acted on by forces tending to two or more centres in any the same right line CO, should describe in a free space any curve line ST, the area AOP would be always proportional to the time.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition LVI. Problem XXXVII. -->
+    <proposition xml:id="ch12-proposition-56">
+        <title>Problem XXXVII</title>
+        <statement>
+            <p>
+                Granting the quadratures of curvilinear figures, and supposing that there are given both the law of centripetal force tending to a given centre, and the curve superficies whose axis passes through that centre; it is required to find the trajectory which a body will describe in that superficies, when going off from a given place with a given velocity,<!-- The mark after "velocity" is faint; read as a comma, since the clause runs on with "and". --> and in a given direction in that superficies.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 193 (PDF 199), set at the right of the text -->
+    <figure xml:id="ch12-figure-12">
+        <caption/>
+        <image source="ch12-figure-12" width="40%">
+            <description>
+                <p>
+                    The bowl-shaped curve superficies of Proposition LV again, its rim an ellipse through B at the left and L at the right.
+                    The axis runs from O at the middle of the rim straight down through N and K to the centre C far below.
+                    On the inside of the bowl a dotted trajectory runs from S through the body T, drawn inside a little dotted circle, toward R.
+                    In the plane of the rim a dotted curve runs from A to P, with Q beside P and a small dotted ellipse about it; dotted lines join O to P and to the point next to it.
+                    A dotted line runs down from P to T, a dotted line joins T to N, and a dotted line runs from T down to C.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The last construction remaining, let the body T go from the given place S, in the direction of a line given by position, and turn into the trajectory sought STR, whose orthographic projection in the plane BDO<!-- As printed: "BDO"; the diagram has no point D, and the projection is said to lie in the plane AOP below. --> is AP.
+        And from the given velocity of the body in the altitude SC, its velocity in any other altitude TC will be also given.
+        With that velocity, in a given moment of time, let the body describe the particle <m>\mathrm{T}t</m> of its trajectory, and let <m>\mathrm{P}p</m> be the projection of that particle described in the plane AOP.
+        Join <m>\mathrm{O}p</m>, and a little circle being described upon the curve superficies about the centre T
+        <!-- page 194 (PDF 200) -->
+        with the interval <m>\mathrm{T}t</m> let the projection of that little circle in the plane AOP be the ellipsis <m>p\mathrm{Q}</m>.
+        And because the magnitude of that little circle <m>\mathrm{T}t</m>, and TN or PO its distance from the axis CO is also given, the ellipsis <m>p\mathrm{Q}</m> will be given both in kind and magnitude, as also its position to the right line PO.
+        And since the area <m>\mathrm{PO}p</m> is proportional to the time, and therefore given because the time is given, the angle <m>\mathrm{PO}p</m> will be given.
+        And thence will be given <m>p</m> the common intersection of the ellipsis and the right line <m>\mathrm{O}p</m>, together with the angle <m>\mathrm{OP}p</m>, in which the projection <m>\mathrm{AP}p</m> of the trajectory cuts the line OP.
+        But from thence (by conferring <xref ref="ch10-proposition-41" text="custom">Prop. XLI</xref>, with <xref ref="ch10-proposition-41-corollary-2" text="custom">its 2d Cor.</xref>) the manner of determining the curve <m>\mathrm{AP}p</m> easily appears.
+        Then from the several points P of that projection erecting to the plane AOP, the perpendiculars PT meeting the curve superficies in T, there will be given the several points T of the trajectory.
+        Q.E.I.
     </p>
 </chapter>
