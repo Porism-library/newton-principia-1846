@@ -1,0 +1,41 @@
+entry: ch25
+decisions:
+  - pdf_page: 376
+    where: "Figures 1 and 2 (PDF 376 and 378), descriptions"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: figure
+    note: "Both drawings show four dotted circles, BGM, CHN, DIO and EKP, as the text names them; F and L stand on the solid circle AFL. The descriptions counted five dotted circles."
+  - pdf_page: 377
+    where: "Prop. LI, demonstration: \"the several parts of he infinite right line\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'parts of he'
+    corrected: 'parts of the'
+    prints: '"he"'
+    means: '"the"'
+    note: "the page shows a blank where the t should stand; only 'the' fits. The 'As printed' comment was taken out."
+  - pdf_page: 382
+    where: "Prop. LII, Scholium: \"uniform density and fluidity; I mean, that the fluid is such\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: markup
+    note: "The sentence says what is assumed of the fluid; it does not introduce a name."
+  - pdf_page: 383
+    where: "Prop. LII, Scholium: \"astronomical obsertion\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'astronomical obsertion'
+    corrected: 'astronomical observation'
+    prints: '"obsertion"'
+    means: '"observation"'
+    note: "the page prints 'obser-' at the end of one line and 'tion.' at the start of the next. The 'As printed' comment was taken out."
+summary: "The reviewer found the prose right word for word; the one error was in two figure descriptions, which counted five dotted circles for four. Two slips of the original are corrected with notes. The worker stopped before this step and before a second review, so the findings were checked on the page images and applied by Claude (claude-opus-5-6) at Zach's request."
