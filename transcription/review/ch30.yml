@@ -1,0 +1,23 @@
+entry: ch30
+decisions:
+  - pdf_page: 446
+    where: "Proposition II, Corollary, second sentence"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the zoom shows 'the sine of the sums of the angles' clearly, as transcribed; the plural is awkward wording rather than a certain slip (the sense, one sum FTN + ATN, is unaffected), so it stays as printed with no note"
+  - pdf_page: 446
+    where: "Proposition II, argument: 'the demonstration of the last Proportion'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'last Proportion'
+    corrected: 'last Proposition'
+    prints: '"Proportion"'
+    means: '"Proposition"'
+    reason: 'The demonstration referred to is that of Proposition I, where FTN and ATN are shown to be the mean and true distances.'
+    note: "the page prints 'Propor-tion' across the line end (zoomed); only 'Proposition' fits 'the demonstration of the last ...', and the link already targets Proposition I; the old 'As printed' comment was replaced by CORRECTED 1"
+summary: "One finding (codex, 'sums') checked on the page and rejected: the page prints it and it is not a certain slip. The slip 'Proportion' for 'Proposition' (PDF 446), recorded in the notes, is marked for correction; the other 'as printed' punctuation comments are left as they are."
