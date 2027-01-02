@@ -14,6 +14,18 @@
             \newcommand{\earth}{\text{♁}}
             \newcommand{\venus}{\text{♀}}
             \newcommand{\mercury}{\text{☿}}
+            \newcommand{\aries}{\text{♈}}
+            \newcommand{\taurus}{\text{♉}}
+            \newcommand{\gemini}{\text{♊}}
+            \newcommand{\cancer}{\text{♋}}
+            \newcommand{\leo}{\text{♌}}
+            \newcommand{\virgo}{\text{♍}}
+            \newcommand{\libra}{\text{♎}}
+            \newcommand{\scorpio}{\text{♏}}
+            \newcommand{\sagittarius}{\text{♐}}
+            \newcommand{\capricornus}{\text{♑}}
+            \newcommand{\aquarius}{\text{♒}}
+            \newcommand{\pisces}{\text{♓}}
         </macros>
     </docinfo>
 
