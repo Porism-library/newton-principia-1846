@@ -1,0 +1,111 @@
+entry: ch13
+decisions:
+  - pdf_page: 203
+    where: "Prop. LIX, demonstration: \"ratio of the ody S\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'ratio of the ody'
+    corrected: 'ratio of the body'
+    prints: '"ody"'
+    means: '"body"'
+    note: "the page shows a blank where the b should stand; only 'body' fits. The 'As printed' comment was taken out."
+  - pdf_page: 203
+    where: "Prop. LX, demonstration: \"diminished in a ratio sesquiplicate to the former ratio\""
+    reviewers: [codex]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'a ratio sesquiplicate to'
+    corrected: 'a ratio sub-sesquiplicate to'
+    prints: '"sesquiplicate"'
+    means: '"sub-sesquiplicate"'
+    reason: 'By Prop. XV the periodic times are in the sesquiplicate ratio of the axes, so the axes are in the sub-sesquiplicate ratio of the times; only so is the ratio of S to $\mathrm{S}+\mathrm{P}$ triplicate to it, as the sentence goes on to say.'
+    note: "checked again from the start: the time changes as (S/(S+P))^(1/2), so the axis changes as (S/(S+P))^(1/3), and S : S + P is the triplicate of that. With 'sesquiplicate' it would be (S/(S+P))^(3/4). The translation uses the word 'sub-sesquiplicate' on PDF 410."
+  - pdf_page: 205
+    where: "Prop. LXIV, paragraph \"Let now a third body S\": \"The remaining accelerative forces SD and DL\""
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'forces SD and DL'
+    corrected: 'forces SD and SD'
+    prints: '"SD and DL"'
+    means: '"SD and SD"'
+    reason: 'ST was resolved into SD and DT, and SL into SD and DL. DT and DL have been dealt with, so the two forces SD remain, as the motive forces $\mathrm{SD}\times\mathrm{T}$ and $\mathrm{SD}\times\mathrm{L}$ show.'
+    note: "the page clearly prints 'SD and DL'. The 'As printed' comment was taken out."
+  - pdf_page: 209
+    where: "Prop. LXVI, Case 1 and Cor. 5, 7, 10, 17, 20 (PDF 209, 211, 213, 215, 217, 219): sentences cut in two by a diagram"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: structure
+    note: "On each of the six pages the sentence runs on below the diagram. The two halves are one paragraph now, and the diagram follows it, with a comment saying where it is printed."
+  - pdf_page: 212
+    where: "Prop. LXVI, Cor. 6: \"increased and diminshed by turns\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'diminshed'
+    corrected: 'diminished'
+    prints: '"diminshed"'
+    means: '"diminished"'
+    note: "the page clearly prints 'diminshed'. The 'As printed' comment was taken out."
+  - pdf_page: 215
+    where: "Prop. LXVI, Cor. 12: \"these corrollaries\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'corrollaries'
+    corrected: 'corollaries'
+    prints: '"corrollaries"'
+    means: '"corollaries"'
+    note: "the page clearly prints 'corrollaries'. The 'As printed' comment was taken out."
+  - pdf_page: 218
+    where: "Prop. LXVI, Cor. 18: \"a fluid annulus, or ring\" and \"the nodes of this annulus\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: markup
+    note: "These are not definitions: 'annulus, or ring' describes a shape, and 'nodes' is already used for the same thing in Case 2 and Cor. 10 and 11."
+  - pdf_page: 222
+    where: "Prop. LXVIII, demonstration: \"attracted acccording to\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'acccording'
+    corrected: 'according'
+    prints: '"acccording"'
+    means: '"according"'
+    note: "the page prints three c's. The 'As printed' comment was taken out."
+  - pdf_page: 223
+    where: "Prop. LXIX, Cor. 3: \"that great body describe\" and \"the absolute forces of those bodies\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: other
+    note: "The b of 'body' and part of the o of 'of' are lost at the left edge of the page. The readings are right; a comment at each place now says so."
+  - pdf_page: 223
+    where: "Prop. LXIX, Cor. 3: \"This appears from Cor. of Prop. XLVIII\""
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'Cor. of Prop. XLVIII'
+    corrected: 'Cor. of Prop. LXVIII'
+    prints: '"Prop. XLVIII"'
+    means: '"Prop. LXVIII"'
+    reason: 'Prop. XLVIII, on a wheel rolling upon a globe, has no corollary. The one corollary of Prop. LXVIII treats lesser bodies that revolve about a great one in orbits near to ellipses, as here.'
+    note: "the page clearly prints 'XLVIII'. One reviewer named Prop. LXVIII, the other found the reference impossible and left the number open. Prop. LXVIII stands one page before, has a single corollary, called only 'Cor.' as in the reference, and its subject is that of Cor. 3. The XREF comment to ch12 became a reference to that corollary."
+summary: "The transcription follows the page throughout. Seven slips of the original are corrected with notes, two of which change the sense of a demonstration and one a reference; six paragraphs that a diagram cut in two are whole again. The worker stopped before this step, so the findings were checked on the page images and applied by Claude (claude-opus-5-6) at Zach's request."

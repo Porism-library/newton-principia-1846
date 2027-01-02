@@ -142,7 +142,7 @@
     </proposition>
 
     <p>
-        For, by the demonstration of <xref ref="ch13-proposition-58" text="custom">the last Proposition</xref>, the times in which any similar arcs PQ and <m>pq</m> are described are in a subduplicate ratio of the distances CP and SP, or <m>sp</m>, that is, in a subduplicate ratio of the ody<!-- As printed: "ody" for "body"; the b is missing, with a blank in its place. --> S to the sum of the bodies <m>\mathrm{S}+\mathrm{P}</m>.
+        For, by the demonstration of <xref ref="ch13-proposition-58" text="custom">the last Proposition</xref>, the times in which any similar arcs PQ and <m>pq</m> are described are in a subduplicate ratio of the distances CP and SP, or <m>sp</m>, that is, in a subduplicate ratio of the body<fn xml:id="ch13-corrected-1">The original prints <q>ody</q>, an apparent typo for <q>body</q>.</fn> S to the sum of the bodies <m>\mathrm{S}+\mathrm{P}</m>.
         And by composition of ratios, the sums of the times in which all the similar arcs PQ and <m>pq</m> are described, that is, the whole times in which the whole similar figures are described are in the same subduplicate ratio.
         Q.E.D.
     </p>
@@ -159,7 +159,7 @@
 
     <p>
         For if the ellipses described were equal to each other, their periodic times by <xref ref="ch13-proposition-59" text="custom">the last Theorem</xref> would be in a subduplicate ratio of the body S to the sum of the bodies <m>\mathrm{S}+\mathrm{P}</m>.
-        Let the periodic time in the latter ellipsis be diminished in that ratio, and the periodic times will become equal; but, by Prop. XV<!-- XREF: ch5, Proposition XV -->, the principal axis of the ellipsis will be diminished in a ratio sesquiplicate to the former ratio; that is, in a ratio to which the ratio of S to <m>\mathrm{S}+\mathrm{P}</m> is triplicate; and therefore that axis will be to the principal axis of the other ellipsis as the first of two mean proportionals between <m>\mathrm{S}+\mathrm{P}</m> and S to <m>\mathrm{S}+\mathrm{P}</m>.
+        Let the periodic time in the latter ellipsis be diminished in that ratio, and the periodic times will become equal; but, by Prop. XV<!-- XREF: ch5, Proposition XV -->, the principal axis of the ellipsis will be diminished in a ratio sub-sesquiplicate<fn xml:id="ch13-corrected-2">The original prints <q>sesquiplicate</q>, an apparent typo for <q>sub-sesquiplicate</q>. By Prop. XV the periodic times are in the sesquiplicate ratio of the axes, so the axes are in the sub-sesquiplicate ratio of the times; only so is the ratio of S to <m>\mathrm{S}+\mathrm{P}</m> triplicate to it, as the sentence goes on to say.</fn> to the former ratio; that is, in a ratio to which the ratio of S to <m>\mathrm{S}+\mathrm{P}</m> is triplicate; and therefore that axis will be to the principal axis of the other ellipsis as the first of two mean proportionals between <m>\mathrm{S}+\mathrm{P}</m> and S to <m>\mathrm{S}+\mathrm{P}</m>.
         And inversely the principal axis of the ellipsis described about the movable body will be to the principal axis of that described round the immovable as <m>\mathrm{S}+\mathrm{P}</m> to the first of two mean proportionals between <m>\mathrm{S}+\mathrm{P}</m> and S.
         Q.E.D.
     </p>
@@ -258,7 +258,7 @@
         Let now a third body S attract the two former T and L with the accelerative forces ST, SL, and let it be attracted again by them.
         The force ST (by Cor. 2<!-- XREF: ch2, Corollary II -->, of the Laws of Motion) is resolved into the forces SD, DT; and the force SL into the forces SD and DL.
         Now the forces DT, DL, which are as their sum TL, and therefore as the accelerative forces with which the bodies T and L attract each other mutually, added to the forces of the bodies T and L, the first to the first, and the last to the last, compose forces proportional to the distances DT and DL as before, but only greater than those former forces: and therefore (by Cor. 1, Prop. X<!-- XREF: ch4, Proposition X, Cor. 1 -->, and Cor. 1, and 8, Prop. IV<!-- XREF: ch4, Proposition IV, Cors. 1 and 8 -->) they will cause those bodies to describe ellipses as before, but with a swifter motion.
-        The remaining accelerative forces SD and DL<!-- As printed: "SD and DL"; the remaining forces are the two forces SD, as the motive forces SD × T and SD × L that follow show, so "SD and SD" is probably meant. -->, by the motive forces <m>\mathrm{SD}\times\mathrm{T}</m> and <m>\mathrm{SD}\times\mathrm{L}</m>, which are as the bodies attracting those bodies equally and in the direction of the lines TI, LK parallel to DS, do not at all change their situations with respect to one another, but cause them equally to approach to the line IK; which must be imagined drawn through the middle of the body S, and perpendicular to the line DS.
+        The remaining accelerative forces SD and SD<fn xml:id="ch13-corrected-3">The original prints <q>SD and DL</q>, an apparent typo for <q>SD and SD</q>. ST was resolved into SD and DT, and SL into SD and DL. DT and DL have been dealt with, so the two forces SD remain, as the motive forces <m>\mathrm{SD}\times\mathrm{T}</m> and <m>\mathrm{SD}\times\mathrm{L}</m> show.</fn>, by the motive forces <m>\mathrm{SD}\times\mathrm{T}</m> and <m>\mathrm{SD}\times\mathrm{L}</m>, which are as the bodies attracting those bodies equally and in the direction of the lines TI, LK parallel to DS, do not at all change their situations with respect to one another, but cause them equally to approach to the line IK; which must be imagined drawn through the middle of the body S, and perpendicular to the line DS.
         But that approach to the line
         <!-- page 200 (PDF 206) -->
         IK will be hindered by causing the system of the bodies T and L on one side, and the body S on the other, with proper velocities, to revolve round the common centre of gravity C.
@@ -379,24 +379,6 @@
             the exterior orbit ESE.
             Let SK be the mean distance of the bodies P and S; and let the accelerative attraction of the body P towards S, at that mean distance, be expressed by that line SK.
             Make SL to SK as the
-        </p>
-
-    <!-- Original: unnumbered diagram, page 203 (PDF 209), across the page -->
-    <figure xml:id="ch13-figure-4">
-        <caption/>
-        <image source="ch13-figure-4" width="70%">
-            <description>
-                <p>
-                    At the left, a short arc of the exterior orbit runs from E at the top down through the body S to E at the bottom.
-                    At the right, the interior orbit is a circle about the body T, lettered C at the top, B at the right, D at the bottom and A at the left; the body P is on it at the upper left, and K is marked inside the circle below C.
-                    A dotted right line runs from S through A, N and T to B, and on to M beyond the circle; N is a small cross just to the left of T.
-                    A second dotted line runs from S through P and K to L, above and to the right of the circle; a dotted line comes down from L to M, and a dotted line joins P to T.
-                </p>
-            </description>
-        </image>
-    </figure>
-
-    <p>
         square of SK to the square of SP, and SL will be the accelerative attraction of the body P towards S at any distance SP.
         Join PT, and draw LM parallel to it meeting ST in M; and the attraction SL will be resolved (by Cor. 2<!-- XREF: ch2, Corollary II -->, of the Laws of Motion) into the attractions SM, LM.
         And so the body P will be urged with a threefold accelerative force.
@@ -412,6 +394,21 @@
         elliptical figure before-mentioned upon two accounts; first because that force is not directed from P to T; and, secondly, because it is not reciprocally proportional to the square of the distance PT.
         These things being premised, it is manifest that the areas are then most nearly proportional to the times, when that third force is the least possible, the rest preserving their former quantity; and that the orbit PAB does then approach nearest to the elliptical figure above-mentioned, when both the second and third, but especially the third force, is the least possible; the first force remaining in its former quantity.
     </p>
+
+    <!-- Original: unnumbered diagram, page 203 (PDF 209), across the page; printed in the middle of the paragraph before it -->
+    <figure xml:id="ch13-figure-4">
+        <caption/>
+        <image source="ch13-figure-4" width="70%">
+            <description>
+                <p>
+                    At the left, a short arc of the exterior orbit runs from E at the top down through the body S to E at the bottom.
+                    At the right, the interior orbit is a circle about the body T, lettered C at the top, B at the right, D at the bottom and A at the left; the body P is on it at the upper left, and K is marked inside the circle below C.
+                    A dotted right line runs from S through A, N and T to B, and on to M beyond the circle; N is a small cross just to the left of T.
+                    A second dotted line runs from S through P and K to L, above and to the right of the circle; a dotted line comes down from L to M, and a dotted line joins P to T.
+                </p>
+            </description>
+        </image>
+    </figure>
 
     <p>
         Let the accelerative attraction of the body T towards S be expressed by the line SN; then if the accelerative attractions SM and SN were equal, these, attracting the bodies T and P equally and in parallel directions would not at all change their situation with respect to each other.
@@ -482,9 +479,11 @@
             <p>
                 Hence the body P, <foreign xml:lang="la">cæteris paribus</foreign>, goes farther from the body T at the quadratures than at the conjunction and opposition.
                 This is said,
+                however, supposing no regard had to the motion of eccentricity.
+                For if the orbit of the body P be eccentrical, its eccentricity (as will be shewn presently by <xref ref="ch13-proposition-66-corollary-9" text="custom">Cor. 9</xref>) will be greatest when the apsides are in the syzygies; and thence it may sometimes come to pass that the body P, in its near approach to the farther apsis, may go farther from the body T at the syzygies than at the quadratures.
             </p>
 
-            <!-- Original: unnumbered diagram, page 205 (PDF 211), across the page; the diagram of page 203 (PDF 209) printed again -->
+            <!-- Original: unnumbered diagram, page 205 (PDF 211), across the page; the diagram of page 203 (PDF 209) printed again; printed in the middle of the paragraph before it -->
             <figure xml:id="ch13-figure-5">
                 <caption/>
                 <image source="ch13-figure-5" width="70%">
@@ -498,11 +497,6 @@
                     </description>
                 </image>
             </figure>
-
-            <p>
-                however, supposing no regard had to the motion of eccentricity.
-                For if the orbit of the body P be eccentrical, its eccentricity (as will be shewn presently by <xref ref="ch13-proposition-66-corollary-9" text="custom">Cor. 9</xref>) will be greatest when the apsides are in the syzygies; and thence it may sometimes come to pass that the body P, in its near approach to the farther apsis, may go farther from the body T at the syzygies than at the quadratures.
-            </p>
         </statement>
     </corollary>
 
@@ -514,7 +508,7 @@
                 <!-- page 206 (PDF 212) -->
                 the body P is retained in its orbit, is increased at the quadratures by the addition caused by the force LM, and diminished at the syzygies by the subduction caused by the force KL, and, because the force KL is greater than LM, it is more diminished than increased; and, moreover, since that centripetal force (by Cor. 2, Prop. IV<!-- XREF: ch4, Proposition IV, Cor. 2 -->) is in a ratio compounded of the simple ratio of the radius TP directly, and the duplicate ratio of the periodical time inversely; it is plain that this compounded ratio is diminished by the action of the force KL; and therefore that the periodical time, supposing the radius of the orbit PT to remain the same, will be increased, and that in the subduplicate of that ratio in which the centripetal force is diminished; and, therefore, supposing this radius increased or diminished, the periodical time will be increased more or diminished less than in the sesquiplicate ratio of this radius, by Cor. 6, Prop. IV<!-- XREF: ch4, Proposition IV, Cor. 6 -->.
                 If that force of the central body should gradually decay, the body P being less and less attracted would go farther and farther from the centre T; and, on the contrary, if it were increased, it would draw nearer to it.
-                Therefore if the action of the distant body S, by which that force is diminished, were to increase and decrease by turns, the radius TP will be also increased and diminshed<!-- As printed: "diminshed" for "diminished". --> by turns; and the periodical time will be increased and diminished in a ratio compounded of the sesquiplicate ratio of the radius, and of the subduplicate of that ratio in which the centripetal force of the central body T is diminished or increased, by the increase or decrease of the action of the distant body S.
+                Therefore if the action of the distant body S, by which that force is diminished, were to increase and decrease by turns, the radius TP will be also increased and diminished<fn xml:id="ch13-corrected-4">The original prints <q>diminshed</q>, an apparent typo for <q>diminished</q>.</fn> by turns; and the periodical time will be increased and diminished in a ratio compounded of the sesquiplicate ratio of the radius, and of the subduplicate of that ratio in which the centripetal force of the central body T is diminished or increased, by the increase or decrease of the action of the distant body S.
             </p>
         </statement>
     </corollary>
@@ -532,9 +526,11 @@
                 of the line of the apsides depends upon both of these causes conjunctly, so that it either goes forwards or backwards in proportion to the excess of one of these causes above the other.
                 Therefore since the force KL in the syzygies is almost twice as great as the force LM in the quadratures, the excess will be on the side of the force KL, and by consequence the line of the apsides will be carried forwards.
                 The truth of this and <xref ref="ch13-proposition-66-corollary-6" text="custom">the foregoing</xref>
+                Corollary will be more easily understood by conceiving the system of the two bodies T and P to be surrounded on every side by several bodies S, S, S, <etc/>, disposed about the orbit ESE.
+                For by the actions of these bodies the action of the body T will be diminished on every side, and decrease in more than a duplicate ratio of the distance.
             </p>
 
-            <!-- Original: unnumbered diagram, page 207 (PDF 213), across the page; the diagram of Proposition LXVI again, with no letter at the upper end of the arc through S -->
+            <!-- Original: unnumbered diagram, page 207 (PDF 213), across the page; the diagram of Proposition LXVI again, with no letter at the upper end of the arc through S; printed in the middle of the paragraph before it -->
             <figure xml:id="ch13-figure-6">
                 <caption/>
                 <image source="ch13-figure-6" width="70%">
@@ -548,11 +544,6 @@
                     </description>
                 </image>
             </figure>
-
-            <p>
-                Corollary will be more easily understood by conceiving the system of the two bodies T and P to be surrounded on every side by several bodies S, S, S, <etc/>, disposed about the orbit ESE.
-                For by the actions of these bodies the action of the body T will be diminished on every side, and decrease in more than a duplicate ratio of the distance.
-            </p>
         </statement>
     </corollary>
 
@@ -596,9 +587,14 @@
                 <!-- page 209 (PDF 215) -->
                 arrives at the next node.
                 But if the nodes are situate at the octants after the quadratures, that is, between C and A, D and B, it will appear, from
+                what was just now shewn, that in the passage of the body P from either node to the ninetieth degree from thence, the inclination of the plane is perpetually diminished; then, in the passage through the next 45 degrees to the next quadrature, the inclination is increased; and afterwards, again, in its passage through another 45 degrees to the next node, it is diminished.
+                Therefore the inclination is more diminished than increased, and is therefore always less in the subsequent node than in the preceding one.
+                And, by a like reasoning, the inclination is more increased than diminished when the nodes are in the other octants between A and D, B and C.
+                The inclination, therefore, is the greatest of all when the nodes are in the syzygies<!-- As printed: no full stop after "syzygies" before "In". -->
+                In their passage from the syzygies to the quadratures the inclination is diminished at each appulse of the body to the nodes; and becomes least of all when the nodes are in the quadratures, and the body in the syzygies; then it increases by the same degrees by which it decreased before; and, when the nodes come to the next syzygies, returns to its former magnitude.
             </p>
 
-            <!-- Original: unnumbered diagram, page 209 (PDF 215), across the page; the diagram of Proposition LXVI again -->
+            <!-- Original: unnumbered diagram, page 209 (PDF 215), across the page; the diagram of Proposition LXVI again; printed in the middle of the paragraph before it -->
             <figure xml:id="ch13-figure-7">
                 <caption/>
                 <image source="ch13-figure-7" width="70%">
@@ -612,14 +608,6 @@
                     </description>
                 </image>
             </figure>
-
-            <p>
-                what was just now shewn, that in the passage of the body P from either node to the ninetieth degree from thence, the inclination of the plane is perpetually diminished; then, in the passage through the next 45 degrees to the next quadrature, the inclination is increased; and afterwards, again, in its passage through another 45 degrees to the next node, it is diminished.
-                Therefore the inclination is more diminished than increased, and is therefore always less in the subsequent node than in the preceding one.
-                And, by a like reasoning, the inclination is more increased than diminished when the nodes are in the other octants between A and D, B and C.
-                The inclination, therefore, is the greatest of all when the nodes are in the syzygies<!-- As printed: no full stop after "syzygies" before "In". -->
-                In their passage from the syzygies to the quadratures the inclination is diminished at each appulse of the body to the nodes; and becomes least of all when the nodes are in the quadratures, and the body in the syzygies; then it increases by the same degrees by which it decreased before; and, when the nodes come to the next syzygies, returns to its former magnitude.
-            </p>
         </statement>
     </corollary>
 
@@ -638,7 +626,7 @@
     <corollary xml:id="ch13-proposition-66-corollary-12">
         <statement>
             <p>
-                All the errors described in these corrollaries<!-- As printed: "corrollaries" for "corollaries". --> are<!-- The e of "are" is worn on the page and looks like c. --> a little greater
+                All the errors described in these corollaries<fn xml:id="ch13-corrected-5">The original prints <q>corrollaries</q>, an apparent typo for <q>corollaries</q>.</fn> are<!-- The e of "are" is worn on the page and looks like c. --> a little greater
                 <!-- page 210 (PDF 216) -->
                 at the conjunction of the bodies P, S, than at their opposition; because the generating forces NM and ML are greater.
             </p>
@@ -698,9 +686,13 @@
         <statement>
             <p>
                 Since the line LM becomes sometimes greater and sometimes less than the radius PT, let the mean quantity of the force LM be expressed
+                by that radius PT; and then that mean force will be to the mean force SK or SN (which may be also expressed by ST) as the length PT to the length ST.
+                But the mean force SN or ST, by which the body T is retained in the orbit it describes about S, is to the force with which the body P is retained in its orbit about T in a ratio compounded of the ratio of the radius ST to the radius PT, and the duplicate ratio of the periodical time of the body P about T to the periodical time of the body T about S.
+                And, <foreign xml:lang="la">ex æquo</foreign>, the mean force LM is to the force by which the body P is retained in its orbit about T (or by which the same body P might revolve at the distance PT in the same periodical time about any immovable point T) in the same duplicate ratio of the periodical times.
+                The periodical times therefore being given, together with the distance PT, the mean force LM is also given; and that force being given, there is given also the force MN, very nearly, by the analogy of the lines PT and MN.
             </p>
 
-            <!-- Original: unnumbered diagram, page 211 (PDF 217), across the page; the diagram of Proposition LXVI again -->
+            <!-- Original: unnumbered diagram, page 211 (PDF 217), across the page; the diagram of Proposition LXVI again; printed in the middle of the paragraph before it -->
             <figure xml:id="ch13-figure-8">
                 <caption/>
                 <image source="ch13-figure-8" width="70%">
@@ -714,13 +706,6 @@
                     </description>
                 </image>
             </figure>
-
-            <p>
-                by that radius PT; and then that mean force will be to the mean force SK or SN (which may be also expressed by ST) as the length PT to the length ST.
-                But the mean force SN or ST, by which the body T is retained in the orbit it describes about S, is to the force with which the body P is retained in its orbit about T in a ratio compounded of the ratio of the radius ST to the radius PT, and the duplicate ratio of the periodical time of the body P about T to the periodical time of the body T about S.
-                And, <foreign xml:lang="la">ex æquo</foreign>, the mean force LM is to the force by which the body P is retained in its orbit about T (or by which the same body P might revolve at the distance PT in the same periodical time about any immovable point T) in the same duplicate ratio of the periodical times.
-                The periodical times therefore being given, together with the distance PT, the mean force LM is also given; and that force being given, there is given also the force MN, very nearly, by the analogy of the lines PT and MN.
-            </p>
         </statement>
     </corollary>
 
@@ -762,9 +747,15 @@
                 Thence in the progress of the nodes to the quadratures, it endeavours to diminish its inclination, and by that endeavour impresses a motion upon the whole globe.
                 The globe retains this motion impressed, till the annulus by a contrary endeavour destroys that motion, and impresses a new motion in a contrary direction.
                 And by this means the greatest motion of the decreasing inclination happens when the nodes are in the quadratures, and the least angle of inclination in the octants
+                after the quadratures; and, again, the greatest motion of reclination<!-- The e of "reclination" is worn on the page and looks like o. --> happens when the nodes are in the syzygies; and the greatest angle of reclination in the octants following.
+                And the case is the same of a globe without this annulus, if it be a little higher or a little denser in the equatorial than in the polar regions; for the excess of that matter in the regions near the equator supplies the place of the annulus.
+                And though we should suppose the centripetal force of this globe to be any how increased, so that all its parts were to tend downwards, as the parts of our earth gravitate to the centre, yet the phænomena of this and <xref ref="ch13-proposition-66-corollary-19" text="custom">the preceding Corollary</xref> would scarce be altered; except that the places of the greatest and least height of the water will be different; for the water is now no longer sustained and kept in its orbit by its centrifugal force, but by the channel in which it flows.
+                And, besides, the force LM attracts the water downwards most in the quadratures, and the force KL or <m>\mathrm{NM}-\mathrm{LM}</m> attracts it upwards most in the syzygies.
+                And these forces conjoined cease to attract the water downwards, and begin to attract it upwards in the octants before the syzygies; and cease to attract the water upwards, and begin to attract the water downwards in the octants after the syzygies.
+                And thence the greatest height of the water may happen about the octants after the syzygies; and the least height about the octants after the quadratures; excepting only so far as the motion of ascent or descent impressed by these forces may by the <foreign xml:lang="la">vis insita</foreign> of the water continue a little longer, or be stopped a little sooner by impediments in its channel.
             </p>
 
-            <!-- Original: unnumbered diagram, page 213 (PDF 219), across the page; the diagram of Proposition LXVI again -->
+            <!-- Original: unnumbered diagram, page 213 (PDF 219), across the page; the diagram of Proposition LXVI again; printed in the middle of the paragraph before it -->
             <figure xml:id="ch13-figure-9">
                 <caption/>
                 <image source="ch13-figure-9" width="70%">
@@ -778,15 +769,6 @@
                     </description>
                 </image>
             </figure>
-
-            <p>
-                after the quadratures; and, again, the greatest motion of reclination<!-- The e of "reclination" is worn on the page and looks like o. --> happens when the nodes are in the syzygies; and the greatest angle of reclination in the octants following.
-                And the case is the same of a globe without this annulus, if it be a little higher or a little denser in the equatorial than in the polar regions; for the excess of that matter in the regions near the equator supplies the place of the annulus.
-                And though we should suppose the centripetal force of this globe to be any how increased, so that all its parts were to tend downwards, as the parts of our earth gravitate to the centre, yet the phænomena of this and <xref ref="ch13-proposition-66-corollary-19" text="custom">the preceding Corollary</xref> would scarce be altered; except that the places of the greatest and least height of the water will be different; for the water is now no longer sustained and kept in its orbit by its centrifugal force, but by the channel in which it flows.
-                And, besides, the force LM attracts the water downwards most in the quadratures, and the force KL or <m>\mathrm{NM}-\mathrm{LM}</m> attracts it upwards most in the syzygies.
-                And these forces conjoined cease to attract the water downwards, and begin to attract it upwards in the octants before the syzygies; and cease to attract the water upwards, and begin to attract the water downwards in the octants after the syzygies.
-                And thence the greatest height of the water may happen about the octants after the syzygies; and the least height about the octants after the quadratures; excepting only so far as the motion of ascent or descent impressed by these forces may by the <foreign xml:lang="la">vis insita</foreign> of the water continue a little longer, or be stopped a little sooner by impediments in its channel.
-            </p>
         </statement>
     </corollary>
 
@@ -868,7 +850,7 @@
         This appears from <xref ref="ch13-proposition-58-corollary-2" text="custom">Cor. 2, Prop. LVIII</xref><!-- The full stop after "Prop" is not visible at the cut right edge of the page. -->, compared with what was demonstrated in <xref ref="ch13-proposition-64" text="custom">Prop. LXIV</xref>, and <xref ref="ch13-proposition-65" text="custom">LXV</xref>.<!-- The full stop after "LXV" is lost at the cut right edge of the page; "Now" begins a new sentence. -->
         Now this accurate elliptical motion will be disturbed a little by the distance of the centre of the two bodies from the centre towards which the third body S is attracted.
         Let there be added, moreover, a motion to the common centre of the three, and the perturbation will be increased yet more.
-        Therefore the perturbation is least when the common centre of the three bodies is at rest; that is, when the innermost and greatest body T is attracted acccording<!-- As printed: "acccording" for "according". --> to the same law as the rest are; and is always greatest when the common centre of the three, by the diminution of the motion of the body T, begins to be moved, and is more and more agitated.
+        Therefore the perturbation is least when the common centre of the three bodies is at rest; that is, when the innermost and greatest body T is attracted according<fn xml:id="ch13-corrected-6">The original prints <q>acccording</q>, an apparent typo for <q>according</q>.</fn> to the same law as the rest are; and is always greatest when the common centre of the three, by the diminution of the motion of the body T, begins to be moved, and is more and more agitated.
     </p>
 
     <!-- Original: unnumbered diagram, page 216 (PDF 222), set at the left of the text; the diagram of page 215 (PDF 221) printed again -->
@@ -937,9 +919,9 @@
     <corollary xml:id="ch13-proposition-69-corollary-3">
         <statement>
             <p>
-                In a system of bodies whose forces decrease in the duplicate ratio of the distances, if the lesser revolve about one very great one in ellipses, having their common focus in the centre of that great body, and of a figure exceedingly accurate; and moreover by radii drawn to that great body describe areas proportional to the times exactly; the absolute forces of those bodies to each other will be either accurately or very nearly in the ratio of the bodies.
+                In a system of bodies whose forces decrease in the duplicate ratio of the distances, if the lesser revolve about one very great one in ellipses, having their common focus in the centre of that great body, and of a figure exceedingly accurate; and moreover by radii drawn to that great body<!-- The b of "body" is lost at the left edge of the page. --> describe areas proportional to the times exactly; the absolute forces of<!-- The o of "of" is partly lost at the left edge of the page. --> those bodies to each other will be either accurately or very nearly in the ratio of the bodies.
                 And so on the contrary.
-                This appears from Cor. of Prop. XLVIII<!-- XREF: ch12, Proposition XLVIII, Cor. (uncertain: Proposition XLVIII in ch12 has no corollary) -->, compared with <xref ref="ch13-proposition-69-corollary-1" text="custom">the first Corollary of this Prop.</xref>
+                This appears from <xref ref="ch13-proposition-68-corollary" text="custom">Cor. of Prop. LXVIII</xref><fn xml:id="ch13-corrected-7">The original prints <q>Prop. XLVIII</q>, an apparent typo for <q>Prop. LXVIII</q>. Prop. XLVIII, on a wheel rolling upon a globe, has no corollary. The one corollary of Prop. LXVIII treats lesser bodies that revolve about a great one in orbits near to ellipses, as here.</fn>, compared with <xref ref="ch13-proposition-69-corollary-1" text="custom">the first Corollary of this Prop.</xref>
             </p>
         </statement>
     </corollary>
