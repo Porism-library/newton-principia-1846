@@ -1,8 +1,332 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IV. Of the circular motion of bodies in resisting mediums -->
 <chapter xml:id="ch20" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 287 (PDF 293): the section begins at the head of the page -->
+    <!-- Original: Section IV (printed "SECTION IV."; the title is printed in italic, with a final full stop) -->
     <title>Of the circular motion of bodies in resisting mediums</title>
+
+    <!-- Original: Lemma III. -->
+    <lemma xml:id="ch20-lemma-3">
+        <statement>
+            <p>
+                Let PQR be a spiral cutting all the radii SP, SQ, SR, &amp;c., in equal angles.
+                Draw the right line PT touching the spiral in any point P, and cutting the radius SQ in T; draw PO, QO perpendicular to the spiral, and meeting in O, and join SO.
+                I say, that if the points P and Q approach and coincide, the angle PSO will become a right angle, and the ultimate ratio of the rectangle <m>\mathrm{TQ} \times 2\mathrm{PS}</m> to <m>\mathrm{PQ}^2</m> will be the ratio of equality.
+            </p>
+        </statement>
+    </lemma>
+
+    <!-- Original: unnumbered diagram, page 287 (PDF 293), set at the right of the text -->
+    <figure xml:id="ch20-figure-1">
+        <caption/>
+        <image source="ch20-figure-1" width="36%">
+            <description>
+                <p>
+                    A spiral winding inwards about the centre S: it comes down on the right through P, Q and R and curls round to the left and up over S, ending in a short inner turn round S.
+                    Straight lines run from S to P, to Q, continued to T, and to R.
+                    O and E are marked close together above S; straight lines run from O to P and from O to Q, and a dotted line from S to E.
+                    D is marked on OP near P; a dotted line runs from Q to D, and a short line from P down to T touches the spiral at P.
+                </p>
+            </description>
+        </image>
+    </figure>
+
     <p>
-        Not yet transcribed (printed pages 287-292).
+        For from the right angles OPQ, OQR, subduct the equal angles SPQ, SQR, and there will remain the equal angles OPS, OQS.
+        Therefore a circle which passes through the points OSP will pass also through the point Q.
+        Let the points P and Q coincide, and this circle will touch the spiral in the place of coincidence PQ, and will therefore cut the right line OP perpendicularly.
+        Therefore OP will become a diameter of this circle, and the angle OSP, being in a semi-circle, becomes a right one.
+        Q.E.D.
+    </p>
+
+    <p>
+        Draw QD, SE perpendicular to OP, and the ultimate ratios of the lines will be as follows: TQ to PD as TS or PS to PE, or 2PO to 2PS;<!-- The semicolon after "2PS" is broken on the page: only a raised dot shows. --> and PD to PQ as PQ to 2PO; and, <foreign xml:lang="la">ex æquo perturbatè</foreign>, to TQ to PQ as PQ to 2PS.<!-- As printed: "to TQ to PQ"; the first "to" looks superfluous ("TQ to PQ as PQ to 2PS"). -->
+        Whence <m>\mathrm{PQ}^2</m> becomes equal to <m>\mathrm{TQ} \times 2\mathrm{PS}</m>.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Proposition XV. Theorem XII. -->
+    <proposition xml:id="ch20-proposition-15">
+        <title>Theorem XII</title>
+        <statement>
+            <p>
+                If the density of a medium in each place thereof be reciprocally as the distance of the places from an immovable centre, and the centripetal force be in the duplicate ratio of the density; I say, that a body may revolve in a spiral which cuts all the radii drawn from that centre in a given angle.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 287 (PDF 293), set at the right of the text -->
+    <figure xml:id="ch20-figure-2">
+        <caption/>
+        <image source="ch20-figure-2" width="35%">
+            <description>
+                <p>
+                    A spiral winding inwards about the centre S: it comes down on the right through P, Q and R, curls round to the left and up over S, and ends in a short inner turn round S.
+                    O is marked above S; a straight line runs from S to O, and from O to P.
+                    Straight lines run from S to P, from S to Q and on to T, and from S to R and to <m>r</m>, a point on the spiral just before R.
+                    Short lines run down from P to T and to V, close to Q.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Suppose every thing to be as in the <xref ref="ch20-lemma-3" text="custom">foregoing Lemma</xref>, and produce SQ to V so that SV may be equal to SP.
+        In any time let a body, in a resisting medium, describe the least arc PQ, and in double the time the least arc PR; and the decrements of those arcs arising from the resistance, or their differences from the arcs which would be described in a non-resisting medium in the same times, will be to each other as the squares of the times in which they are generated; therefore the decrement of the
+        <!-- page 288 (PDF 294) -->
+        arc PQ is the fourth part of the decrement of the arc PR.
+        Whence also if the area <m>\mathrm{QS}r</m> be taken equal to the area PSQ, the decrement of the arc PQ will be equal to half the lineola <m>\mathrm{R}r</m>;<!-- A short stray dash follows the semicolon: left out. --> and therefore the force of resistance and the centripetal force are to each other as the lineola <m>\frac{1}{2}\mathrm{R}r</m> and TQ which they generate in the same time.
+        Because the centripetal force with which the body is urged in P is reciprocally as <m>\mathrm{SP}^2</m>, and (by Lem. X, Book I<!-- XREF: ch3, Lemma X -->) the lineola TQ, which is generated by that force, is in a ratio compounded of the ratio of this force and the duplicate ratio of the time in which the arc PQ is described (for in this case I neglect the resistance, as being infinitely less than the centripetal force), it follows that <m>\mathrm{TQ} \times \mathrm{SP}^2</m>, that is (by the <xref ref="ch20-lemma-3" text="custom">last Lemma</xref>), <m>\frac{1}{2}\mathrm{PQ}^2 \times \mathrm{SP}</m>, will be in a duplicate ratio of the time, and therefore the time is as <m>\mathrm{PQ} \times \sqrt{\mathrm{SP}}</m>; and the velocity of the body, with which the arc PQ is described in that time, as <m>\frac{\mathrm{PQ}}{\mathrm{PQ} \times \sqrt{\mathrm{SP}}}</m> or <m>\frac{1}{\sqrt{\mathrm{SP}}}</m>, that is, in the subduplicate ratio of SP reciprocally.
+        And, by a like reasoning, the velocity with which the arc QR is described, is in the subduplicate ratio of SQ reciprocally.
+        Now those arcs PQ and QR are as the describing velocities to each other; that is, in the subduplicate ratio of SQ to SP, or as SQ to <m>\sqrt{\mathrm{SP} \times \mathrm{SQ}}</m>; and, because of the equal angles SPQ, <m>\mathrm{SQ}r</m>, and the equal areas PSQ, <m>\mathrm{QS}r</m>, the arc PQ is to the arc <m>\mathrm{Q}r</m> as SQ to SP.
+        Take the differences of the proportional consequents, and the arc PQ will be to the arc <m>\mathrm{R}r</m> as SQ to <m>\mathrm{SP} - \sqrt{\mathrm{SP} \times \mathrm{SQ}}</m>, or <m>\frac{1}{2}\mathrm{VQ}</m>.
+        For the points P and Q coinciding, the ultimate ratio of <m>\mathrm{SP} - \sqrt{\mathrm{SP} \times \mathrm{SQ}}</m> to <m>\frac{1}{2}\mathrm{VQ}</m> is the ratio of equality.
+        Because the decrement of the arc PQ arising from the resistance, or its double <m>\mathrm{R}r</m>, is as the resistance and the square of the time conjunctly, the resistance will be as <m>\frac{\mathrm{R}r}{\mathrm{PQ}^2 \times \mathrm{SP}}</m>.
+        But PQ was to <m>\mathrm{R}r</m> as SQ to <m>\frac{1}{2}\mathrm{VQ}</m>, and thence <m>\frac{\mathrm{R}r}{\mathrm{PQ}^2 \times \mathrm{SP}}</m> becomes as <m>\frac{\frac{1}{2}\mathrm{VQ}}{\mathrm{PQ} \times \mathrm{SP} \times \mathrm{SQ}}</m>, or as <m>\frac{\frac{1}{2}\mathrm{OS}}{\mathrm{OP} \times \mathrm{SP}^2}</m>.
+        For the points P and Q coinciding, SP and SQ coincide also, and the angle PVQ becomes a right one; and, because of the similar triangles PVQ, PSO, PQ becomes to <m>\frac{1}{2}\mathrm{VQ}</m> as OP to <m>\frac{1}{2}\mathrm{OS}</m>.
+        Therefore <m>\frac{\mathrm{OS}}{\mathrm{OP} \times \mathrm{SP}^2}</m> is as the resistance, that is, in the ratio of the density of the medium in P and the duplicate ratio of the velocity conjunctly.
+        Subduct the duplicate ratio of the velocity, namely, the ratio <m>\frac{1}{\mathrm{SP}}</m>, and there will remain the density of the medium in P, as <m>\frac{\mathrm{OS}}{\mathrm{OP} \times \mathrm{SP}}</m><!-- As printed: no full stop after this fraction, at the end of the line. -->
+        Let the spiral be given, and,<!-- The comma after "and" is broken on the page and looks like a semicolon. --> because of the given ratio of OS to OP, the density of the medium in P will be as <m>\frac{1}{\mathrm{SP}}</m>.
+        Therefore in a medium whose
+        <!-- page 289 (PDF 295) -->
+        density is reciprocally as SP the distance from the centre, a body will revolve in this spiral.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition XV) -->
+    <corollary xml:id="ch20-proposition-15-corollary-1">
+        <statement>
+            <p>
+                The velocity in any place P, is always the same wherewith a body in a non-resisting medium with the same centripetal force would revolve in a circle, at the same distance SP from the centre.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition XV) -->
+    <corollary xml:id="ch20-proposition-15-corollary-2">
+        <statement>
+            <p>
+                The density of the medium, if the distance SP be given, is as <m>\frac{\mathrm{OS}}{\mathrm{OP}}</m>, but if that distance is not given, as <m>\frac{\mathrm{OS}}{\mathrm{OP} \times \mathrm{SP}}</m>.
+                And thence a spiral may be fitted to any density of the medium.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition XV) -->
+    <corollary xml:id="ch20-proposition-15-corollary-3">
+        <statement>
+            <p>
+                The force of the resistance in any place P is to the centripetal force in the same place as <m>\frac{1}{2}\mathrm{OS}</m> to OP.
+                For those forces are to each other as <m>\frac{1}{2}\mathrm{R}r</m> and TQ, or as <m>\frac{\frac{1}{4}\mathrm{VQ} \times \mathrm{PQ}}{\mathrm{SQ}}</m> and <m>\frac{\frac{1}{2}\mathrm{PQ}^2}{\mathrm{SP}}</m>, that is, as <m>\frac{1}{2}\mathrm{VQ}</m> and PQ, or <m>\frac{1}{2}\mathrm{OS}</m> and OP.
+                The spiral therefore being given, there is given the proportion of the resistance to the centripetal force; and, <foreign xml:lang="la">vice versa</foreign>, from that proportion given the spiral is given.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 4 (of Proposition XV) -->
+    <corollary xml:id="ch20-proposition-15-corollary-4">
+        <statement>
+            <p>
+                Therefore the body cannot revolve in this spiral, except where the force of resistance is less than half the centripetal force.
+                Let the resistance be made equal to half the centripetal force, and the spiral will coincide with the right line PS, and in that right line the body will descend to the centre with a velocity that is to the velocity, with which it was proved before, in the case of the parabola (Theor. X, Book I<!-- XREF: ch9, Theorem X (probably Proposition XXXIV, Theorem X) -->), the descent would be made in a non-resisting medium, in the subduplicate ratio of unity to the number two.
+                And the times of the descent will be here reciprocally as the velocities, and therefore given.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: unnumbered diagram, page 289 (PDF 295), set at the right of the text beside Cors. 5 and 6; the diagram of Proposition XV printed again -->
+    <figure xml:id="ch20-figure-3">
+        <caption/>
+        <image source="ch20-figure-3" width="34%">
+            <description>
+                <p>
+                    The diagram of the proposition again: a spiral winding inwards about the centre S through P, Q and R, with O above S joined to S and to P, straight lines from S to P, to Q and on to T, and to R and <m>r</m>, and short lines from P down to T and V.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. 5 (of Proposition XV) -->
+    <corollary xml:id="ch20-proposition-15-corollary-5">
+        <statement>
+            <p>
+                And because at equal distances from the centre the velocity is the same in the spiral PQR as it is in the right line SP, and the length of the spiral is to the length of the right line PS in a given ratio, namely, in the ratio of OP to OS; the time of the descent in the spiral will be to the time of the descent in the right line SP in the same given ratio, and therefore given.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 6 (of Proposition XV) -->
+    <corollary xml:id="ch20-proposition-15-corollary-6">
+        <statement>
+            <p>
+                If from the centre S, with any two given intervals, two circles are described; and these circles remaining, the angle which the spiral makes with the radius PS be any how changed; the number of revolutions which the body can complete in the space between the circumferences of those circles, going round in the spiral from one circumference to another, will be as <m>\frac{\mathrm{PS}}{\mathrm{OS}}</m>, or as the tangent of the angle which the spiral makes with the radius PS; and
+                <!-- page 290 (PDF 296) -->
+                the time of the same revolutions will be as <m>\frac{\mathrm{OP}}{\mathrm{OS}}</m>, that is, as the secant of the same angle, or reciprocally as the density of the medium.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: unnumbered diagram, page 290 (PDF 296), set at the left of the text of Cor. 7 -->
+    <figure xml:id="ch20-figure-4">
+        <caption/>
+        <image source="ch20-figure-4" width="30%">
+            <description>
+                <p>
+                    A spiral of several turns winding inwards to the centre S.
+                    A straight radius runs right from S to A, cutting the successive turns of the spiral at D, C and B, and meeting the outermost turn at A.
+                    On the lower left the turns are marked, from the outside inwards, E, F, G and H.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. 7 (of Proposition XV) -->
+    <corollary xml:id="ch20-proposition-15-corollary-7">
+        <statement>
+            <p>
+                If a body, in a medium whose density is reciprocally as the distances of places from the centre, revolves in any curve AEB about that centre, and cuts the first radius AS in the same angle in B as it did before in A, and that with a velocity that shall be to its first velocity in A reciprocally in a subduplicate ratio of the distances from the centre (that is, as AS to a mean proportional between AS and BS) that body will continue to describe innumerable similar revolutions BFC, CGD, &amp;c., and by its intersections will distinguish the radius AS into parts AS, BS, CS, DS, &amp;c., that are continually proportional.
+                But the times of the revolutions will be as the perimeters of the orbits AEB, BFC, CGD, &amp;c., directly, and the velocities at the beginnings A, B, C of those orbits inversely; that is as <m>\mathrm{AS}^{\frac{3}{2}}</m>, <m>\mathrm{BS}^{\frac{3}{2}}</m>, <m>\mathrm{CS}^{\frac{3}{2}}</m>.
+                And the whole time in which the body will arrive at the centre, will be to the time of the first revolution as the sum of all the continued proportionals <m>\mathrm{AS}^{\frac{3}{2}}</m>, <m>\mathrm{BS}^{\frac{3}{2}}</m>, <m>\mathrm{CS}^{\frac{3}{2}}</m>, going on <foreign xml:lang="la">ad infinitum</foreign>, to the first term <m>\mathrm{AS}^{\frac{3}{2}}</m>; that is, as the first term <m>\mathrm{AS}^{\frac{3}{2}}</m> to the difference of the two first <m>\mathrm{AS}^{\frac{3}{2}} - \mathrm{BS}^{\frac{3}{2}}</m>, or as <m>\frac{2}{3}\mathrm{AS}</m> to AB very nearly.
+                Whence the whole time may be easily found.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 8 (of Proposition XV) -->
+    <corollary xml:id="ch20-proposition-15-corollary-8">
+        <statement>
+            <p>
+                From hence also may be deduced, near enough, the motions of bodies in mediums whose density is either uniform, or observes any other assigned law.
+                From the centre S, with intervals SA, SB, SC, &amp;c., continually proportional, describe as many circles; and suppose the time of the revolutions between the perimeters of any two of those circles, in the medium whereof we treated, to be to the time of the revolutions between the same in the medium proposed as the mean density of the proposed medium between those circles to the mean density of the medium whereof we treated, between the same circles, nearly: and that the secant of the angle in which the spiral above determined, in the medium whereof we treated, cuts the radius AS, is in the same ratio to the secant of the angle in which the new spiral, in the proposed medium, cuts the same radius: and also that the number of all the revolutions between the same two circles is nearly as the tangents of those angles.
+                If this be done every where between every two circles. the motion will be continued through all the circles.<!-- As printed: a full stop after "two circles", followed by a lower-case "the"; a comma seems meant. -->
+                And by this means one may without difficulty conceive at what rate and in what time bodies ought to revolve in any regular medium.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- page 291 (PDF 297) -->
+    <!-- Original: Cor. 9 (of Proposition XV) -->
+    <corollary xml:id="ch20-proposition-15-corollary-9">
+        <statement>
+            <p>
+                And although these motions becoming eccentrical should be performed in spirals approaching to an oval figure, yet, conceiving the several revolutions of those spirals to be at the same distances from each other, and to approach to the centre by the same degrees as the spiral above described, we may also understand how the motions of bodies may be performed in spirals of that kind.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition XVI. Theorem XIII. -->
+    <proposition xml:id="ch20-proposition-16">
+        <title>Theorem XIII</title>
+        <statement>
+            <p>
+                If the density of the medium in each of the places be reciprocally as the distance of the places from the immoveable centre, and the centripetal force be reciprocally as any power of the same distance, I say, that the body may revolve in a spiral intersecting all the radii drawn from that centre in a given angle.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 291 (PDF 297), set at the right of the text; the diagram of Proposition XV printed again -->
+    <figure xml:id="ch20-figure-5">
+        <caption/>
+        <image source="ch20-figure-5" width="33%">
+            <description>
+                <p>
+                    The diagram of Proposition XV again: a spiral winding inwards about the centre S through P, Q and R, with O above S joined to S and to P, straight lines from S to P, to Q and on to T, and to R and <m>r</m>, and short lines from P down to T and V.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        This is demonstrated in the same manner as the <xref ref="ch20-proposition-15" text="custom">foregoing Proposition</xref>.
+        For if the centripetal force in P be reciprocally as any power <m>\mathrm{SP}^{n+1}</m><!-- The + of the exponent is printed full size on the line, between the raised n and 1, here and in "SP^{n+1}" below. --> of the distance SP whose index is <m>n + 1</m>; it will be collected, as above, that the time in which the body describes any arc PQ, will be as <m>\mathrm{PQ} \times \mathrm{PS}^{\frac{1}{2}n}</m><!-- As printed: "PS" here, where the proof elsewhere writes SP. -->; and the resistance in P as <m>\frac{\mathrm{R}r}{\mathrm{PQ}^2 \times \mathrm{SP}^n}</m>, or as <m>\frac{\overline{1 - \frac{1}{2}n} \times \mathrm{VQ}}{\mathrm{PQ} \times \mathrm{SP}^n \times \mathrm{SQ}}</m>, and therefore as <m>\frac{\overline{1 - \frac{1}{2}n} \times \mathrm{OS}}{\mathrm{OP} \times \mathrm{SP}^{n+1}}</m>, that is, (because <m>\frac{\overline{1 - \frac{1}{2}n} \times \mathrm{OS}}{\mathrm{OP}}</m> is a given quantity), reciprocally as <m>\mathrm{SP}^{n+1}</m>.
+        And therefore, since the velocity is reciprocally as <m>\mathrm{SP}^{\frac{1}{2}n}</m>, the density in P will be reciprocally as SP.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition XVI) -->
+    <corollary xml:id="ch20-proposition-16-corollary-1">
+        <statement>
+            <p>
+                The resistance is to the centripetal force as <m>\overline{1 - \frac{1}{2}n} \times \mathrm{OS}</m><!-- The bar is printed from just after the 1 over "− ½n"; read as the vinculum over 1 − ½n, as in the proof above. --> to OP.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition XVI) -->
+    <corollary xml:id="ch20-proposition-16-corollary-2">
+        <statement>
+            <p>
+                If the centripetal force be reciprocally as <m>\mathrm{SP}^3</m>, <m>1 - \frac{1}{2}n</m> will be <m>= 0</m>; and therefore the resistance and density of the medium will be<!-- The b of "be" is broken on the page and looks like an h. --> nothing, as in Prop. IX, Book I<!-- XREF: ch4, Proposition IX -->.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition XVI) -->
+    <corollary xml:id="ch20-proposition-16-corollary-3">
+        <statement>
+            <p>
+                If the centripetal force be reciprocally as any power of the radius SP, whose index is greater than the number 3, the affirmative resistance will be changed into a negative.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Scholium (unnumbered; after Proposition XVI) -->
+    <remark xml:id="ch20-scholium-1">
+        <title>Scholium</title>
+        <p>
+            This Proposition and the former, which relate to mediums of unequal density, are to be understood of the motion of bodies that are so small, that the greater density of the medium on one side of the body above that on the other is not to be considered.
+            I suppose also the resistance, <foreign xml:lang="la">cæteris paribus</foreign>, to be proportional to<!-- A stray dot stands between "to" and "its": left out. --> its density.
+            Whence, in mediums whose
+            <!-- page 292 (PDF 298) -->
+            force of resistance is not as the density, the density must be so much augmented or diminished, that either the excess of the resistance may be taken away, or the defect supplied.
+        </p>
+    </remark>
+
+    <!-- Original: Proposition XVII. Problem IV. (printed "PROPOSITION XVII. PROBLEM IV", without the final full stop) -->
+    <proposition xml:id="ch20-proposition-17">
+        <title>Problem IV</title>
+        <statement>
+            <p>
+                To find the centripetal force and the resisting force of the medium, by which a body, the law of the velocity being given, shall revolve in a given spiral.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 292 (PDF 298), set at the left of the text -->
+    <figure xml:id="ch20-figure-6">
+        <caption/>
+        <image source="ch20-figure-6" width="30%">
+            <description>
+                <p>
+                    A spiral winding inwards about the centre S: it comes down on the right through P, Q and R, curls round below and to the left, and ends above S.
+                    Straight lines run from S to P, to Q, to R and to <m>r</m>, a point on the spiral just beyond R.
+                    A short line runs down from P to T, beside Q.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let that spiral be PQR.
+        From the velocity, with which the body goes over the very small arc PQ, the time will be given; and from the altitude TQ, which is as the centripetal force, and the square of the time, that force will be given.
+        Then from the difference <m>\mathrm{RS}r</m> of the areas PSQ and QSR described in equal particles of time, the retardation of the body will be given; and from the retardation will be found the resisting force and density of the medium.
+    </p>
+
+    <!-- Original: Proposition XVIII. Problem V. -->
+    <proposition xml:id="ch20-proposition-18">
+        <title>Problem V</title>
+        <statement>
+            <p>
+                The law of centripetal force being given, to find the density of the medium in each of the places thereof, by which a body may describe a given spiral.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        From the centripetal force the velocity in each place must be found; then from the retardation of the velocity the density of the medium is found, as in the <xref ref="ch20-proposition-17" text="custom">foregoing Proposition</xref>.
+    </p>
+
+    <p>
+        But I have explained the method of managing these Problems in the <xref ref="ch18-proposition-10" text="custom">tenth Proposition</xref> and <xref ref="ch18-lemma-2" text="custom">second Lemma</xref> of this Book; and will no longer detain the reader in these perplexed disquisitions.
+        I shall now add some things relating to the forces of progressive bodies, and to the density and resistance of those mediums in which the motions hitherto treated of, and those akin to them, are performed.
     </p>
 </chapter>
