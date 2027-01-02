@@ -1,8 +1,395 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: I. Of the motion of bodies that are resisted in the ratio of the velocity -->
 <chapter xml:id="ch17" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 251 (PDF 257): the section begins below the headings "BOOK II." and "OF THE MOTION OF BODIES.", which are the title of the enclosing part (part-2) -->
+    <!-- Original: Section I (printed "SECTION I."; the title is printed in italic, with a final full stop) -->
     <title>Of the motion of bodies that are resisted in the ratio of the velocity</title>
+
+    <!-- Original: Proposition I. Theorem I. -->
+    <proposition xml:id="ch17-proposition-1">
+        <title>Theorem I</title>
+        <statement>
+            <p>
+                If a body is resisted in the ratio of its velocity, the motion lost by resistance is as the space gone over in its motion.
+            </p>
+        </statement>
+    </proposition>
+
     <p>
-        Not yet transcribed (printed pages 251-258).
+        For since the motion lost in each equal particle of time is as the velocity, that is, as the particle of space gone over, then, by composition, the motion lost in the whole time will be as the whole space gone over.
+        Q.E.D.
     </p>
+
+    <!-- Original: Cor. (of Proposition I; unnumbered) -->
+    <corollary xml:id="ch17-proposition-1-corollary">
+        <statement>
+            <p>
+                Therefore if the body, destitute of all gravity, move by its innate force only in free spaces, and there be given both its whole motion at the beginning, and also the motion remaining after some part of the way is gone over, there will be given also the whole space which the body can describe in an infinite time.
+                For that space will be to the space now described as the whole motion at the beginning is to the part lost of that motion.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Lemma I. -->
+    <lemma xml:id="ch17-lemma-1">
+        <statement>
+            <p>
+                Quantities proportional to their differences are continually proportional.
+            </p>
+        </statement>
+    </lemma>
+
+    <p>
+        Let A be to <m>\mathrm{A} - \mathrm{B}</m> as B to <m>\mathrm{B} - \mathrm{C}</m> and C to <m>\mathrm{C} - \mathrm{D}</m>, &amp;c., and, by conversion, A will be to B as B to C and C to D, &amp;c.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Proposition II. Theorem II. -->
+    <proposition xml:id="ch17-proposition-2">
+        <title>Theorem II</title>
+        <statement>
+            <p>
+                If a body is resisted in the ratio of its velocity, and moves, by its <foreign xml:lang="la">vis insita</foreign> only, through a similar medium, and the times be taken equal, the velocities in the beginning of each of the times are in a geometrical progression, and the spaces described in each of the times are as the velocities.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: Case 1 (printed in small capitals, "Case 1.") -->
+    <paragraphs xml:id="ch17-proposition-2-case-1">
+        <title>Case 1</title>
+        <p>
+            Let the time be divided into equal particles; and if at the very beginning of each particle we suppose the resistance to act with one single impulse which is as the velocity, the decrement of the velocity in each of
+            <!-- page 252 (PDF 258) -->
+            the particles of time will be as the same velocity.
+            Therefore the velocities are proportional to their differences, and therefore (by <xref ref="ch17-lemma-1" text="custom">Lem. 1, Book II</xref>) continually proportional.
+            Therefore if out of an equal number of particles there be compounded any equal portions of time, the velocities at the beginning<!-- The two n's of "beginning" are broken on the page. --> of those times will be as terms in a continued progression, which are taken by intervals, omitting every where an equal number of intermediate terms.
+            But the ratios of these terms are compounded of the equal<!-- The l of "equal" is broken on the page, a short raised stroke. --> ratios of the intermediate terms equally repeated<!-- The e after the p of "repeated" is broken on the page. -->, and therefore are equal.<!-- The full stop has not printed; a sentence-wide space stands after "equal" before "Therefore". -->
+            Therefore the velocities, being proportional to those terms, are in geometrical progression.
+            Let those equal particles of time be diminished, and their number increased <foreign xml:lang="la">in infinitum</foreign>, so that the impulse of resistance may become continual; and the velocities at the beginnings of equal times, always continually proportional, will be also in this case continually proportional.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 2 (printed in small capitals, "Case 2.") -->
+    <paragraphs xml:id="ch17-proposition-2-case-2">
+        <title>Case 2</title>
+        <p>
+            And, by division, the differences of the velocities, that is, the parts of the velocities lost in each of the times, are as the wholes; but the spaces described in each of the times are as the lost parts of the velocities (by Prop. 1, Book I<!-- XREF: ch4, Proposition I -->)<fn xml:id="ch17-reading-1">The original prints <q>Book I</q>, perhaps a misprint for <q>Book II</q>. The step, that the spaces described are as the parts of the velocity lost, is Proposition I of this Book II; Proposition I of Book I is the law of equal areas and has nothing to do with it. <url href="https://github.com/Porism-library/newton-principia-1846/issues/17" visual="the question on GitHub">See the question on GitHub</url></fn>, and therefore are also as the wholes.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered diagram, page 252 (PDF 258), set at the left of the text of the Corol. -->
+    <figure xml:id="ch17-figure-1">
+        <caption/>
+        <image source="ch17-figure-1" width="16%">
+            <description>
+                <p>
+                    Two rectangular asymptotes: a vertical line from H down to C, and a horizontal line from C through D to A.
+                    A hyperbola comes down from near H through G to B.
+                    DG and AB are drawn perpendicular to CA, from D up to G and from A up to B.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Corol. (of Proposition II; unnumbered) -->
+    <corollary xml:id="ch17-proposition-2-corollary">
+        <statement>
+            <p>
+                Hence if to the rectangular asymptotes AC, CH, the hyperbola BG is described, and AB, DG be drawn perpendicular to the asymptote AC, and both the velocity of the body, and the resistance of the medium, at the very beginning of the motion, be expressed by any given line AC, and, after some time is elapsed, by the indefinite line DC; the time may be expressed by the area ABGD, and the space described in that time by the line AD.
+                For if that area, by the motion of the point D, be uniformly increased in the same manner as the time, the right line DC will decrease in a geometrical ratio in the same manner as the velocity; and the parts of the right line AC, described in equal times, will decrease in the same ratio.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition III. Problem I. -->
+    <proposition xml:id="ch17-proposition-3">
+        <title>Problem I</title>
+        <statement>
+            <p>
+                To define the motion of a body which, in a similar medium, ascends or descends in a right line, and is resisted in the ratio of its velocity, and acted upon by an uniform force of gravity.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 252 (PDF 258), set at the left of the text -->
+    <figure xml:id="ch17-figure-2">
+        <caption/>
+        <image source="ch17-figure-2" width="25%">
+            <description>
+                <p>
+                    A horizontal base line runs from D at the left through <m>d</m>, A, I and <m>i</m> to C at the right, and a long vertical line rises from C; H is marked on it.
+                    A horizontal line runs from E through <m>e</m> and B to H, and a second horizontal line below it starts at G.
+                    Vertical lines rise from D to E, from <m>d</m> to <m>e</m>, from A to B, from I through F to K, and from <m>i</m> through <m>f</m> to <m>k</m>.
+                    A hyperbola rises from G at the left through <m>g</m>, B and K to <m>k</m>, approaching the vertical line through C.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The body ascending, let the gravity be expounded by any given rectangle BACH; and the resistance of the medium, at the beginning of the ascent, by the rectangle BADE, taken on the contrary side of the right line AB.
+        Through the point B, with the rectangular asymptotes AC, CH, describe an hyperbola, cutting the perpendiculars DE, <m>de</m>, in
+        <!-- page 253 (PDF 259) -->
+        G, <m>g</m>; and the body ascending will in the time <m>\mathrm{DG}gd</m> describe the space <m>\mathrm{EG}ge</m>; in the time DGBA, the space of the whole ascent EGB; in the time ABKI, the space of descent BFK; and in the time <m>\mathrm{IK}ki</m> the space of descent <m>\mathrm{KF}fk</m>; and the velocities of the bodies (proportional to the resistance of the medium) in these periods of time will be ABED, <m>\mathrm{AB}ed</m>, O<!-- The page prints a round O as wide as a capital, where a velocity of nothing is meant; the "0" of "then will 0, Ak" below is a narrower figure. Kept as printed. -->, ABFI, <m>\mathrm{AB}fi</m> respectively<!-- The first e of "respectively" is broken on the page. -->; and the greatest velocity which the body can acquire by descending will be BACH.
+    </p>
+
+    <!-- Original: unnumbered diagram, page 253 (PDF 259), set at the right of the text -->
+    <figure xml:id="ch17-figure-3">
+        <caption/>
+        <image source="ch17-figure-3" width="24%">
+            <description>
+                <p>
+                    A horizontal base line runs from A through K, L, M and N to C at the right, and a vertical line rises from C through H.
+                    A horizontal line through B runs to H.
+                    Vertical lines rise from A, K, L, M and N; the strips between them are marked <m>k</m>, <m>l</m>, <m>m</m>, <m>n</m> just above the line BH.
+                    A hyperbola rises from the left through B and through <m>q</m>, <m>r</m>, <m>s</m>, <m>t</m> on the verticals from K, L, M and N.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For let the rectangle BACH be resolved into innumerable rectangles <m>\mathrm{A}k</m>, <m>\mathrm{K}l</m>, <m>\mathrm{L}m</m>, <m>\mathrm{M}n</m>, &amp;c., which shall be as the increments of the velocities produced in so many equal times; then will 0, <m>\mathrm{A}k</m>, <m>\mathrm{A}l</m>,<!-- The comma after "Al" is broken on the page and looks like a full stop. --> <m>\mathrm{A}m</m>, <m>\mathrm{A}n</m>, &amp;c., be as the whole velocities, and therefore (by supposition) as the resistances of the medium in the beginning of each of the equal times.
+        Make AC to AK, or ABHC to <m>\mathrm{AB}k\mathrm{K}</m>, as the force of gravity to the resistance in the beginning of the second time; then from the force of gravity subduct the resistances, and ABHC, <m>\mathrm{K}k\mathrm{HC}</m>, <m>\mathrm{L}l\mathrm{HC}</m>, <m>\mathrm{M}m\mathrm{HC}</m>, &amp;c., will be as the absolute forces with which the body is acted upon in the beginning of each of the times, and therefore (by Law I<!-- XREF: ch2, Law I -->)<fn xml:id="ch17-reading-2">The original prints <q>Law I</q>, perhaps a misprint for <q>Law II</q>. The step makes the increments of velocity proportional to the impressed forces, which is the second law of motion; the first law is the law of inertia. <url href="https://github.com/Porism-library/newton-principia-1846/issues/17" visual="the question on GitHub">See the question on GitHub</url></fn> as the increments of the velocities, that is, as the rectangles <m>\mathrm{A}k</m>, <m>\mathrm{K}l</m>, <m>\mathrm{L}m</m>, <m>\mathrm{M}n</m>, &amp;c., and therefore (by <xref ref="ch17-lemma-1" text="custom">Lem. 1, Book II</xref>) in a geometrical progression.
+        Therefore, if the right lines <m>\mathrm{K}k</m>, <m>\mathrm{L}l</m><!-- As printed: no comma after "Ll", at the end of the line. --> <m>\mathrm{M}m</m>, <m>\mathrm{N}n</m>, &amp;c., are produced so as to meet the hyperbola in <m>q</m>, <m>r</m>, <m>s</m>, <m>t</m>, &amp;c., the areas <m>\mathrm{AB}q\mathrm{K}</m>, <m>\mathrm{K}qr\mathrm{L}</m>, <m>\mathrm{L}rs\mathrm{M}</m>, <m>\mathrm{M}st\mathrm{N}</m>, &amp;c., will be equal, and therefore analogous to the equal times and equal gravitating forces.
+        But the area <m>\mathrm{AB}q\mathrm{K}</m> (by Corol. 3, Lem. VII and VIII, Book I<!-- XREF: ch3, Lemma VII, Cor. 3, and Lemma VIII, Cor. 3 (probably) -->) is to the area <m>\mathrm{B}kq</m> as <m>\mathrm{K}q</m> to <m>\frac{1}{2}kq</m>, or AC to <m>\frac{1}{2}\mathrm{AK}</m>, that is, as the force of gravity to the resistance in the middle of the first time.
+        And by the like reasoning, the areas <m>q\mathrm{KL}r</m>, <m>r\mathrm{LM}s</m>, <m>s\mathrm{MN}t</m>, &amp;c., are to the areas <m>qklr</m>, <m>rlms</m>, <m>smnt</m>, &amp;c., as the gravitating forces to the resistances in the middle of the second, third, fourth time, and so on.
+        Therefore since the equal areas <m>\mathrm{BAK}q</m>, <m>q\mathrm{KL}r</m>, <m>r\mathrm{LM}s</m>, <m>s\mathrm{MN}t</m>, &amp;c., are analogous to the gravitating forces, the areas <m>\mathrm{B}kq</m>, <m>qklr</m>, <m>rlms</m>, <m>smnt</m>, &amp;c., will be analogous to the resistances in the middle of each of the times, that is (by supposition), to the velocities, and so to the spaces described.
+        Take the sums of the analogous quantities, and the areas <m>\mathrm{B}kq</m>, <m>\mathrm{B}lr</m>, <m>\mathrm{B}ms</m>, <m>\mathrm{B}nt</m>, &amp;c., will be analogous to the whole spaces described; and also the areas <m>\mathrm{AB}q\mathrm{K}</m>, <m>\mathrm{AB}r\mathrm{L}</m>, <m>\mathrm{AB}s\mathrm{M}</m>, <m>\mathrm{AB}t\mathrm{N}</m>, &amp;c., to the times.
+        Therefore the body, in descending, will in any time <m>\mathrm{AB}r\mathrm{L}</m> describe the space <m>\mathrm{B}lr</m>, and in the time <m>\mathrm{L}rt\mathrm{N}</m> the space <m>rlnt</m>.
+        Q.E.D.
+        And the like demonstration holds in ascending motion.
+    </p>
+
+    <!-- Original: Corol. 1 (of Proposition III) -->
+    <corollary xml:id="ch17-proposition-3-corollary-1">
+        <statement>
+            <p>
+                Therefore the greatest velocity that the body can acquire by falling is to the velocity acquired in any given time as the given force of gravity which perpetually acts upon it to the resisting force which opposes it at the end of that time.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- page 254 (PDF 260) -->
+    <!-- Original: Corol. 2 (of Proposition III) -->
+    <corollary xml:id="ch17-proposition-3-corollary-2">
+        <statement>
+            <p>
+                But the time being augmented in an arithmetical progression, the sum of that greatest velocity and the velocity in the ascent, and also their difference in the descent, decreases in a geometrical progression.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Corol. 3 (of Proposition III) -->
+    <corollary xml:id="ch17-proposition-3-corollary-3">
+        <statement>
+            <p>
+                Also the differences of the spaces, which are described in equal differences of the times, decrease in the same geometrical progression.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Corol. 4 (of Proposition III) -->
+    <corollary xml:id="ch17-proposition-3-corollary-4">
+        <statement>
+            <p>
+                The space described by the body is the difference of two spaces, whereof one is as the time taken from the beginning of the descent, and the other as the velocity; which [spaces] also at the beginning of the descent are equal among themselves.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition IV. Problem II. -->
+    <proposition xml:id="ch17-proposition-4">
+        <title>Problem II</title>
+        <statement>
+            <p>
+                Supposing the force of gravity in any similar medium to be uniform, and to tend perpendicularly to the plane of the horizon; to define the motion of a projectile therein, which suffers resistance proportional to its velocity.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 254 (PDF 260), set at the left of the text -->
+    <figure xml:id="ch17-figure-4">
+        <caption/>
+        <image source="ch17-figure-4" width="34%">
+            <description>
+                <p>
+                    A horizontal line runs from D at the left through R, A and F to C at the right, and a long vertical line rises from C through K, H, L and P to Z at the top.
+                    A straight line rises from D through V, X and Y to Z, and another from D to P; a dotted line runs towards L.
+                    Horizontal lines run from E to H and from G to K; a horizontal line joins Y to P.
+                    Vertical lines rise from R through <m>t</m>, T, I, <m>r</m> and V to X, and from A through Q, B and <m>a</m> to Y.
+                    A hyperbola rises from G through T and B to S; a curve, the path of the projectile, rises from D through <m>r</m> to its top at <m>a</m> and comes down to F.
+                    A short line marked N stands at the left.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let the projectile go from any place D in the direction of any right line DP, and let its velocity at the beginning of the motion be expounded<!-- The b of "be" is broken on the page. --> by the length DP.
+        From the point P let fall the perpendicular PC on the horizontal line DC, and cut DC in A, so that DA may be to AC as the resistance of the medium arising from the motion upwards at the beginning to the force of gravity; or (which comes to the same) so that the<!-- The h of "the" is broken on the page. --> rectangle under DA and DP may be to that under AC and CP as the whole resistance at the beginning of the motion to the force of gravity.
+        With the asymptotes DC, CP describe any hyperbola GTBS cutting the perpendiculars DG, AB in G and B; complete the parallelogram DGKC, and let its side GK cut AB in Q.
+        Take a line N in the same ratio to QB as DC is to CP<fn xml:id="ch17-corrected-1">The original prints <q>is in to</q>, an apparent typo for <q>is to</q>. The stray word <q>in</q> makes no sense in the ratio.</fn>; and from any point R of the right line DC erect RT perpendicular to it, meeting the hyperbola<!-- The p of "hyperbola" is broken on the page. --> in T, and the right lines EH, GK, DP in I, <m>t</m>, and V; in that perpendicular take <m>\mathrm{V}r</m> equal to <m>\frac{t\mathrm{GT}}{\mathrm{N}}</m>, or which is the same thing, take <m>\mathrm{R}r</m> equal to <m>\frac{\mathrm{GTIE}}{\mathrm{N}}</m>; and the projectile in the time DRTG will arrive at the point <m>r</m> describing the curve line <m>\mathrm{D}ra\mathrm{F}</m>, the locus of the point <m>r</m>; thence it will come to its greatest height <m>a</m> in the perpendicular AB; and afterwards
+        <!-- page 255 (PDF 261) -->
+        ever approach to the asymptote PC.
+        And its velocity in any point<!-- The o of "point" is broken on the page. --> <m>r</m> will be as the tangent <m>r\mathrm{L}</m> to the curve.
+        Q.E.I.
+    </p>
+
+    <p>
+        For N is to QB as DC to CP or DR to RV, and therefore RV is equal to <m>\frac{\mathrm{DR} \times \mathrm{QB}}{\mathrm{N}}</m>, and <m>\mathrm{R}r</m> (that is, <m>\mathrm{RV} - \mathrm{V}r</m>, or <m>\frac{\mathrm{DR} \times \mathrm{QB} - t\mathrm{GT}}{\mathrm{N}}</m>) is equal to <m>\frac{\mathrm{DR} \times \mathrm{AB} - \mathrm{RDGT}}{\mathrm{N}}</m>.
+        Now let the time be expounded by the area RDGT and (by Laws, Cor. 2<!-- XREF: ch2, Corollary II -->), distinguish the motion of the body into two others, one of ascent, the other lateral.
+        And since the resistance is as the motion, let that also be distinguished into two parts proportional and contrary to the parts of the motion: and therefore the length described by the lateral motion will be (by <xref ref="ch17-proposition-2" text="custom">Prop. II, Book II</xref>) as the line DR, and the height (by <xref ref="ch17-proposition-3" text="custom">Prop. III, Book II</xref>) as the area <m>\mathrm{DR} \times \mathrm{AB} - \mathrm{RDGT}</m>, that is,<!-- The comma after "that is" is broken on the page and looks like a full stop. --> as the line <m>\mathrm{R}r</m>.
+        But in the very beginning of the motion the area RDGT is equal to the rectangle <m>\mathrm{DR} \times \mathrm{AQ}</m>, and therefore that line <m>\mathrm{R}r</m> (or <m>\frac{\mathrm{DR} \times \mathrm{AB} - \mathrm{DR} \times \mathrm{AQ}}{\mathrm{N}}</m>) will then be to DR as <m>\mathrm{AB} - \mathrm{AQ}</m> or QB to N, that is, as CP to DC; and therefore as the motion upwards to the motion lengthwise at the beginning.
+        Since, therefore, <m>\mathrm{R}r</m> is always as the height, and DR always as the length, and <m>\mathrm{R}r</m> is to DR at the beginning as the height to the length, it follows, that <m>\mathrm{R}r</m> is always to DR as the height to the length; and therefore that the body will move in the line <m>\mathrm{D}ra\mathrm{F}</m>, which is the locus of the point <m>r</m>.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition IV) -->
+    <corollary xml:id="ch17-proposition-4-corollary-1">
+        <statement>
+            <p>
+                Therefore <m>\mathrm{R}r</m> is equal to <m>\frac{\mathrm{DR} \times \mathrm{AB}}{\mathrm{N}} - \frac{\mathrm{RDGT}}{\mathrm{N}}</m>; and therefore if RT be produced to X so that RX may be equal to <m>\frac{\mathrm{DR} \times \mathrm{AB}}{\mathrm{N}}</m>, that is, if the parallelogram ACPY be completed, and DY cutting CP in Z be drawn, and RT be produced till it meets DY in X; <m>\mathrm{X}r</m> will be equal to <m>\frac{\mathrm{RDGT}}{\mathrm{N}}</m>, and therefore proportional to the time.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition IV) -->
+    <corollary xml:id="ch17-proposition-4-corollary-2">
+        <statement>
+            <p>
+                Whence if innumerable lines CR, or, which is the same, innumerable lines ZX, be taken in a geometrical<!-- The l of "geometrical" is broken on the page. --> progression, there will be as many lines <m>\mathrm{X}r</m> in an arithmetical progression.
+                And hence the curve <m>\mathrm{D}ra\mathrm{F}</m> is easily delineated by the table of logarithms.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition IV) -->
+    <corollary xml:id="ch17-proposition-4-corollary-3">
+        <statement>
+            <p>
+                If a parabola be constructed to the vertex D, and the diameter DG produced downwards, and its <foreign xml:lang="la">latus rectum</foreign> is to 2DP as the whole resistance at the beginning of the motion<!-- The m of "motion" has not printed; a blank space stands before "otion". --> to the gravitating force, the velocity with which the body ought to<!-- The t of "to" is broken on the page. --> go from the place D, in the direction of the right line DP, so as in an uniform resisting medium to describe the curve <m>\mathrm{D}ra\mathrm{F}</m>, will be the same as that with which it ought to go from the same place D in the direction of the same right line DP, so as to describe
+                <!-- page 256 (PDF 262) -->
+                a parabola in a non-resisting medium.
+                For the <foreign xml:lang="la">latus rectum</foreign> of this parabola, at the very beginning of the motion, is <m>\frac{\mathrm{DV}^2}{\mathrm{V}r}</m>; and <m>\mathrm{V}r</m> is <m>\frac{t\mathrm{GT}}{\mathrm{N}}</m> or <m>\frac{\mathrm{DR} \times \mathrm{T}t}{2\mathrm{N}}</m>.
+                But a right line, which, if drawn, would touch the hyperbola GTS in G, is parallel to DK, and therefore <m>\mathrm{T}t</m> is <m>\frac{\mathrm{CK} \times \mathrm{DR}}{\mathrm{DC}}</m>, and N is <m>\frac{\mathrm{QB} \times \mathrm{DC}}{\mathrm{CP}}</m>.
+                And<!-- The n of "And" is broken on the page, so that it looks like an h. --> therefore <m>\mathrm{V}r</m> is equal to <m>\frac{\mathrm{DR}^2 \times \mathrm{CK} \times \mathrm{CP}}{2\mathrm{DC}^2 \times \mathrm{QB}}</m>, that is (because DR and DC, DV and DP are proportionals), to <m>\frac{\mathrm{DV}^2 \times \mathrm{CK} \times \mathrm{CP}}{2\mathrm{DP} \times \mathrm{QB}}</m><!-- CORRECTED 4 --><!-- The page prints "2DP × QB" with a blank space the width of an exponent after "2DP" and no mark in it. -->; and the <foreign xml:lang="la">latus rectum</foreign> <m>\frac{\mathrm{DV}^2}{\mathrm{V}r}</m><!-- A short stroke stands after this fraction on the page, at the height of its bar: taken for a mark of the rule, not a sign. --> comes out <m>\frac{2\mathrm{DP}^2 \times \mathrm{QB}}{\mathrm{CK} \times \mathrm{CP}}</m>, that is (because QB and CK, DA and AC are proportional), <m>\frac{2\mathrm{DP}^2 \times \mathrm{DA}}{\mathrm{AC} \times \mathrm{CP}}</m>, and therefore is to 2DP as <m>\mathrm{DP} \times \mathrm{DA}</m> to <m>\mathrm{CP} \times \mathrm{AC}</m>; that is, as the resistance to the gravity.
+                Q.E.D.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: unnumbered diagram, page 256 (PDF 262), set at the left of the text at the head of the page -->
+    <figure xml:id="ch17-figure-5">
+        <caption/>
+        <image source="ch17-figure-5" width="33%">
+            <description>
+                <p>
+                    A horizontal line runs from D and R at the left through A and F to C at the right, with a vertical line rising from C.
+                    A horizontal line runs from G to K, with T marked above it near the left.
+                    A straight line rises from D to the upper right, and another from D towards K.
+                    A vertical line rises from A through Q and B to <m>a</m>.
+                    A hyperbola rises from G through T and B to S; a curve rises from D to its top at <m>a</m> and comes down to F.
+                    A short line marked N stands at the upper left.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: unnumbered diagram, page 256 (PDF 262), set at the left of the text of Cor. 4: the diagram of page 254 printed again -->
+    <figure xml:id="ch17-figure-6">
+        <caption/>
+        <image source="ch17-figure-6" width="34%">
+            <description>
+                <p>
+                    The diagram of Proposition IV again.
+                    A horizontal line runs from D at the left through R, A and F to C at the right, and a long vertical line rises from C through K, H, L and P to Z at the top.
+                    A straight line rises from D through V, X and Y to Z, and another from D to P; a dotted line runs towards L.
+                    Horizontal lines run from E to H and from G to K; a horizontal line joins Y to P.
+                    Vertical lines rise from R through <m>t</m>, T, I, <m>r</m> and V to X, and from A through Q, B and <m>a</m> to Y.
+                    A hyperbola rises from G through T and B to S; a curve, the path of the projectile, rises from D through <m>r</m> to its top at <m>a</m> and comes down to F.
+                    A short line marked N stands at the left.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. 4 (of Proposition IV) -->
+    <corollary xml:id="ch17-proposition-4-corollary-4">
+        <statement>
+            <p>
+                Hence if a body be projected from any place D with a given velocity, in the direction of a right line DP given by position, and the resistance of the medium, at the beginning of the motion, be given, the curve <m>\mathrm{D}ra\mathrm{F}</m>, which that body will describe, may be found.
+                For the velocity being given, the <foreign xml:lang="la">latus rectum</foreign> of the parabola is given, as is well known.
+                And taking 2DP to that <foreign xml:lang="la">latus rectum</foreign>, as the force of gravity to the resisting force, DP is also given.
+                Then cutting DC in A, so that <m>\mathrm{CP} \times \mathrm{AC}</m> may be to <m>\mathrm{DP} \times \mathrm{DA}</m> in the same ratio of the gravity to the resistance, the point A will be given,<!-- As printed: a comma, followed by a sentence-wide space and the capital of "And"; a full stop looks meant. --> And hence the curve <m>\mathrm{D}ra\mathrm{F}</m> is also given.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 5 (of Proposition IV) -->
+    <corollary xml:id="ch17-proposition-4-corollary-5">
+        <statement>
+            <p>
+                And, on the contrary, if the curve <m>\mathrm{D}ra\mathrm{F}</m> be given, there will be given both<!-- The b of "both" is broken on the page. --> the velocity of the body and the resistance of the medium in each of the places <m>r</m>.
+                For the ratio of <m>\mathrm{CP} \times \mathrm{AC}</m> to <m>\mathrm{DP} \times \mathrm{DA}</m> being given, there is given both the resistance of the medium at the beginning of the motion,<!-- The comma is broken on the page and shows as a low dot. --> and the <foreign xml:lang="la">latus rectum</foreign> of the parabola; and thence the velocity at the beginning of the motion is given also.
+                Then from the length of the tangent
+                <!-- page 257 (PDF 263) -->
+                <m>r\mathrm{L}</m><fn xml:id="ch17-corrected-2">The original prints <m>\mathrm{L}</m>, an apparent misprint for <m>r\mathrm{L}</m>. In Proposition IV the velocity at <m>r</m> is as the tangent <m>r\mathrm{L}</m> to the curve, and the velocity here is <q>proportional to it</q>.</fn><!-- The page prints "L" alone at the start of the line; no trace of an r. --> there is given both the velocity proportional to it, and the resistance proportional to the velocity<!-- The y of "velocity" is broken on the page. --> in any place <m>r</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 6 (of Proposition IV) -->
+    <corollary xml:id="ch17-proposition-4-corollary-6">
+        <statement>
+            <p>
+                But since the length 2DP is to the <foreign xml:lang="la">latus rectum</foreign> of the parabola as the gravity to the resistance in D; and, from the velocity augmented, the resistance is augmented<!-- The first letters of "augmented" are broken on the page ("u gmented"). --> in the same ratio, but the <foreign xml:lang="la">latus rectum</foreign> of the parabola is augmented in the duplicate of that ratio, it is plain that<!-- The a of "that" is broken on the page. --> the length 2DP is augmented<!-- The m of "augmented" is blotted on the page. --> in that simple ratio only; and is therefore always proportional to the velocity; nor will it be augmented or diminished by<!-- The y of "by" is broken on the page. --> the change of the angle CDP, unless the velocity be also changed.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: unnumbered diagrams, page 257 (PDF 263), set at the right of the text of Cor. 7 -->
+    <figure xml:id="ch17-figure-7">
+        <caption/>
+        <image source="ch17-figure-7" width="30%">
+            <description>
+                <p>
+                    Two diagrams, one above the other.
+                    Above: a horizontal line runs from D at the left through <m>f</m> and F to C.
+                    Two straight lines rise from D, the steeper to <m>p</m> and the other to P; below each a curve, the path of a projectile, rises from D and comes down, the one under <m>\mathrm{D}p</m> to <m>f</m> and the one under DP to F.
+                    Below: a horizontal line runs from S to the right, with M, M, X and M marked along it.
+                    A curve crosses it at X, running from N at the upper left down to N at the lower right; short perpendiculars MN rise from the line to the curve at the first two points M.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. 7 (of Proposition IV) -->
+    <corollary xml:id="ch17-proposition-4-corollary-7">
+        <statement>
+            <p>
+                Hence appears the method of determining the curve <m>\mathrm{D}ra\mathrm{F}</m> nearly from the phenomena, and thence collecting the resistance and velocity with which the body is projected.
+                Let two similar and equal bodies<!-- The b of "bodies" is broken on the page. --> be projected with the same velocity, from the place D, in different angles CDP, <m>\mathrm{CD}p</m>; and let the places F, <m>f</m>, where they fall upon the horizontal plane DC, be known.
+                Then taking any length for DP or <m>\mathrm{D}p</m> suppose the resistance in D to be to the gravity in any ratio whatsoever<!-- The a of "whatsoever" is broken on the page. -->, and let that ratio be expounded by any length SM.
+                Then, by computation, from that assumed length DP, find the lengths DF, <m>\mathrm{D}f</m>; and from the ratio <m>\frac{\mathrm{F}f}{\mathrm{DF}}</m> found by calculation, subduct the same ratio as found by experiment; and let the difference<!-- The d of "difference" is blotted on the page. --> be expounded by the perpendicular MN.
+                Repeat the same a second and a third time, by assuming always a new ratio SM of the resistance to the gravity, and collecting a new difference MN.
+                Draw the affirmative differences on one side of the right line SM, and the negative on the other side; and through the points N, N, N, draw a regular curve NNN, cutting the right line SMMM in X, and SX will be the true ratio of the resistance to the gravity, which was to be found.
+                From this ratio the length DF is to be collected by calculation; and a length, which is to the assumed length DP as the length DF known by experiment to the length DF just now found, will be the true length DP.
+                This being known, you will have both the curve line <m>\mathrm{D}ra\mathrm{F}</m> which the body describes, and also the velocity and resistance of the body in each place.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Scholium (unnumbered) -->
+    <remark xml:id="ch17-scholium">
+        <title>Scholium</title>
+        <p>
+            But, yet, that the resistance of bodies is in the ratio of the velocity, is more a mathematical hypothesis than a physical one.
+            In mediums void of all tenacity, the resistances made to bodies are in the duplicate ratio of the velocities.
+            For by the action of a swifter body, a greater motion in propor<!-- page 258 (PDF 264) -->tion to a greater velocity is communicated to the same quantity of the medium in a less time; and in an equal time, by reason of a greater quantity<!-- The n of "quantity" is broken on the page. --> of the disturbed medium, a motion is communicated in the duplicate ratio greater; and the resistance (by Law II and III<!-- XREF: ch2, Law II and Law III -->) is as the motion communicated.
+            Let us, therefore, see what motions arise from this law of resistance.
+        </p>
+    </remark>
 </chapter>

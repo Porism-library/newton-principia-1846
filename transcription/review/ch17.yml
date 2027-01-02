@@ -1,0 +1,144 @@
+entry: ch17
+decisions:
+  - pdf_page: 258
+    where: "Prop. II, Case 2: \"(by Prop. 1, Book I)\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'Prop. 1, Book I<!-- XREF: ch4, Proposition I -->'
+    corrected: '<xref ref="ch17-proposition-1" text="custom">Prop. 1, Book II</xref>'
+    prints: '"Book I"'
+    means: '"Book II"'
+    reason: 'The step, that the spaces described are as the parts of the velocity lost, is Proposition I of this Book II; Proposition I of Book I is the law of equal areas and has nothing to do with it.'
+    about: reading
+    note: "the page (full-size photograph, zoomed) clearly prints \"Book I\", one upright I with nothing lost. Proposition I of Book II (\"the motion lost by resistance is as the space gone over\") gives exactly this step; Proposition I of Book I is the law of equal areas. The slip looks certain, but the earlier round could not make the correction automatically because it also moves the link from Book I to this entry, so a person must approve it. The text keeps \"Book I\" with a reader note until then."
+    reading: 1
+    reader_note: The original prints "Book I", perhaps a misprint for "Book II". The step, that the spaces described are as the parts of the velocity lost, is Proposition I of this Book II; Proposition I of Book I is the law of equal areas and has nothing to do with it.
+    card:
+      ask: "The page cites \"Prop. 1, Book I\" for the step that the spaces described are as the parts of the velocity lost. That is what Proposition I of Book II (a page earlier) says, not Proposition I of Book I (the law of equal areas). Should the citation be corrected to Book II?"
+      place: "Book II, Prop. II, Case 2"
+      after: "lost parts of the velocities"
+      box: [60, 505, 640, 26]
+      marks: [[232, 507, 14, 24]]
+      compare:
+        - pdf_page: 257
+          box: [45, 450, 665, 76]
+          shows: "Proposition I of Book II, which gives the step"
+          place: "p. 251"
+      ours: "(by Prop. 1, Book I), linked to Proposition I of Book I, with a reader note that Book II seems meant"
+      choices:
+        - "Yes, a misprint. The text becomes \"Prop. 1, Book II\", linked to Proposition I of Book II, with a note giving what was printed."
+        - "No. The text stays \"Prop. 1, Book I\" as printed, with the reader note."
+      suggest: A
+      why: "The page is clear; only Proposition I of Book II states that the space described is as the motion lost, and a dropped I is the smallest slip."
+    number: 1
+    printed_page: '252'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/17
+  - pdf_page: 259
+    where: "Prop. III, demonstration: \"(by Law I)\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'Law I<!-- XREF: ch2, Law I -->'
+    corrected: 'Law II<!-- XREF: ch2, Law II -->'
+    prints: '"Law I"'
+    means: '"Law II"'
+    reason: 'The step makes the increments of velocity proportional to the impressed forces, which is the second law of motion; the first law is the law of inertia.'
+    about: reading
+    note: "the page (full-size photograph, zoomed) clearly prints \"Law I)\", one upright I with nothing lost. The step makes the increments of velocity proportional to the absolute forces, which is Law II (\"the alteration of motion is ever proportional to the motive force impressed\", PDF 89); Law I is the law of inertia. The slip looks certain, but the earlier round could not make the correction automatically because it also moves the link, so a person must approve it. The text keeps \"Law I\" with a reader note until then."
+    reading: 2
+    reader_note: The original prints "Law I", perhaps a misprint for "Law II". The step makes the increments of velocity proportional to the impressed forces, which is the second law of motion; the first law is the law of inertia.
+    card:
+      ask: "The page cites \"Law I\" for the step that the forces acting on the body are as the increments of its velocity. That is the second law of motion, not the first. Should the citation be corrected to Law II?"
+      place: "Book II, Prop. III, demonstration"
+      after: "and therefore"
+      box: [45, 545, 665, 28]
+      marks: [[327, 549, 12, 22]]
+      compare:
+        - pdf_page: 89
+          box: [45, 558, 665, 100]
+          shows: "Law II, which gives the step"
+          place: "p. 83"
+        - pdf_page: 89
+          box: [45, 255, 665, 105]
+          shows: "Law I, the law of inertia, which the page cites"
+          place: "p. 83"
+      ours: "(by Law I), linked to Law I, with a reader note that Law II seems meant"
+      choices:
+        - "Yes, a misprint. The text becomes \"Law II\", linked to Law II, with a note giving what was printed."
+        - "No. The text stays \"Law I\" as printed, with the reader note."
+      suggest: A
+      why: "The page is clear; the step is the proportionality of change of motion to force, which is Law II, and a dropped I is the smallest slip."
+    number: 2
+    printed_page: '253'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/17
+  - pdf_page: 259
+    where: "Prop. III, demonstration: \"Kk, Ll Mm, Nn\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "the page indeed prints no comma after Ll at the line end, and the transcription keeps it so with a comment; a missing comma in a list is not a slip Porism corrects, so no correction note"
+  - pdf_page: 260
+    where: "Prop. IV, demonstration: \"as DC is in to CP\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'DC is in to CP'
+    corrected: 'DC is to CP'
+    prints: '"is in to"'
+    means: '"is to"'
+    reason: 'The stray word "in" makes no sense in the ratio.'
+    note: "the page clearly prints \"isin to\"; a stray word in the standard phrase \"in the same ratio to QB as DC is to CP\". \"As printed\" comment removed."
+  - pdf_page: 262
+    where: "Cor. 3 of Prop. IV, denominator of the second value of Vr"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "zoomed at 300 dpi: the page prints \"2DP × QB\" with a blank where an exponent would stand and no mark in it. The transcription had supplied the exponent silently; it now prints 2DP as the page does, and the correction goes through CORRECTED 4"
+  - pdf_page: 262
+    where: "Cor. 3 of Prop. IV, denominator of the second value of Vr"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\frac{\mathrm{DV}^2 \times \mathrm{CK} \times \mathrm{CP}}{2\mathrm{DP} \times \mathrm{QB}}'
+    corrected: '\frac{\mathrm{DV}^2 \times \mathrm{CK} \times \mathrm{CP}}{2\mathrm{DP}^2 \times \mathrm{QB}}'
+    prints: 'no exponent $2$ on $\mathrm{DP}$ in the denominator'
+    reason: 'Since $\mathrm{DR} : \mathrm{DC} = \mathrm{DV} : \mathrm{DP}$, the preceding denominator $2\mathrm{DC}^2 \times \mathrm{QB}$ becomes $2\mathrm{DP}^2 \times \mathrm{QB}$, and the latus rectum computed next, $\frac{2\mathrm{DP}^2 \times \mathrm{QB}}{\mathrm{CK} \times \mathrm{CP}}$, is its reciprocal times $\mathrm{DV}^2$.'
+    note: "the exponent failed to print (blank space the width of it); the substitution DR/DC = DV/DP and the next fraction both force DP² Left as printed: the decision does not say what the note should give."
+    number: 3
+    printed_page: '256'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/17
+  - pdf_page: 262
+    where: "Cor. 4 of Prop. IV: \"the point A will be given, And hence\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "zoomed: the mark after \"given\" looks like a comma (perhaps a full stop with a speck), followed by a sentence-wide space and a capital. The sense is unaffected and a punctuation mark of this kind is not a slip Porism corrects; kept as printed with the existing comment"
+  - pdf_page: 263
+    where: "Cor. 5 of Prop. IV, first line of the page: \"the tangent L\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "zoomed: the line begins with a bare \"L\", no trace of an r. The transcription had supplied the r silently; it now prints L as the page does, and the correction goes through CORRECTED 5"
+  - pdf_page: 263
+    where: "Cor. 5 of Prop. IV, first line of the page: \"the tangent L\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '<m>\mathrm{L}</m>'
+    corrected: '<m>r\mathrm{L}</m>'
+    prints: '$\mathrm{L}$'
+    means: '$r\mathrm{L}$'
+    reason: 'In Proposition IV the velocity at $r$ is as the tangent $r\mathrm{L}$ to the curve, and the velocity here is "proportional to it".'
+    note: "the italic r failed to print at the line start; Prop. IV (\"its velocity in any point r will be as the tangent rL\") forces rL"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All seven findings settled on the scan. The two letters the transcription had supplied silently (the exponent of 2DP on PDF 262, the r of rL on PDF 263) are now written as printed and sent for correction with notes, together with \"Book I\"→\"Book II\", \"Law I\"→\"Law II\" and \"is in to\"→\"is to\"; the missing comma after Ll and the comma before \"And\" are kept as printed."
