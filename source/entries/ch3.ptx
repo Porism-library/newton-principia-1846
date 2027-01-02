@@ -252,7 +252,7 @@
     <lemma xml:id="ch3-lemma-8">
         <statement>
             <p>
-                If the right lines AR, BR, with the arc ACB, the chord AB, and the tangent AD, constitute three triangles RAB, RACB, RAD,<!-- A faint speck stands above this comma; it is read as a comma, not a semicolon. --> and the points A and B approach and meet: I say, that the ultimate form of these evanescent triangles is that of similitude, and their ultimate ratio that of equality.
+                If the right lines AR, BR, with the arc ACB, the chord AB, and the tangent AD, constitute three triangles RAB,<!-- The mark after "RAB" shows as a dot with no visible tail; it is read as a comma, like the one after "RACB". --> RACB, RAD,<!-- A faint speck stands above this comma; it is read as a comma, not a semicolon. --> and the points A and B approach and meet: I say, that the ultimate form of these evanescent triangles is that of similitude, and their ultimate ratio that of equality.
             </p>
         </statement>
     </lemma>
@@ -271,8 +271,8 @@
 
     <p>
         For while the point B approaches towards the point A, consider always AB, AD, AR, as produced to the remote points <m>b</m>, <m>d</m>, and <m>r</m>, and <m>rbd</m> as drawn parallel to RD, and let the arc <m>\mathrm{A}cb</m> be always similar to the arc ACB.
-        Then supposing the points A and B to coincide. the angle <m>b\mathrm{A}d</m> will vanish;<!-- As printed: a full stop after "coincide", followed by a lower-case "the"; a comma is meant. --> and therefore the three triangles <m>r\mathrm{A}b</m>, <m>r\mathrm{A}cb</m>, <m>r\mathrm{A}d</m> (which are always finite), will coincide, and on that account become both similar and equal.
-        And therefore the triangles RAB, RACB, RAD which are always similar and proportional to these, will ultimately become both similar and equal among themselves.
+        Then supposing the points A and B to coincide,<fn xml:id="ch3-corrected-1">The original prints <q>coincide.</q>, an apparent typo for <q>coincide,</q>. The sentence runs on with a lower-case <q>the</q>.</fn> the angle <m>b\mathrm{A}d</m> will vanish; and therefore the three triangles <m>r\mathrm{A}b</m>, <m>r\mathrm{A}cb</m>, <m>r\mathrm{A}d</m> (which are always finite), will coincide, and on that account become both similar and equal.
+        And therefore the triangles RAB,<!-- The mark after "RAB" shows as a dot with no visible tail; it is read as a comma. --> RACB, RAD which are always similar and proportional to these, will ultimately become both similar and equal among themselves.
         Q.E.D.
     </p>
 
@@ -289,7 +289,7 @@
     <lemma xml:id="ch3-lemma-9">
         <statement>
             <p>
-                If a right line AE.<!-- As printed: a full stop after "AE"; a comma is meant. --> and a curve line ABC, both given by position, cut each other in a given angle, A; and to that right line, in another given angle, BD, CE are ordinately applied, meeting the curve in B, C; and the points B and C together approach towards and meet in the point A: I say, that the areas of the triangles ABD, ACE, will ultimately be one to the other in the duplicate ratio of the sides.
+                If a right line AE,<fn xml:id="ch3-corrected-2">The original prints <q>AE.</q>, an apparent typo for <q>AE,</q>. The sentence runs on with <q>and a curve line</q>.</fn> and a curve line ABC, both given by position, cut each other in a given angle, A; and to that right line, in another given angle, BD, CE are ordinately applied, meeting the curve in B, C; and the points B and C together approach towards and meet in the point A: I say, that the areas of the triangles ABD, ACE, will ultimately be one to the other in the duplicate ratio of the sides.
             </p>
         </statement>
     </lemma>
@@ -312,7 +312,7 @@
 
     <p>
         For while the points B, C, approach towards the point A, suppose always AD to be produced to the remote points <m>d</m> and <m>e</m>, so as <m>\mathrm{A}d</m>, <m>\mathrm{A}e</m> may be proportional to AD, AE; and the ordinates <m>db</m>, <m>ec</m>, to be drawn parallel to the ordinates DB and EC, and meeting AB and AC produced in <m>b</m> and <m>c</m>.
-        Let the curve <m>\mathrm{A}bc</m> be similar to the curve ABC, and draw the right line <m>\mathrm{A}g</m> so as to touch both curves in A, and cut the ordinates DB, EC, <m>db</m> <m>ec</m>,<!-- As printed: no comma between "db" and "ec". --> in F, G, <m>f</m>, <m>g</m>.
+        Let the curve <m>\mathrm{A}bc</m> be similar to the curve ABC, and draw the right line <m>\mathrm{A}g</m> so as to touch both curves in A, and cut the ordinates DB, EC, <m>db</m> <m>ec</m>, in F, G, <m>f</m>, <m>g</m>.
         Then, supposing the length <m>\mathrm{A}e</m> to remain the same, let the points B and C meet in the point A; and the angle <m>c\mathrm{A}g</m> vanishing, the curvilinear areas <m>\mathrm{A}bd</m>, <m>\mathrm{A}ce</m> will coincide with the rectilinear areas <m>\mathrm{A}fd</m>, <m>\mathrm{A}ge</m>; and therefore (by <xref ref="ch3-lemma-5" text="custom">Lem. V</xref>) will be one to the other in the duplicate ratio of the sides <m>\mathrm{A}d</m>, <m>\mathrm{A}e</m>.
         But the areas ABD, ACE are always proportional to these areas; and so the sides AD, AE are to these sides.
         And therefore the areas ABD, ACE are ultimately one to the other in the duplicate ratio of the sides AD, AE.
@@ -420,7 +420,7 @@
             Let AB be that arc, AD its tangent, BD the subtense of the angle of contact perpendicular on the tangent, AB the subtense of the arc.
             Draw BG perpendicular to the subtense AB, and AG to the tangent AD, meeting in G; then let the points D, B, and G, approach to the points <m>d</m>, <m>b</m>, and <m>g</m>, and suppose J to be the ultimate intersection of the lines BG, AG, when the points D, B, have come to A.
             It is evident that the distance GJ may be less than any assignable.
-            But (from the nature of the circles passing through the points A, B, G, A, <m>b</m>, <m>g</m>,) <m>\mathrm{AB}^2 = \mathrm{AG} \times \mathrm{BD}</m>, and <m>\mathrm{A}b^2 = \mathrm{A}g \times bd</m>; and therefore the ratio of <m>\mathrm{AB}^2</m> to <m>\mathrm{A}b^2</m> is compounded of the ratios of AG to <m>\mathrm{A}g</m>, and of <m>\mathrm{B}d</m><!-- As printed: "Bd"; BD is meant. --> to <m>bd</m>.
+            But (from the nature of the circles passing through the points A, B, G, A, <m>b</m>, <m>g</m>,) <m>\mathrm{AB}^2 = \mathrm{AG} \times \mathrm{BD}</m>, and <m>\mathrm{A}b^2 = \mathrm{A}g \times bd</m>; and therefore the ratio of <m>\mathrm{AB}^2</m> to <m>\mathrm{A}b^2</m> is compounded of the ratios of AG to <m>\mathrm{A}g</m>, and of <m>\mathrm{B}d</m><!-- CORRECTED 4 --> to <m>bd</m>.
             But because GJ may be assumed of less length than any assignable, the ratio of AG to <m>\mathrm{A}g</m> may be such as to differ from the ratio of equality by less than any assignable difference; and therefore the ratio of <m>\mathrm{AB}^2</m> to <m>\mathrm{A}b^2</m> may be such as to differ from the ratio of BD to <m>bd</m> by less than any assignable difference.
             Therefore, by <xref ref="ch3-lemma-1" text="custom">Lem. I</xref>, the ultimate ratio of <m>\mathrm{AB}^2</m> to <m>\mathrm{A}b^2</m> is the same with the ultimate ratio of BD to <m>bd</m>.<!-- The letters of "the ul-" are broken in the print. -->
             Q.E.D.
@@ -502,7 +502,7 @@
         <statement>
             <p>
                 And because DB, <m>db</m> are ultimately parallel and in the duplicate ratio of the lines AD, <m>\mathrm{A}d</m>, the ultimate curvilinear areas ADB, <m>\mathrm{A}db</m> will be (by the nature of the parabola) two thirds of the rectilinear triangles ADB, <m>\mathrm{A}db</m> and the segments AB, <m>\mathrm{A}b</m> will be one third of the same triangles.
-                And thence those areas and those segments will be in the triplicate ratio as well of the tangents AD, <m>\mathrm{A}d</m>, as of the chords and arcs AB, AB.<!-- As printed: "AB, AB"; "AB, Ab" is meant. -->
+                And thence those areas and those segments will be in the triplicate ratio as well of the tangents AD, <m>\mathrm{A}d</m>, as of the chords and arcs AB, AB.<!-- CORRECTED 5 -->
             </p>
         </statement>
     </corollary>
@@ -513,8 +513,8 @@
         <p>
             But we have all along supposed the angle of contact to be neither infinitely greater nor infinitely less than the angles of contact made by circles and their tangents; that is, that the curvature at the point A is neither infinitely small nor infinitely great, or that the interval AJ is of a finite magnitude.
             For DB may be taken as <m>\mathrm{AD}^3</m>: in which case no circle can be drawn through the point A, between the tangent AD and the curve AB, and therefore the angle of contact will be infinitely less than those of circles.
-            And by a like reasoning, if DB be made successfully<!-- As printed: "successfully"; "successively" is meant, as in the next sentence. --> as <m>\mathrm{AD}^4</m>, <m>\mathrm{AD}^5</m>, <m>\mathrm{AD}^6</m>, <m>\mathrm{AD}^7</m>, &amp;c., we shall have a series of angles of contact, proceeding <foreign xml:lang="la">in infinitum</foreign>, wherein every succeeding term is infinitely less than the pre<!-- page 102 (PDF 108) -->ceding.
-            And if DB be made successively as <m>\mathrm{AD}^2</m>, <m>\mathrm{AD}^{\frac{3}{2}}</m>, <m>\mathrm{AD}^{\frac{4}{3}}</m>, <m>\mathrm{AD}^{\frac{5}{4}}</m>,<!-- The denominator 4 of this exponent is damaged in the print. --> <m>\mathrm{AD}^{\frac{6}{5}}</m><!-- As printed: no comma after this term, at the end of the line. --> <m>\mathrm{AD}^7</m>,<!-- As printed: the exponent shows only a 7, at the height of the numerators before it, with no bar or denominator; the series calls for 7/6. --> &amp;c., we shall have another infinite series of angles of contact, the first of which is of the same sort with those of circles, the second infinitely greater, and every succeeding one infinitely greater than the preceding.
+            And by a like reasoning, if DB be made successively<fn xml:id="ch3-corrected-3">The original prints <q>successfully</q>, an apparent typo for <q>successively</q>.</fn> as <m>\mathrm{AD}^4</m>, <m>\mathrm{AD}^5</m>, <m>\mathrm{AD}^6</m>, <m>\mathrm{AD}^7</m>, &amp;c., we shall have a series of angles of contact, proceeding <foreign xml:lang="la">in infinitum</foreign>, wherein every succeeding term is infinitely less than the pre<!-- page 102 (PDF 108) -->ceding.
+            And if DB be made successively as <m>\mathrm{AD}^2</m>, <m>\mathrm{AD}^{\frac{3}{2}}</m>, <m>\mathrm{AD}^{\frac{4}{3}}</m>, <m>\mathrm{AD}^{\frac{5}{4}}</m>,<!-- The denominator 4 of this exponent is damaged in the print. --> <m>\mathrm{AD}^{\frac{6}{5}}</m> <m>\mathrm{AD}^{\frac{7}{6}}</m>,<!-- The denominator 6 of this exponent is faint in the print, like those of the fractions before it; no comma is printed after the exponent 6/5 at the end of the line before. --> &amp;c., we shall have another infinite series of angles of contact, the first of which is of the same sort with those of circles, the second infinitely greater, and every succeeding one infinitely greater than the preceding.
             But between any two of these angles another series of intermediate angles of contact may be interposed, proceeding both ways <foreign xml:lang="la">in infinitum</foreign>, wherein every succeeding angle shall be infinitely greater or infinitely less than the preceding.
             As if between the terms <m>\mathrm{AD}^2</m> and <m>\mathrm{AD}^3</m> there were interposed the series <m>\mathrm{AD}^{\frac{13}{6}}</m><!-- UNREADABLE: PDF page 108, the denominator of this exponent is broken to a speck under the bar; 6 is supplied, as the series 13/6, 11/5, 9/4, 7/3, 5/2, 8/3, 11/4, 14/5, 17/6 requires. -->, <m>\mathrm{AD}^{\frac{11}{5}}</m>, <m>\mathrm{AD}^{\frac{9}{4}}</m>, <m>\mathrm{AD}^{\frac{7}{3}}</m>, <m>\mathrm{AD}^{\frac{5}{2}}</m>, <m>\mathrm{AD}^{\frac{8}{3}}</m>, <m>\mathrm{AD}^{\frac{11}{4}}</m>, <m>\mathrm{AD}^{\frac{14}{5}}</m>, <m>\mathrm{AD}^{\frac{17}{6}}</m>, &amp;c.
             And again, between any two angles of this series, a new series of intermediate angles may be interposed, differing from one another by infinite intervals.

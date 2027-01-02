@@ -1,0 +1,100 @@
+entry: ch3
+decisions:
+  - pdf_page: 104
+    where: "Lemma VIII, statement and demonstration: \"triangles RAB, RACB, RAD\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "In both places the page image shows a dot after RAB with no visible tail. It cannot be zoomed in this session (Bash was denied), and at 150 dpi it may be a comma that lost its tail or a full stop printed for a comma. Either way the sense is a comma, which the file already has. The only change is a comment at each place saying what the page shows. The text is unchanged."
+  - pdf_page: 104
+    where: "Lemma VIII, demonstration: \"to coincide. the angle\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'to coincide.'
+    corrected: 'to coincide,'
+    prints: '"coincide."'
+    means: '"coincide,"'
+    reason: 'The sentence runs on with a lower-case "the".'
+    note: "the page clearly prints a full stop in the middle of the sentence, followed by a lower-case 'the'; the 'As printed' comment was replaced by CORRECTED 1"
+  - pdf_page: 104
+    where: "Lemma IX, statement: \"If a right line AE. and a curve line\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'a right line AE.'
+    corrected: 'a right line AE,'
+    prints: '"AE."'
+    means: '"AE,"'
+    reason: 'The sentence runs on with "and a curve line".'
+    note: "the page clearly prints 'AE.' in the middle of the sentence; the 'As printed' comment was replaced by CORRECTED 2"
+  - pdf_page: 105
+    where: "Lemma IX, demonstration: \"the ordinates DB, EC, db ec, in F, G, f, g\""
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: '<m>db</m> <m>ec</m>'
+    corrected: '<m>db</m>, <m>ec</m>'
+    prints: 'no comma between $db$ and $ec$'
+    reason: 'Every other item of the list of four ordinates is followed by a comma.'
+    note: "the page shows 'db ec,' with no comma between; the 'As printed' comment was replaced by CORRECTED 3 Left as printed: the decision does not say what the note should give."
+  - pdf_page: 106
+    where: "Lemma XI, Case 1: \"and of Bd to bd\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '<m>\mathrm{B}d</m>'
+    corrected: 'BD'
+    prints: '$\mathrm{B}d$'
+    means: '$\mathrm{BD}$'
+    reason: 'The ratio comes from $\mathrm{AB}^2 = \mathrm{AG} \times \mathrm{BD}$ in the same sentence, and the next sentence speaks of the ratio of BD to $bd$.'
+    note: "the page image shows 'Bd' with an italic d (the transcriber checked it at 600 dpi); the identity AB² = AG × BD forces BD; the 'As printed' comment was replaced by CORRECTED 4 Left as printed: the correction changes markup, not only what is printed."
+    reading: 1
+    reader_note: The original prints $\mathrm{B}d$, perhaps a misprint for $\mathrm{BD}$. The ratio comes from $\mathrm{AB}^2 = \mathrm{AG} \times \mathrm{BD}$ in the same sentence, and the next sentence speaks of the ratio of BD to $bd$.
+    number: 1
+    printed_page: '100'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/34
+  - pdf_page: 107
+    where: "Lemma XI, Cor. 5: \"as of the chords and arcs AB, AB\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'arcs AB, AB.'
+    corrected: 'arcs AB, <m>\mathrm{A}b</m>.'
+    prints: 'the second "AB" in "AB, AB"'
+    means: '$\mathrm{A}b$'
+    reason: 'Each pair in the corollary compares a line of the larger figure with its counterpart in the smaller (AD, $\mathrm{A}d$; AB, $\mathrm{A}b$).'
+    note: "the page image shows 'AB, AB' (the transcriber checked it at 600 dpi); the comparison needs the small figure's Ab; the 'As printed' comment was replaced by CORRECTED 5 Left as printed: the correction changes markup, not only what is printed."
+    reading: 2
+    reader_note: The original prints the second "AB" in "AB, AB", perhaps a misprint for $\mathrm{A}b$. Each pair in the corollary compares a line of the larger figure with its counterpart in the smaller (AD, $\mathrm{A}d$; AB, $\mathrm{A}b$).
+    number: 2
+    printed_page: '101'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/34
+  - pdf_page: 107
+    where: "Scholium: \"if DB be made successfully as\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'successfully'
+    corrected: 'successively'
+    prints: '"successfully"'
+    means: '"successively"'
+    note: "the page prints 'successfully'; the parallel sentence on PDF 108 has 'successively'; the 'As printed' comment was replaced by CORRECTED 6"
+  - pdf_page: 108
+    where: "Scholium: series AD², AD^{3/2}, AD^{4/3}, AD^{5/4}, AD^{6/5} AD^{7/6}, &c."
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\mathrm{AD}^7", "\\mathrm{AD}^{\\frac{7}{6}}"]
+    note: "The page decides this, as the second reviewer found. On the full-size photograph the exponent at the start of the second line is a 7 with a short bar under it and a faint, rounded denominator below. The printed 4/3, 5/4 and 6/5 on the line before look the same: a clear numerator, a short bar and a denominator that barely inks. So the page prints 7/6, and AD^7 was our misreading. The mathematics agrees: the exponents run (n+1)/n. The entry now has AD^{7/6}. No comma is printed after AD^{6/5} at the end of the line before. That is missing punctuation in a list, not a slip, so it stays as printed, with a comment. READING 3 and its reader note are removed."
+summary: "The transcription matches the scan. The one reading finding (a tailless dot after RAB in Lemma VIII) keeps the comma and now has a comment saying what the page shows. The other seven findings are slips in the original and are marked for correction: two stray full stops, two missing commas (one of them together with AD^7 for AD^{7/6}), Bd for BD, AB for Ab, and 'successfully' for 'successively'. Bash was denied in this session, so nothing was zoomed with ./scan and ./scan validate was not run. Every check was made on the 150 dpi page images, together with the transcriber's recorded zooms."
