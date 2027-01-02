@@ -1,0 +1,26 @@
+entry: ch18
+decisions:
+  - pdf_page: 275
+    where: "Proposition X, 'Now for the abscissas CB, CD, CE', the ordinate EK"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "the 300 dpi zoom shows 'SSo³', both glyphs the same S; the transcription had silently written 8So³. Restored as printed (\\mathrm{SS}o^3); the slip goes to the misprint decision below"
+  - pdf_page: 275
+    where: "Proposition X, 'Now for the abscissas CB, CD, CE', the ordinate EK"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ['\mathrm{S}', '8']
+    note: "The second reviewer is right and the slip was ours. Under the full-size photograph, the first glyph of the cube term is this typeface's digit 8. Its strokes are thinner than those of the S beside it, both its loops are closed, and it has no serifs at the stroke ends. It has the same shape as the sure 8s in '18481,2' on PDF page 485, which the OCR also read as S. So the page prints P - 2Qo - 4Ro^2 - 8So^3. This rests on the print. The mathematics agrees: EK stands at abscissa 2o, so its cube term is S(2o)^3, and the versed sine Roo + 3So^3 below needs 8S. The entry now reads 8\\mathrm{S}o^3, the READING 1 mark is gone, and there is no misprint."
+  - pdf_page: 274
+    pdf_pages: [274, 282]
+    where: "Proposition X, 'the before-mentioned decrement' (PDF 274); Rule 3, 'the above-mentioned parabola' (PDF 282)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "both words break at a line-end hyphen; the book elsewhere prints 'before-mentioned' (ch1) and 'above-mentioned' (ch11) with the hyphen, so the hyphen is kept"
+summary: "The silently mended 'SSo³' on PDF 275 is restored as printed and passed on as a misprint for 8So³ (CORRECTED 1). The two line-end compounds now keep their hyphens, as the book prints them elsewhere."

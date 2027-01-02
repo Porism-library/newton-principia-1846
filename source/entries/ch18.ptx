@@ -1,8 +1,983 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. Of the motion of bodies that are resisted in the duplicate ratio of their velocities -->
 <chapter xml:id="ch18" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 258 (PDF 264): the section begins below a rule, after the end of the Scholium of Section I (ch17) -->
+    <!-- Original: Section II (printed "SECTION II."; the title is printed in italic, with a final full stop; its first letter O is broken on the page) -->
     <title>Of the motion of bodies that are resisted in the duplicate ratio of their velocities</title>
+
+    <!-- Original: Proposition V. Theorem III. -->
+    <proposition xml:id="ch18-proposition-5">
+        <title>Theorem III</title>
+        <statement>
+            <p>
+                If a body is resisted in the duplicate ratio of its velocity, and moves by its innate force only through a similar medium; and the times be taken in a geometrical progression, proceeding from less to greater terms: I say, that the velocities at the beginning of each of the times are in the same geometrical progression inversely; and that the spaces are equal, which are described in each of the times.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 258 (PDF 264), set at the left of the text -->
+    <figure xml:id="ch18-figure-1">
+        <caption/>
+        <image source="ch18-figure-1" width="24%">
+            <description>
+                <p>
+                    Two rectangular asymptotes: a vertical line from H down to C, and a horizontal line from C through A, K, L, M and T to D.
+                    A hyperbola comes down from near H through B, <m>k</m>, <m>m</m> and G.
+                    Perpendiculars rise from A, K, L and M to the hyperbola, the first meeting it in B, and one from D up to G.
+                    A dotted line, the tangent at B, runs down to T.
+                </p>
+            </description>
+        </image>
+    </figure>
+
     <p>
-        Not yet transcribed (printed pages 258-278).
+        For since the resistance of the medium is proportional to the square of the velocity, and the decrement of the velocity is proportional to the resistance: if the time be divided into innumerable equal particles, the squares of the velocities at the beginning of each of the times will be proportional to the differences of the same velocities.
+        Let those particles of time be AK, KL, LM, &amp;c., taken in the right line CD; and erect the perpendiculars AB, <m>\mathrm{K}k</m>, <m>\mathrm{L}l</m>, <m>\mathrm{M}m</m>, &amp;c., meeting the hyperbola <m>\mathrm{B}klm\mathrm{G}</m>, described with the centre C, and the rectangular asymptotes CD, CH, in B, <m>k</m>, <m>l</m>, <m>m</m>, &amp;c.; then AB will be to <m>\mathrm{K}k</m> as CK to CA, and, by division, <m>\mathrm{AB} - \mathrm{K}k</m> to <m>\mathrm{K}k</m> as AK to CA, and alternately, <m>\mathrm{AB} - \mathrm{K}k</m> to AK as <m>\mathrm{K}k</m> to CA; and therefore as <m>\mathrm{AB} \times \mathrm{K}k</m> to <m>\mathrm{AB} \times \mathrm{CA}</m>.
+        Therefore since AK and <m>\mathrm{AB} \times \mathrm{CA}</m> are given,<!-- The comma has a speck above it and looks like a semicolon. --> <m>\mathrm{AB} - \mathrm{K}k</m> will be as <m>\mathrm{AB} \times \mathrm{K}k</m>; and, lastly, when AB and <m>\mathrm{K}k</m> coincide, as <m>\mathrm{AB}^2</m>.
+        And, by the like reasoning, <m>\mathrm{K}k - \mathrm{L}l</m>, <m>\mathrm{L}l - \mathrm{M}m</m>, &amp;c., will be as <m>\mathrm{K}k^2</m>, <m>\mathrm{L}l^2</m>, &amp;c.
+        Therefore the squares of the lines AB, <m>\mathrm{K}k</m>, <m>\mathrm{L}l</m>, <m>\mathrm{M}m</m>, &amp;c., are as their differences; and, therefore, since the squares of the velocities were shewn above to be as their differences, the progression of both will be alike.
+        This being demonstrated it follows also that the areas described by these lines are in a like progression with the spaces described by these velocities.
+        Therefore if the velocity at the beginning of the first time AK be expounded by the line AB,
+        <!-- page 259 (PDF 265) -->
+        and the velocity at the beginning of the second time KL by the line <m>\mathrm{K}k</m><!-- As printed: no comma after "Kk", at the end of the line. --> and the length described in the first time by the area <m>\mathrm{AK}k\mathrm{B}</m>, all the following velocities will be expounded by the following lines <m>\mathrm{L}l</m>, <m>\mathrm{M}m</m>, &amp;c., and the lengths described, by the areas <m>\mathrm{K}l</m>, <m>\mathrm{L}m</m>,<!-- The comma is broken on the page and looks like a full stop. --> &amp;c.
+        And, by composition, if the whole time be expounded by AM, the sum of its parts, the whole length described will be expounded by <m>\mathrm{AM}m\mathrm{B}</m> the sum of its parts.
+        Now conceive the time AM to be divided into the parts AK, KL, LM, &amp;c.<!-- The full stop after "&c" has not printed, at the end of the line. --> so that CA, CK, CL, CM, &amp;c. may be in a geometrical progression; and those parts will be in the same progression, and the velocities AB, <m>\mathrm{K}k</m>, <m>\mathrm{L}l</m>, <m>\mathrm{M}m</m>, &amp;c., will be in the same progression inversely, and the spaces described <m>\mathrm{A}k</m>, <m>\mathrm{K}l</m>, <m>\mathrm{L}m</m>, &amp;c., will be equal.
+        Q.E.D.
     </p>
+
+    <!-- Original: Cor. 1 (of Proposition V) -->
+    <corollary xml:id="ch18-proposition-5-corollary-1">
+        <statement>
+            <p>
+                Hence it appears, that if the time be expounded by any part AD of the asymptote, and the velocity in the beginning of the time by the ordinate AB, the velocity at the end of the time will be expounded by the ordinate DG; and the whole space described by the adjacent hyperbolic area ABGD; and the space which any body can describe in the same time AD, with the first velocity AB, in a non-resisting medium, by the rectangle <m>\mathrm{AB} \times \mathrm{AD}</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor 2 (of Proposition V; printed without the full stop after "Cor") -->
+    <corollary xml:id="ch18-proposition-5-corollary-2">
+        <statement>
+            <p>
+                Hence the space described in a resisting medium is given, by taking it to the space described with the uniform velocity AB in a non-resisting medium, as the hyperbolic area ABGD to the rectangle <m>\mathrm{AB} \times \mathrm{AD}</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition V) -->
+    <corollary xml:id="ch18-proposition-5-corollary-3">
+        <statement>
+            <p>
+                The resistance of the medium is also given, by making it equal, in the very beginning of the motion, to an uniform centripetal force, which could generate, in a body falling through a non-resisting medium, the velocity AB in the time AC.
+                For if BT be drawn touching the hyperbola in B, and meeting the asymptote in T, the right line AT will be equal to AC, and will express the time in which the first resistance, uniformly continued, may take away the whole velocity AB.<!-- The full stop has not printed; a speck stands some way after "AB". -->
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 4 (of Proposition V) -->
+    <corollary xml:id="ch18-proposition-5-corollary-4">
+        <statement>
+            <p>
+                And thence is also given the proportion of this resistance to the force of gravity, or any<!-- The n of "any" is broken on the page. --> other given centripetal force.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 5 (of Proposition V) -->
+    <corollary xml:id="ch18-proposition-5-corollary-5">
+        <statement>
+            <p>
+                And, <foreign xml:lang="la">vice versa</foreign>, if there is given the proportion of the resistance<!-- The a of "resistance" has not printed, at the start of the line. --> to any given centripetal force, the time AC is also given, in which a centripetal force equal to the resistance may generate any velocity as AB; and thence is given the point B, through which the hyperbola, having CH,<!-- The comma is broken on the page and shows as a low dot. --> CD for its asymptotes, is to be described: as also the space ABGD, which a body, by beginning its motion with that velocity AB, can describe in any time AD,<!-- The comma is broken on the page and shows as a low dot. --> in a similar resisting medium.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition VI. Theorem IV. -->
+    <proposition xml:id="ch18-proposition-6">
+        <title>Theorem IV</title>
+        <statement>
+            <p>
+                Homogeneous and equal spherical bodies,<!-- The comma is broken on the page and shows as a low dot. --> opposed by resistances that are in the duplicate ratio of the velocities, and moving on by their innate force only, will,<!-- The comma is broken on the page and shows as a low dot. --> in times which are reciprocally as the velocities at the
+                <!-- page 260 (PDF 266) -->
+                beginning, describe equal spaces, and lose parts of their velocities proportional to the wholes.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 260 (PDF 266), set at the left of the text -->
+    <figure xml:id="ch18-figure-2">
+        <caption/>
+        <image source="ch18-figure-2" width="27%">
+            <description>
+                <p>
+                    Two rectangular asymptotes: a vertical line from H down to C, and a horizontal line from C through A, <m>a</m>, D and <m>d</m>.
+                    A hyperbola comes down from near H through B, <m>b</m>, E and <m>e</m>.
+                    Perpendiculars rise from A to B, from <m>a</m> to <m>b</m>, from D to E and from <m>d</m> to <m>e</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        To the rectangular asymptotes CD, CH describe any hyperbola <m>\mathrm{B}b\mathrm{E}e</m>, cutting the perpendiculars AB, <m>ab</m>, DE, <m>de</m> in B, <m>b</m>, E, <m>e</m>; let the initial velocities be expounded by the perpendiculars AB, DE, and the times by the lines <m>\mathrm{A}a</m>, <m>\mathrm{D}d</m>.
+        Therefore as <m>\mathrm{A}a</m> is to <m>\mathrm{D}d</m>, so (by the hypothesis) is DE to AB, and so (from the nature of the hyperbola) is CA to CD; and, by composition, so is <m>\mathrm{C}a</m> to <m>\mathrm{C}d</m>.
+        Therefore the areas <m>\mathrm{AB}ba</m>, <m>\mathrm{DE}ed</m>, that is, the spaces described, are equal among themselves, and the first velocities AB, DE are proportional to the last <m>ab</m>, <m>de</m>; and therefore, by division, proportional to the parts of the velocities lost, <m>\mathrm{AB} - ab</m>, <m>\mathrm{DE} - de</m>.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Proposition VII. Theorem V. -->
+    <proposition xml:id="ch18-proposition-7">
+        <title>Theorem V</title>
+        <statement>
+            <p>
+                If spherical bodies are resisted in the duplicate ratio of their velocities, in times which are as the first motions directly, and the first resistances inversely, they will lose parts of their motions proportional to the wholes, and will describe spaces proportional to those times and the first velocities conjunctly.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For the parts of the motions lost are as the resistances and times conjunctly.
+        Therefore, that those parts may be proportional to the wholes, the resistance and time conjunctly ought to be as the motion.
+        Therefore the time will be as the motion directly and the resistance inversely.
+        Wherefore the particles of the times being taken in that ratio, the bodies will always lose parts of their motions proportional to the wholes, and therefore will retain velocities always proportional to their first velocities.
+        And because of the given ratio of the velocities, they will always describe spaces which are as the first velocities and the times conjunctly.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition VII) -->
+    <corollary xml:id="ch18-proposition-7-corollary-1">
+        <statement>
+            <p>
+                Therefore if bodies equally swift are resisted in a duplicate ratio of their diameters, homogeneous globes moving with any velocities whatsoever, by describing spaces proportional to their diameters, will lose parts of their motions proportional to the wholes.
+                For the motion of each globe will be as its velocity and mass conjunctly, that is, as the velocity and the cube of its diameter; the resistance (by supposition) will be as the square of the diameter and the square of the velocity conjunctly; and the time (by this proposition) is in the former ratio directly, and in the latter inversely, that is, as the diameter directly and the velocity inversely; and therefore the space, which is proportional to the time and velocity is as the diameter.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition VII) -->
+    <corollary xml:id="ch18-proposition-7-corollary-2">
+        <statement>
+            <p>
+                If bodies equally swift are resisted in a sesquiplicate ratio of their diameters,<!-- The comma is broken on the page and shows as a low dot. --> homogeneous globes, moving with any velocities whatso<!-- page 261 (PDF 267) -->ever, by describing spaces that are in a sesquiplicate ratio of the diameters, will lose parts of their motions proportional to the wholes.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition VII) -->
+    <corollary xml:id="ch18-proposition-7-corollary-3">
+        <statement>
+            <p>
+                And universally, if equally swift bodies are resisted in the ratio of any power of the diameters, the spaces, in which homogeneous globes, moving with any velocity whatsoever, will lose parts of their motions proportional to the wholes, will be as the cubes of the diameters applied to that power.
+                Let those diameters be D and E; and if the resistances, where the velocities are supposed equal, are as <m>\mathrm{D}^n</m> and <m>\mathrm{E}^n</m>; the spaces in which the globes,<!-- The comma is broken on the page and shows as a low dot. --> moving with any velocities whatsoever, will lose parts of their motions proportional to the wholes, will be as <m>\mathrm{D}^{3 - n}</m> and <m>\mathrm{E}^{3 - n}</m>.
+                And therefore homogeneous globes, in describing spaces proportional to <m>\mathrm{D}^{3 - n}</m> and <m>\mathrm{E}^{3 - n}</m>, will retain their velocities in the same ratio to one another as at the beginning.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 4 (of Proposition VII) -->
+    <corollary xml:id="ch18-proposition-7-corollary-4">
+        <statement>
+            <p>
+                Now if the globes are not homogeneous, the space described by the denser globe must be augmented in the ratio of the density.
+                For the motion, with an equal velocity, is greater in the ratio of the density, and the time (by this Prop.) is augmented in the ratio of motion directly, and the space described in the ratio of the time.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 5 (of Proposition VII) -->
+    <corollary xml:id="ch18-proposition-7-corollary-5">
+        <statement>
+            <p>
+                And if the globes move in different mediums, the space, in a medium which, <foreign xml:lang="la">cæteris paribus</foreign>, resists the most, must be diminished in the ratio of the greater resistance.
+                For the time (by this Prop.) will be diminished in the ratio of the augmented resistance, and the space in the ratio of the time.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Lemma II. -->
+    <lemma xml:id="ch18-lemma-2">
+        <statement>
+            <p>
+                The moment of any <foreign xml:lang="la">genitum</foreign><!-- "genitum" is set upright in the italic statement. --> is equal to the moments of each of the generating sides drawn into the indices of the powers of those sides, and into their co-efficients continually.
+            </p>
+        </statement>
+    </lemma>
+
+    <p>
+        I call any quantity a <term><foreign xml:lang="la">genitum</foreign></term> which is not made by addition or subduction of divers parts, but is generated or produced in arithmetic by the multiplication, division, or extraction of the root of any terms whatsoever; in geometry by the invention of contents and sides, or of the extremes and means of proportionals.
+        Quantities of this kind are products, quotients, roots, rectangles, squares, cubes, square and cubic sides, and the like.
+        These quantities I here consider as variable and indetermined, and increasing or decreasing, as it were, by a perpetual motion or flux; and I understand their momentaneous increments or decrements by the name of <term>moments</term>; so that the increments may be esteemed as added or affirmative moments; and the decrements as subducted or negative ones.
+        But take care not to look upon finite particles as such.
+        Finite particles are not moments, but the very quantities generated by the moments.
+        We are to conceive them as the just nascent principles of finite magnitudes.
+        Nor do we in this Lemma regard the magnitude of the moments, but their first
+        <!-- page 262 (PDF 268) -->
+        proportion, as nascent.
+        It will be the same thing, if, instead of moments, we use either the velocities of the increments and decrements (which may also be called the <term>motions</term>, <term>mutations</term>, and <term>fluxions</term> of quantities), or any finite quantities proportional to those velocities.
+        The <term>co-efficient</term> of any generating side is the quantity which arises by applying the <foreign xml:lang="la">genitum</foreign> to that side.
+    </p>
+
+    <p>
+        Wherefore the sense of the Lemma is, that if the moments of any quantities A, B, C, &amp;c., increasing or decreasing by a perpetual flux, or the velocities of the mutations which are proportional to them, be called <m>a</m>, <m>b</m>, <m>c</m>, &amp;c., the moment or mutation of the generated rectangle AB will be <m>a\mathrm{B} + b\mathrm{A}</m>; the moment of the generated content ABC will be <m>a\mathrm{BC} + b\mathrm{AC} + c\mathrm{AB}</m>; and the moments of the generated powers <m>\mathrm{A}^2</m>, <m>\mathrm{A}^3</m>, <m>\mathrm{A}^4</m>, <m>\mathrm{A}^{\frac{1}{2}}</m>, <m>\mathrm{A}^{\frac{3}{2}}</m>, <m>\mathrm{A}^{\frac{1}{3}}</m>, <m>\mathrm{A}^{\frac{2}{3}}</m>, <m>\mathrm{A}^{-1}</m>, <m>\mathrm{A}^{-2}</m>, <m>\mathrm{A}^{-\frac{1}{2}}</m> will be <m>2a\mathrm{A}</m>, <m>3a\mathrm{A}^2</m>, <m>4a\mathrm{A}^3</m>, <m>\frac{1}{2}a\mathrm{A}^{-\frac{1}{2}}</m>, <m>\frac{3}{2}a\mathrm{A}^{\frac{1}{2}}</m>, <m>\frac{1}{3}a\mathrm{A}^{-\frac{2}{3}}</m>, <m>\frac{2}{3}a\mathrm{A}^{-\frac{1}{3}}</m>, <m>-a\mathrm{A}^{-2}</m>, <m>-2a\mathrm{A}^{-3}</m>, <m>-\frac{1}{2}a\mathrm{A}^{-\frac{3}{2}}</m> respectively; and in general, that the moment of any power <m>\mathrm{A}^{\frac{n}{m}}</m>, will be <m>\frac{n}{m}a\mathrm{A}^{\frac{n - m}{m}}</m>.
+        Also, that the moment of the generated quantity <m>\mathrm{A}^2\mathrm{B}</m> will be <m>2a\mathrm{AB} + b\mathrm{A}^2</m>; the moment of the generated quantity <m>\mathrm{A}^3\mathrm{B}^4\mathrm{C}^2</m> will be <m>3a\mathrm{A}^2\mathrm{B}^4\mathrm{C}^2 + 4b\mathrm{A}^3\mathrm{B}^3\mathrm{C}^2 + 2c\mathrm{A}^3\mathrm{B}^4\mathrm{C}</m><!-- The 4 of "B4" in the last term is broken on the page. -->; and the moment of the generated quantity <m>\frac{\mathrm{A}^3}{\mathrm{B}^2}</m> or <m>\mathrm{A}^3\mathrm{B}^{-2}</m> will be <m>3a\mathrm{A}^2\mathrm{B}^{-2} - 2b\mathrm{A}^3\mathrm{B}^{-3}</m>; and so on.
+        The Lemma is thus demonstrated.
+    </p>
+
+    <!-- Original: Case 1 (printed in small capitals, "Case 1.") -->
+    <paragraphs xml:id="ch18-lemma-2-case-1">
+        <title>Case 1</title>
+        <p>
+            Any rectangle, as AB, augmented by a perpetual flux, when, as yet, there wanted of the sides A and B half their moments <m>\frac{1}{2}a</m> and <m>\frac{1}{2}b</m>, was <m>\mathrm{A} - \frac{1}{2}a</m> into <m>\mathrm{B} - \frac{1}{2}b</m>, or <m>\mathrm{AB} - \frac{1}{2}a\mathrm{B} - \frac{1}{2}b\mathrm{A} + \frac{1}{4}ab</m>; but as soon as the sides A and B are augmented by the other half moments, the rectangle becomes <m>\mathrm{A} + \frac{1}{2}a</m> into <m>\mathrm{B} + \frac{1}{2}b</m>, or <m>\mathrm{AB} + \frac{1}{2}a\mathrm{B} + \frac{1}{2}b\mathrm{A} + \frac{1}{4}ab</m>.
+            From this rectangle subduct the former rectangle, and there will remain the excess <m>a\mathrm{B} + b\mathrm{A}</m>.
+            Therefore with the whole increments <m>a</m> and <m>b</m> of the sides, the increment <m>a\mathrm{B} + b\mathrm{A}</m> of the rectangle is generated.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 2 (printed in small capitals, "Case 2.") -->
+    <paragraphs xml:id="ch18-lemma-2-case-2">
+        <title>Case 2</title>
+        <p>
+            Suppose AB always equal to G, and then the moment of the content ABC or GC (by <xref ref="ch18-lemma-2-case-1" text="custom">Case 1</xref>) will be <m>g\mathrm{C} + c\mathrm{G}</m>, that is (putting AB and <m>a\mathrm{B} + b\mathrm{A}</m> for G and <m>g</m>), <m>a\mathrm{BC} + b\mathrm{AC} + c\mathrm{AB}</m>.
+            And the reasoning is the same for contents under ever so many sides.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 3 (printed in small capitals, "Case 3.") -->
+    <paragraphs xml:id="ch18-lemma-2-case-3">
+        <title>Case 3</title>
+        <p>
+            Suppose the sides A, B, and C, to be always equal among themselves; and the moment <m>a\mathrm{B} + b\mathrm{A}</m>, of <m>\mathrm{A}^2</m>, that is, of the rectangle AB, will be <m>2a\mathrm{A}</m>; and the moment <m>a\mathrm{BC} + b\mathrm{AC} + c\mathrm{AB}</m> of <m>\mathrm{A}^3</m>, that is, of the content ABC, will be <m>3a\mathrm{A}^2</m>.
+            And by the same reasoning the moment of any power <m>\mathrm{A}^n</m> is <m>na\mathrm{A}^{n - 1}</m>.
+            Q.E.D.<!-- The last full stop has not printed. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 4 (printed in small capitals, "Case 4.") -->
+    <paragraphs xml:id="ch18-lemma-2-case-4">
+        <title>Case 4</title>
+        <p>
+            Therefore since <m>\frac{1}{\mathrm{A}}</m> into A is 1, the moment of <m>\frac{1}{\mathrm{A}}</m> drawn into
+            <!-- page 263 (PDF 269) -->
+            A, together with <m>\frac{1}{\mathrm{A}}</m> drawn into <m>a</m>, will be the moment of 1, that is, nothing.
+            Therefore the moment of <m>\frac{1}{\mathrm{A}}</m>, or of <m>\mathrm{A}^{-1}</m>, is <m>\frac{-a}{\mathrm{A}^2}</m>.
+            And generally since <m>\frac{1}{\mathrm{A}^n}</m> into <m>\mathrm{A}^n</m> is 1, the moment of <m>\frac{1}{\mathrm{A}^n}</m> drawn into <m>\mathrm{A}^n</m> together with <m>\frac{1}{\mathrm{A}^n}</m> into <m>na\mathrm{A}^{n - 1}</m> will be nothing.
+            And, therefore, the moment of <m>\frac{1}{\mathrm{A}^n}</m> or <m>\mathrm{A}^{-n}</m> will be <m>-\frac{na}{\mathrm{A}^{n + 1}}</m>.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 5 (printed in small capitals, "Case 5.") -->
+    <paragraphs xml:id="ch18-lemma-2-case-5">
+        <title>Case 5</title>
+        <p>
+            And since <m>\mathrm{A}^{\frac{1}{2}}</m> into <m>\mathrm{A}^{\frac{1}{2}}</m> is A, the moment of <m>\mathrm{A}^{\frac{1}{2}}</m> drawn into <m>2\mathrm{A}^{\frac{1}{2}}</m> will be <m>a</m> (by <xref ref="ch18-lemma-2-case-3" text="custom">Case 3</xref>); and, therefore, the moment of <m>\mathrm{A}^{\frac{1}{2}}</m> will be <m>\frac{a}{2\mathrm{A}^{\frac{1}{2}}}</m> or <m>\frac{1}{2}a\mathrm{A}^{-\frac{1}{2}}</m><!-- The exponent "-1/2" is printed on the line after "A", not raised. -->.
+            And, generally, putting <m>\mathrm{A}^{\frac{m}{n}}</m> equal to B, then <m>\mathrm{A}^m</m> will be equal to <m>\mathrm{B}^n</m>, and therefore <m>ma\mathrm{A}^{m - 1}</m> equal to <m>nb\mathrm{B}^{n - 1}</m>, and <m>ma\mathrm{A}^{-1}</m> equal to <m>nb\mathrm{B}^{-1}</m>, or <m>nb\mathrm{A}^{-\frac{m}{n}}</m>; and therefore <m>\frac{m}{n}a\mathrm{A}^{\frac{m - n}{n}}</m> is equal to <m>b</m>, that is, equal to the moment of <m>\mathrm{A}^{\frac{m}{n}}</m>.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 6 (printed in small capitals, "Case 6.") -->
+    <paragraphs xml:id="ch18-lemma-2-case-6">
+        <title>Case 6</title>
+        <p>
+            Therefore the moment of any generated quantity <m>\mathrm{A}^m\mathrm{B}^n</m> is the moment of <m>\mathrm{A}^m</m> drawn into <m>\mathrm{B}^n</m>, together with the moment of <m>\mathrm{B}^n</m> drawn into <m>\mathrm{A}^m</m><!-- The exponent m of this "Am" is broken on the page. -->, that is, <m>ma\mathrm{A}^{m - 1}\mathrm{B}^n + nb\mathrm{B}^{n - 1}\mathrm{A}^m</m>; and that whether the indices <m>m</m> and <m>n</m> of the powers be whole numbers or fractions, affirmative or negative.
+            And the reasoning is the same for contents under more powers.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Cor. 1 (of Lemma II) -->
+    <corollary xml:id="ch18-lemma-2-corollary-1">
+        <statement>
+            <p>
+                Hence in quantities continually proportional, if one term is given, the moments of the rest of the terms will be as the same terms multiplied by the number of intervals between them and the given term.
+                Let A, B, C, D, E, F, be continually proportional; then if the term C is given, the moments of the rest of the terms will be among themselves as <m>-2\mathrm{A}</m>, <m>-\mathrm{B}</m>, D, 2E, 3F.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Lemma II) -->
+    <corollary xml:id="ch18-lemma-2-corollary-2">
+        <statement>
+            <p>
+                And if in four proportionals the two means are given, the moments of the extremes will be as those extremes.
+                The same is to be understood of the sides of any given rectangle.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Lemma II) -->
+    <corollary xml:id="ch18-lemma-2-corollary-3">
+        <statement>
+            <p>
+                And if the sum or difference of two squares is given, the moments of the sides will be reciprocally as the sides.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Scholium (unnumbered; after Lemma II) -->
+    <remark xml:id="ch18-scholium-1">
+        <title>Scholium</title>
+        <p>
+            In a letter of mine to Mr. <em>J. Collins</em>, dated <em>December</em> 10, 1672, having described a method of tangents, which I suspected to be the same with <em>Slusius's</em> method, which at that time was not made public, I subjoined these words:<!-- The upper dot of the colon is faint. --> <em>This is one particular, or rather a Corollary, of a general me<!-- page 264 (PDF 270) -->thod, which extends itself, without any troublesome calculation, not only to the drawing of tangents to any curve lines, whether geometrical or mechanical, or any how respecting right lines or other curves, but also to the resolving other abstruser kinds of problems about the crookedness, areas, lengths, centres of gravity of curves, &amp;c.; nor is it (as</em> Hudden's<!-- The second e of "Hudden's" is broken on the page. --> <em>method</em> <foreign xml:lang="la">de Maximis &amp; Minimis</foreign>) <em>limited to equations which are free from surd quantities. This method I have interwoven with that other of working in equations, by reducing them to infinite series.</em>
+            So far that letter.
+            And these last words relate to a treatise I composed on that subject in the year 1671.
+            The foundation of that general method is contained in the <xref ref="ch18-lemma-2" text="custom">preceding Lemma</xref>.
+        </p>
+    </remark>
+
+    <!-- Original: Proposition VIII. Theorem VI. -->
+    <proposition xml:id="ch18-proposition-8">
+        <title>Theorem VI</title>
+        <statement>
+            <p>
+                If a body in an uniform medium, being uniformly acted upon by the force of gravity, ascends or descends in a right line; and the whole space described be distinguished into equal parts, and in the beginning of each of the parts (by adding or subducting the resisting force of the medium to or from the force of gravity, when the body ascends or descends) you collect the absolute forces; I say, that those absolute forces are<!-- The a of "are" is broken on the page. --> in a geometrical progression.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 264 (PDF 270), set at the left of the text -->
+    <figure xml:id="ch18-figure-3">
+        <caption/>
+        <image source="ch18-figure-3" width="25%">
+            <description>
+                <p>
+                    Two rectangular asymptotes: a vertical line from H down to C, and a horizontal line from C through Q, P, L, K, I, A, <m>i</m>, <m>k</m> and <m>l</m>.
+                    A hyperbola comes down from S through O, N, M, B, <m>m</m>, <m>n</m> and <m>o</m>.
+                    Perpendiculars rise from the points of the horizontal line to the hyperbola.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For let the force of gravity be expounded by the given line AC; the force of resistance by the indefinite line AK; the absolute force in the descent of the body by the difference KC: the velocity of the body by a line AP, which shall be a mean proportional between AK and AC, and therefore in a subduplicate ratio of the resistance; the increment of the resistance made in a given particle of time by the lineola KL, and the contemporaneous increment of the velocity by the lineola PQ; and with the centre C, and rectangular asymptotes CA, CH, describe any hyperbola BNS meeting the erected perpendiculars AB, KN, LO in B, N and O.
+        Because AK is as <m>\mathrm{AP}^2</m>, the moment KL of the one will be as the moment 2APQ of the other, that is, as <m>\mathrm{AP} \times \mathrm{KC}</m>; for the increment PQ of the velocity is (by Law II<!-- XREF: ch2, Law II -->) proportional to the generating force KC.
+        Let the ratio of KL be compounded with the ratio KN, and the rectangle <m>\mathrm{KL} \times \mathrm{KN}</m> will become as <m>\mathrm{AP} \times \mathrm{KC} \times \mathrm{KN}</m>; that is (because the rectangle <m>\mathrm{KC} \times \mathrm{KN}</m> is given), as AP.
+        But the ultimate ratio of the hyperbolic area KNOL to the rectangle <m>\mathrm{KL} \times \mathrm{KN}</m> becomes, when the points K and L coincide, the ratio of equality.
+        Therefore that hyperbolic evanescent area is as AP.
+        Therefore the whole hyperbolic area ABOL is composed of particles KNOL which are always proportional to the velocity AP; and therefore is itself proportional to the space described with that velocity.
+        Let that area be now divided into equal parts
+        <!-- page 265 (PDF 271) -->
+        as ABMI, IMNK, KNOL, &amp;c., and the absolute forces AC, IC, KC, LC, &amp;c., will be in a geometrical progression.
+        Q.E.D.
+        And by a like reasoning, in the ascent of the body, taking, on the contrary side of the point A, the equal areas <m>\mathrm{AB}mi</m>, <m>imnk</m>, <m>knol</m>, &amp;c., it will appear that the absolute forces AC, <m>i\mathrm{C}</m><!-- The C of "iC" has a blot inside it and looks like a G; read as C, as in "iC" a line below. -->, <m>k\mathrm{C}</m>, <m>l\mathrm{C}</m>, &amp;c., are continually proportional.
+        Therefore if all the spaces in the ascent and descent are taken equal, all the absolute forces <m>l\mathrm{C}</m>, <m>k\mathrm{C}</m>, <m>i\mathrm{C}</m>, AC, IC, KC, LC, &amp;c., will be continually proportional.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition VIII) -->
+    <corollary xml:id="ch18-proposition-8-corollary-1">
+        <statement>
+            <p>
+                Hence if the space described be expounded by the hyperbolic area ABNK, the force of gravity, the velocity of the body, and the resistance of the medium, may be expounded by the lines AC, AP, and AK respectively; and <foreign xml:lang="la">vice versa</foreign>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition VIII) -->
+    <corollary xml:id="ch18-proposition-8-corollary-2">
+        <statement>
+            <p>
+                And the greatest velocity which the body can ever acquire in an infinite descent will be expounded by the line AC.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition VIII) -->
+    <corollary xml:id="ch18-proposition-8-corollary-3">
+        <statement>
+            <p>
+                Therefore if the resistance of the medium answering to any given velocity be known, the greatest velocity will be found, by taking it to that given velocity in a ratio subduplicate of the ratio which the force of gravity bears to that known resistance of the medium.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition IX. Theorem VII. -->
+    <proposition xml:id="ch18-proposition-9">
+        <title>Theorem VII</title>
+        <statement>
+            <p>
+                Supposing what is above demonstrated, I say, that if the tangents of the angles of the sector of a circle, and of an hyperbola, be taken proportional to the velocities, the radius being of a fit magnitude, all the time of the ascent to the highest place will be as the sector of the circle, and all the time of descending from the highest place as the sector of the hyperbola.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 265 (PDF 271), set at the right of the text -->
+    <figure xml:id="ch18-figure-4">
+        <caption/>
+        <image source="ch18-figure-4" width="43%">
+            <description>
+                <p>
+                    A horizontal line runs from C through Q, P, L, K and A to the right, and a vertical line rises from C; a second vertical line runs from B through X and A down to D at the bottom.
+                    A quadrant of a circle with centre D comes down from A through <m>t</m> to E.
+                    A rectangular hyperbola rises from A through T and V to Z at the upper left, and a second hyperbola comes down through O, N and B to <m>n</m>.
+                    Straight lines run from D up through V, Q, T and P, and through <m>v</m>, <m>t</m>, <m>q</m> and <m>p</m>; a horizontal line joins T to X, and short perpendiculars stand on the points L, K and <m>k</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        To the right line AC, which expresses the force of gravity, let AD be drawn perpendicular and equal.
+        From the centre D with the semi-diameter AD describe as well the quadrant <m>\mathrm{A}t\mathrm{E}</m> of a circle, as the rectangular hyperbola AVZ, whose axis is AK, principal vertex A, and asymptote DC.
+        Let <m>\mathrm{D}p</m>, DP be drawn; and the circular sector <m>\mathrm{A}t\mathrm{D}</m> will be as all the time of the ascent to the highest place; and the hyperbolic sector ATD as all the time of descent from the highest place; if so be that the tangents <m>\mathrm{A}p</m>, AP of those sectors be as the velocities.
+    </p>
+
+    <!-- Original: Case 1 (printed in small capitals, "Case 1.") -->
+    <paragraphs xml:id="ch18-proposition-9-case-1">
+        <title>Case 1</title>
+        <p>
+            Draw <m>\mathrm{D}vq</m> cutting off the moments or least particles <m>t\mathrm{D}v</m> and <m>q\mathrm{D}p</m>, described in the same time, of the sector <m>\mathrm{AD}t</m> and of the triangle <m>\mathrm{AD}p</m>.
+            Since those particles (because of the common angle D) are in a duplicate ratio of the sides, the particle <m>t\mathrm{D}v</m> will be as <m>\frac{q\mathrm{D}p \times t\mathrm{D}^2}{p\mathrm{D}^2}</m>, that is
+            <!-- page 266 (PDF 272) -->
+            (because <m>t\mathrm{D}</m> is given), as <m>\frac{q\mathrm{D}p}{p\mathrm{D}^2}</m>.
+            But <m>p\mathrm{D}^2</m> is <m>\mathrm{AD}^2 + \mathrm{A}p^2</m>, that is, <m>\mathrm{AD}^2 + \mathrm{AD} \times \mathrm{A}k</m>, or <m>\mathrm{AD} \times \mathrm{C}k</m>; and <m>q\mathrm{D}p</m> is <m>\frac{1}{2}\mathrm{AD} \times pq</m>.
+            Therefore <m>t\mathrm{D}v</m>, the particle of the sector, is as <m>\frac{pq}{\mathrm{C}k}</m>; that is, as the least decrement <m>pq</m> of the velocity directly, and the force <m>\mathrm{C}k</m> which diminishes the velocity, inversely; and therefore as the particle of time answering to the decrement of the velocity.
+            And, by composition, the sum of all the particles <m>t\mathrm{D}v</m> in the sector <m>\mathrm{AD}t</m> will be as the sum of the particles of time answering to each of the lost particles <m>pq</m> of the decreasing velocity <m>\mathrm{A}p</m>, till that velocity, being diminished into nothing, vanishes; that is, the whole sector <m>\mathrm{AD}t</m> is as the whole time of ascent to the highest place.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 2 (printed in small capitals, "Case 2.") -->
+    <paragraphs xml:id="ch18-proposition-9-case-2">
+        <title>Case 2</title>
+        <p>
+            Draw DQV cutting off the least particles TDV and PDQ of the sector DAV, and of the triangle DAQ; and these particles will be to each other as <m>\mathrm{DT}^2</m> to <m>\mathrm{DP}^2</m>, that is (if TX and AP are parallel), as <m>\mathrm{DX}^2</m> to <m>\mathrm{DA}^2</m> or <m>\mathrm{TX}^2</m> to <m>\mathrm{AP}^2</m>; and, by division, as <m>\mathrm{DX}^2 - \mathrm{TX}^2</m> to <m>\mathrm{DA}^2 - \mathrm{AP}^2</m>.
+            But, from the nature of the hyperbola, <m>\mathrm{DX}^2 - \mathrm{TX}^2</m> is <m>\mathrm{AD}^2</m>; and, by the supposition, <m>\mathrm{AP}^2</m> is <m>\mathrm{AD} \times \mathrm{AK}</m>.
+            Therefore the particles are to each other as <m>\mathrm{AD}^2</m> to <m>\mathrm{AD}^2 - \mathrm{AD} \times \mathrm{AK}</m>; that is, as AD to <m>\mathrm{AD} - \mathrm{AK}</m> or AC to CK: and therefore the particle TDV of the sector is <m>\frac{\mathrm{PDQ} \times \mathrm{AC}}{\mathrm{CK}}</m>; and therefore (because AC and AD are given) as <m>\frac{\mathrm{PQ}}{\mathrm{CK}}</m>; that is, as the increment of the velocity directly, and as the force generating the increment inversely; and therefore as the particle of the time answering to the increment.
+            And, by composition, the sum of the particles of time, in which all the particles PQ of the velocity AP are generated, will be as the sum of the particles of the sector ATD; that is, the whole time will be as the whole sector.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered diagram, page 266 (PDF 272), set at the left of the text of Cor. 1: the diagram of page 265 printed again -->
+    <figure xml:id="ch18-figure-5">
+        <caption/>
+        <image source="ch18-figure-5" width="40%">
+            <description>
+                <p>
+                    The diagram of Proposition IX again.
+                    A horizontal line runs from C through Q, P, L, K and A to the right, and a vertical line rises from C; a second vertical line runs from B through X and A down to D at the bottom.
+                    A quadrant of a circle with centre D comes down from A through <m>t</m> to E.
+                    A rectangular hyperbola rises from A through T and V to Z at the upper left, and a second hyperbola comes down through O, N and B to <m>n</m>.
+                    Straight lines run from D up through V, Q, T and P, and through <m>v</m>, <m>t</m>, <m>q</m> and <m>p</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. 1 (of Proposition IX) -->
+    <corollary xml:id="ch18-proposition-9-corollary-1">
+        <statement>
+            <p>
+                Hence if AB be equal to a fourth part of AC, the space which a body will describe by falling in any time will be to the space which the body could describe, by moving uniformly on in the same time with its greatest velocity AC, as the area ABNK, which expresses the space described in falling to the area ATD, which expresses the time.
+                For since AC is to AP as AP to AK, then (by <xref ref="ch18-lemma-2-corollary-1" text="custom">Cor. 1, Lem. II, of this Book</xref>) LK is to PQ as 2AK to AP, that is, as 2AP to AC, and thence LK is to <m>\frac{1}{2}\mathrm{PQ}</m> as AP to <m>\frac{1}{4}\mathrm{AC}</m> or AB; and KN is to AC or AD as AB to
+                <!-- page 267 (PDF 273) -->
+                CK; and therefore, <foreign xml:lang="la">ex æquo</foreign>, LKNO to DPQ as AP to CK.
+                But DPQ was to DTV as CK to AC.
+                Therefore, <foreign xml:lang="la">ex æquo</foreign>, LKNO is to DTV as AP to AC; that is, as the velocity of the falling body to the greatest velocity which the body by falling can acquire.
+                Since, therefore, the moments LKNO and DTV of the areas ABNK and ATD are as the velocities, all the parts of those areas generated in the same time will be as the spaces described in the same time; and therefore the whole areas ABNK and ADT, generated from the beginning, will be as the whole spaces described from the beginning of the descent.
+                Q.E.D.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition IX) -->
+    <corollary xml:id="ch18-proposition-9-corollary-2">
+        <statement>
+            <p>
+                The same is true also of the space described in the ascent.
+                That is to say, that all that space is to the space described in the same time, with the uniform velocity AC, as the area <m>\mathrm{AB}nk</m> is to the sector <m>\mathrm{AD}t</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition IX) -->
+    <corollary xml:id="ch18-proposition-9-corollary-3">
+        <statement>
+            <p>
+                The velocity of the body, falling in the time ATD, is to the velocity which it would acquire in the same time in a non-resisting space, as the triangle APD to the hyperbolic sector ATD.
+                For the velocity in a non-resisting medium would be as the time ATD, and in a resisting medium is as AP, that is, as the triangle APD.
+                And those velocities, at the beginning of the descent, are equal among themselves, as well as those areas ATD, APD.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 4 (of Proposition IX) -->
+    <corollary xml:id="ch18-proposition-9-corollary-4">
+        <statement>
+            <p>
+                By the same argument, the velocity in the ascent is to the velocity with which the body in the same time, in a non-resisting space, would lose all its motion of ascent, as the triangle <m>\mathrm{A}p\mathrm{D}</m> to the circular sector <m>\mathrm{A}t\mathrm{D}</m>; or as the right line <m>\mathrm{A}p</m> to the arc <m>\mathrm{A}t</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 5 (of Proposition IX) -->
+    <corollary xml:id="ch18-proposition-9-corollary-5">
+        <statement>
+            <p>
+                Therefore the time in which a body, by falling in a resisting medium, would acquire the velocity AP, is to the time in which it would acquire its greatest velocity AC, by falling in a non-resisting space, as the sector ADT to the triangle ADC: and the time in which it would lose its velocity <m>\mathrm{A}p</m>, by ascending in a resisting medium, is to the time in which it would lose the same velocity by ascending in a non-resisting space, as the arc <m>\mathrm{A}t</m> to its tangent <m>\mathrm{A}p</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 6 (of Proposition IX) -->
+    <corollary xml:id="ch18-proposition-9-corollary-6">
+        <statement>
+            <p>
+                Hence from the given time there is given the space described in the<!-- A speck stands between "the" and "ascent". --> ascent or descent.
+                For the greatest velocity of a body descending <foreign xml:lang="la">in infinitum</foreign> is given (by <xref ref="ch18-proposition-8-corollary-2" text="custom">Corol. 2</xref> and <xref ref="ch18-proposition-8-corollary-3" text="custom">3, Theor. VI, of this Book</xref>); and thence the time is given in which a body would acquire that velocity by falling in a non-resisting space.
+                And taking the sector ADT or <m>\mathrm{AD}t</m> to the triangle ADC in the ratio of the given time to the time just now found, there will be given both the velocity AP or <m>\mathrm{A}p</m>, and the area ABNK or <m>\mathrm{AB}nk</m>, which is to the sector ADT, or <m>\mathrm{AD}t</m>, as the space sought to the space which would, in the given time, be uniformly described with that greatest velocity found just before.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 7 (of Proposition IX) -->
+    <corollary xml:id="ch18-proposition-9-corollary-7">
+        <statement>
+            <p>
+                And by going backward, from the given space of ascent or descent <m>\mathrm{AB}nk</m><!-- The n of "ABnk" is broken on the page. --> or ABNK, there will be given the time <m>\mathrm{AD}t</m> or ADT.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- page 268 (PDF 274) -->
+    <!-- Original: Proposition X. Problem III. -->
+    <proposition xml:id="ch18-proposition-10">
+        <title>Problem III</title>
+        <statement>
+            <p>
+                Suppose the uniform force of gravity to tend directly to the plane of the horizon, and the resistance to be as the density of the medium and the square of the velocity conjunctly: it is proposed to find the density of the medium in each place, which shall make the body move in any given curve line; the velocity of the body and the resistance of the medium in each place.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 268 (PDF 274), set at the left of the text -->
+    <figure xml:id="ch18-figure-6">
+        <caption/>
+        <image source="ch18-figure-6" width="43%">
+            <description>
+                <p>
+                    A horizontal line PQ with A, B, C, D and E marked along it.
+                    A curve rises from P to its top at F and comes down through G, H, I and K to Q.
+                    Ordinates rise from A to F and on to T above it, from B to G, from C to H and on to L, from D to I and on to N, and from E to K.
+                    A straight line, the tangent, runs from T down through L and N; a short horizontal line runs from H to M.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let PQ be a plane perpendicular to the plane of the scheme itself; PFHQ a curve line meeting that plane in the points P and Q; G, H, I, K four places of the body going on in this curve from F to Q; and GB, HC, ID, KE four parallel ordinates let fall from these points to the horizon, and standing on the horizontal line PQ at the points B, C, D, E; and let the distances BC, CD, DE, of the ordinates be equal among themselves.
+        From the points G and H let the right lines GL, HN, be drawn touching the curve in G and H, and meeting the ordinates CH, DI, produced upwards, in L<!-- The foot of the L is broken on the page. --> and N: and complete the parallelogram HCDM.
+        And the times in which the body describes the arcs GH, HI, will be in a subduplicate ratio of the altitudes LH, NI, which the bodies would describe in those times, by falling from the tangents; and the velocities will be as the lengths described GH, HI directly, and the times inversely.
+        Let the times be expounded by T and <m>t</m>, and the velocities by <m>\frac{\mathrm{GH}}{\mathrm{T}}</m> and <m>\frac{\mathrm{HI}}{t}</m>; and the decrement of the velocity produced in the time <m>t</m> will be expounded by <m>\frac{\mathrm{GH}}{\mathrm{T}} - \frac{\mathrm{HI}}{t}</m>.
+        This decrement arises from the resistance which retards the body, and from the gravity which accelerates it.
+        Gravity, in a falling body, which in its fall describes the space NI, produces a velocity with which it would be able to describe twice that space in the same time, as <em>Galileo</em> has demonstrated; that is, the velocity <m>\frac{2\mathrm{NI}}{t}</m>: but if the body describes the arc HI, it augments that arc only by the length <m>\mathrm{HI} - \mathrm{HN}</m> or <m>\frac{\mathrm{MI} \times \mathrm{NI}}{\mathrm{HI}}</m>; and therefore generates only the velocity <m>\frac{2\mathrm{MI} \times \mathrm{NI}}{t \times \mathrm{HI}}</m>.
+        Let this velocity be added to the before-mentioned decrement, and we shall have the decrement of the velocity arising from the resistance alone, that is, <m>\frac{\mathrm{GH}}{\mathrm{T}} - \frac{\mathrm{HI}}{t} + \frac{2\mathrm{MI} \times \mathrm{NI}}{t \times \mathrm{HI}}</m>.
+        <!-- page 269 (PDF 275) -->
+        Therefore since, in the same time, the action of gravity generates, in a falling body, the velocity <m>\frac{2\mathrm{NI}}{t}</m>, the resistance will be to the gravity as <m>\frac{\mathrm{GH}}{\mathrm{T}} - \frac{\mathrm{HI}}{t} + \frac{2\mathrm{MI} \times \mathrm{NI}}{t \times \mathrm{HI}}</m> to <m>\frac{2\mathrm{NI}}{t}</m> or as <m>\frac{t \times \mathrm{GH}}{\mathrm{T}} - \mathrm{HI} + \frac{2\mathrm{MI} \times \mathrm{NI}}{\mathrm{HI}}</m> to<!-- The o of "to" is broken on the page. --> 2NI.
+    </p>
+
+    <!-- Original: unnumbered diagram, page 269 (PDF 275), set at the right of the text: the diagram of page 268 printed again, with a broken base line -->
+    <figure xml:id="ch18-figure-7">
+        <caption/>
+        <image source="ch18-figure-7" width="46%">
+            <description>
+                <p>
+                    The diagram of the proposition again, its base line PQ drawn broken between P and A.
+                    A curve rises from P to its top at F and comes down through G, H, I and K to Q.
+                    Ordinates rise from A to F and on to T, from B to G, from C to H and on to L, from D to I and on to N, and from E to K.
+                    A straight line runs from T down through L and N; a short horizontal line runs from H to M.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Now for the abscissas CB, CD, CE, put <m>-o</m>, <m>o</m>, <m>2o</m>.
+        For the ordinate CH put P; and for MI put any series <m>\mathrm{Q}o + \mathrm{R}o^2 + \mathrm{S}o^3 +</m>, &amp;c.
+        And all the terms of the series after the first, that is, <m>\mathrm{R}o^2 + \mathrm{S}o^3 +</m>, &amp;c., will be NI; and the ordinates DI, EK, and BG will be <m>\mathrm{P} - \mathrm{Q}o - \mathrm{R}o^2 - \mathrm{S}o^3 -</m>, &amp;c., <m>\mathrm{P} - 2\mathrm{Q}o - 4\mathrm{R}o^2 - 8\mathrm{S}o^3 -</m>, &amp;c., and <m>\mathrm{P} + \mathrm{Q}o - \mathrm{R}o^2 + \mathrm{S}o^3 -</m>, &amp;c., respectively.
+        And by squaring the differences of the ordinates <m>\mathrm{BG} - \mathrm{CH}</m> and <m>\mathrm{CH} - \mathrm{DI}</m>, and to the squares thence produced adding the squares of BC and CD themselves, you will have <m>oo + \mathrm{QQ}oo - 2\mathrm{QR}o^3 +</m>, &amp;c., and <m>oo + \mathrm{QQ}oo + 2\mathrm{QR}o^3 +</m>, &amp;c., the squares of the arcs GH, HI; whose roots <m>o\sqrt{1 + \mathrm{QQ}} - \frac{\mathrm{QR}oo}{\sqrt{1 + \mathrm{QQ}}}</m><!-- The bar of the first radical is printed low, at the height of the fraction bar after it, with "1 + QQ" beneath it, so that it looks like a fraction with no numerator. -->, and <m>o\sqrt{1 + \mathrm{QQ}} + \frac{\mathrm{QR}oo}{\sqrt{1 + \mathrm{QQ}}}</m> are the arcs GH and HI.
+        Moreover, if from the ordinate CH there be subducted half the sum of the ordinates BG and DI, and from the ordinate DI there be subducted half the sum of the ordinates CH and EK, there will remain <m>\mathrm{R}oo</m> and <m>\mathrm{R}oo + 3\mathrm{S}o^3</m>, the versed sines of the arcs GI and HK.
+        And these are proportional to the lineolæ LH and NI, and therefore in the duplicate ratio of the infinitely small times T and <m>t</m>: and thence the ratio <m>\frac{t}{\mathrm{T}}</m> is <m>\sqrt{\frac{\mathrm{R} + 3\mathrm{S}o}{\mathrm{R}}}</m><!-- The radical sign stands at the end of the line and the fraction at the start of the next, with no bar over it. --> or <m>\frac{\mathrm{R} + \frac{3}{2}\mathrm{S}o}{\mathrm{R}}</m>; and <m>\frac{t \times \mathrm{GH}}{\mathrm{T}} - \mathrm{HI} + \frac{2\mathrm{MI} \times \mathrm{NI}}{\mathrm{HI}}</m>, by substituting the values of <m>\frac{t}{\mathrm{T}}</m>, GH, HI, MI and NI just found, becomes <m>\frac{3\mathrm{S}oo}{2\mathrm{R}}\sqrt{1 + \mathrm{QQ}}</m>.
+        And since 2NI is <m>2\mathrm{R}oo</m>, the resistance will be now to the gravity as <m>\frac{3\mathrm{S}oo}{2\mathrm{R}}\sqrt{1 + \mathrm{QQ}}</m> to <m>2\mathrm{R}oo</m>, that is, as <m>3\mathrm{S}\sqrt{1 + \mathrm{QQ}}</m> to 4RR.
+    </p>
+
+    <p>
+        And the velocity will be such, that a body going off therewith from any place H, in the direction of the tangent HN, would describe, <foreign xml:lang="la">in vacuo</foreign>, a parabola, whose diameter is HC, and its <foreign xml:lang="la">latus rectum</foreign> <m>\frac{\mathrm{HN}^2}{\mathrm{NI}}</m> or <m>\frac{1 + \mathrm{QQ}}{\mathrm{R}}</m>.
+    </p>
+
+    <p>
+        And the resistance is as the density of the medium and the square of the velocity conjunctly; and therefore the density of the medium is as the resistance directly, and the square of the velocity inversely; that is, as
+        <!-- page 270 (PDF 276) -->
+        <m>\frac{3\mathrm{S}\sqrt{1 + \mathrm{QQ}}}{4\mathrm{RR}}</m> directly and <m>\frac{1 + \mathrm{QQ}}{\mathrm{R}}</m> inversely; that is, as <m>\frac{\mathrm{S}}{\mathrm{R}\sqrt{1 + \mathrm{QQ}}}</m><!-- As printed: no full stop after the fraction, at the end of the line. -->
+        Q.E.I.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition X) -->
+    <corollary xml:id="ch18-proposition-10-corollary-1">
+        <statement>
+            <p>
+                If the tangent HN be produced both ways, so as to meet any ordinate AF in T<!-- As printed: no comma after "T". --> <m>\frac{\mathrm{HT}}{\mathrm{AC}}</m> will be equal to <m>\sqrt{1 + \mathrm{QQ}}</m>, and therefore in what has gone before may be put for <m>\sqrt{1 + \mathrm{QQ}}</m>.
+                By this means the resistance will be to the gravity as <m>3\mathrm{S} \times \mathrm{HT}</m> to <m>4\mathrm{RR} \times \mathrm{AC}</m>; the velocity will be as <m>\frac{\mathrm{HT}}{\mathrm{AC}\sqrt{\mathrm{R}}}</m>, and the density of the medium will be as <m>\frac{\mathrm{S} \times \mathrm{AC}}{\mathrm{R} \times \mathrm{HT}}</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition X) -->
+    <corollary xml:id="ch18-proposition-10-corollary-2">
+        <statement>
+            <p>
+                And hence, if the curve line PFHQ be defined by the relation between the base or abscissa AC and the ordinate CH, as is usual, and the value of the ordinate be resolved into a converging series, the Problem will be expeditiously solved by the first terms of the series; as in the following examples.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Example 1 (printed in small capitals, "Example 1.") -->
+    <example xml:id="ch18-proposition-10-example-1">
+        <p>
+            Let the line PFHQ be a semi-circle described upon the diameter PQ, to find the density of the medium that shall make a projectile move in that line.
+        </p>
+        <p>
+            Bisect the diameter PQ in A; and call AQ, <m>n</m>; AC, <m>a</m>; CH, <m>e</m>; and CD, <m>o</m>; then <m>\mathrm{DI}^2</m> or <m>\mathrm{AQ}^2 - \mathrm{AD}^2 = nn - aa - 2ao - oo</m>, or <m>ee - 2ao - oo</m>; and the root being extracted by our method, will give <m>\mathrm{DI} = e - \frac{ao}{e} - \frac{oo}{2e} - \frac{aaoo}{2e^3} - \frac{ao^3}{2e^3} - \frac{a^3o^3}{2e^5} -</m>, &amp;c.
+            Here put <m>nn</m> for <m>ee + aa</m>, and DI will become <m>= e - \frac{ao}{e} - \frac{nnoo}{2e^3} - \frac{anno^3}{2e^5} -</m>, &amp;c.
+        </p>
+        <p>
+            Such series I distinguish into successive terms after this manner: I call that the <term>first term</term> in which the infinitely small quantity <m>o</m> is not found; the <term>second</term>, in which that quantity is of one dimension only; the <term>third</term>, in which it arises to two dimensions; the <term>fourth</term>, in which it is of three; and so <foreign xml:lang="la">ad infinitum</foreign>.
+            And the first term, which here is <m>e</m>, will always denote the length of the ordinate CH, standing at the beginning of the indefinite quantity <m>o</m>.
+            The second term, which here is <m>\frac{ao}{e}</m>, will denote the difference between CH and DN; that is, the lineola MN which is cut off by completing the parallelogram HCDM; and therefore always determines the position of the tangent HN; as, in this case, by taking MN to HM as <m>\frac{ao}{e}</m> to <m>o</m>, or <m>a</m> to <m>e</m>.
+            The third term, which here is <m>\frac{nnoo}{2e^3}</m>, will represent the lineola IN, which lies between the tangent and the curve; and therefore determines the angle of contact IHN, or the curvature which the curve line
+            <!-- page 271 (PDF 277) -->
+            has in H.
+            If that lineola IN is of a finite magnitude, it will be expressed by the third term, together with those that follow <foreign xml:lang="la">in infinitum</foreign>.
+            But if that lineola be diminished <foreign xml:lang="la">in infinitum</foreign>, the terms following become infinitely less than the third term, and therefore may be neglected.
+            The fourth term determines the variation of the curvature; the fifth, the variation of the variation; and so on.
+            Whence, by the way, appears no contemptible use of these series in the solution of problems that depend upon tangents, and the curvature of curves.
+        </p>
+        <!-- Original: unnumbered diagram, page 271 (PDF 277), set at the right of the text: the diagram of page 268 printed again, with a broken base line -->
+        <figure xml:id="ch18-figure-8">
+            <caption/>
+            <image source="ch18-figure-8" width="43%">
+                <description>
+                    <p>
+                        The diagram of the proposition again, here a semicircle on the diameter PQ, the base line drawn broken between P and A.
+                        The curve rises from P to its top at F and comes down through G, H, I and K to Q.
+                        Ordinates rise from A to F and on to T, from B to G, from C to H and on to L, from D to I and on to N, and from E to K.
+                        A straight line runs from T down through L and N; a short horizontal line runs from H to M.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Now compare the series <m>e - \frac{ao}{e} - \frac{nnoo}{2e^3} - \frac{anno^3}{2e^5} -</m> &amp;c., with the series <m>\mathrm{P} - \mathrm{Q}o - \mathrm{R}oo - \mathrm{S}o^3 -</m> &amp;c., and for P, Q, R and S, put <m>e</m>, <m>\frac{a}{e}</m>, <m>\frac{nn}{2e^3}</m> and <m>\frac{ann}{2e^5}</m>, and for <m>\sqrt{1 + \mathrm{QQ}}</m> put <m>\sqrt{1 + \frac{aa}{ee}}</m> or <m>\frac{n}{e}</m>; and the density of the medium will come out as <m>\frac{a}{ne}</m>; that is (because <m>n</m> is given), as <m>\frac{a}{e}</m> or <m>\frac{\mathrm{AC}}{\mathrm{CH}}</m>, that is, as that length of the tangent HT, which is terminated at the semi-diameter AF standing perpendicularly on PQ: and the resistance will be to the gravity as <m>3a</m> to <m>2n</m>, that is, as 3AC to the diameter PQ of the circle; and the velocity will be as <m>\sqrt{\mathrm{CH}}</m>.
+            Therefore if the body goes from the place F, with a due velocity, in the direction of a line parallel to PQ, and the density of the medium in each of the places H is as the length of the tangent HT, and the resistance also in any place H is to the force of gravity as 3AC to PQ, that body will describe the quadrant FHQ of a circle.
+            Q.E.I.
+        </p>
+        <p>
+            But if the same body should go from the place P, in the direction of a line perpendicular to PQ, and should begin to move in an arc of the semicircle PFQ, we must take AC or <m>a</m> on the contrary side of the centre A; and therefore its sign must be changed, and we must put <m>-a</m> for <m>+a</m>.
+            Then the density of the medium would come out as <m>-\frac{a}{e}</m>.
+            But nature does not admit of a negative density, that is, a density which accelerates the motion of bodies; and therefore it cannot naturally come to pass that a body by ascending from P should describe the quadrant PF of a circle.
+            To produce such an effect, a body ought to be accelerated by an impelling medium, and not impeded by a resisting one.
+        </p>
+    </example>
+
+    <!-- Original: Example 2 (printed in small capitals, "Example 2.") -->
+    <example xml:id="ch18-proposition-10-example-2">
+        <p>
+            Let the line PFQ be a parabola, having its axis AF per<!-- page 272 (PDF 278) -->pendicular to the horizon PQ, to find the density of the medium, which will make a projectile move in that line.
+        </p>
+        <!-- Original: unnumbered diagram, page 272 (PDF 278), set at the left of the text -->
+        <figure xml:id="ch18-figure-9">
+            <caption/>
+            <image source="ch18-figure-9" width="14%">
+                <description>
+                    <p>
+                        A horizontal line PQ with A, C and D marked along it.
+                        A parabola rises from P to its top at F and comes down through H and I to Q.
+                        Ordinates rise from A to F, from C to H and from D to I.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            From the nature of the parabola, the rectangle PDQ is equal to the rectangle under the ordinate DI and some given right line; that is, if that right line be called <m>b</m>; PC, <m>a</m>; PQ, <m>c</m>; CH, <m>e</m>; and CD, <m>o</m>; the rectangle <m>a + o</m> into <m>c - a - o</m> or <m>ac - aa - 2ao + co - oo</m>, is equal to the rectangle <m>b</m> into DI, and therefore DI is equal to <m>\frac{ac - aa}{b} + \frac{c - 2a}{b}o - \frac{oo}{b}</m>.
+            Now the second term <m>\frac{c - 2a}{b}o</m> of this series is to be put for <m>\mathrm{Q}o</m>, and the third term <m>\frac{oo}{b}</m> for <m>\mathrm{R}oo</m>.
+            But since there are no more terms, the co-efficient S of the fourth term will vanish; and therefore the quantity <m>\frac{\mathrm{S}}{\mathrm{R}\sqrt{1 + \mathrm{QQ}}}</m>, to which the density of the medium is proportional, will be nothing.
+            Therefore, where the medium is of no density, the projectile will move in a parabola; as <em>Galileo</em> hath heretofore demonstrated.
+            Q.E.I.
+        </p>
+    </example>
+
+    <!-- Original: Example 3 (printed in small capitals, "Example 3.") -->
+    <example xml:id="ch18-proposition-10-example-3">
+        <p>
+            Let the line AGK be an hyperbola, having its asymptote NX perpendicular to the horizontal plane AK, to find the density of the medium that will make a projectile move in that line.
+        </p>
+        <!-- Original: unnumbered diagram, page 272 (PDF 278), set at the left of the text -->
+        <figure xml:id="ch18-figure-10">
+            <caption/>
+            <image source="ch18-figure-10" width="31%">
+                <description>
+                    <p>
+                        A horizontal line runs from M through A, B, D and K to N, and a vertical line rises from N to X.
+                        A straight line, the asymptote MX, rises from M through V to X; a short line joins X to Y at the top.
+                        A vertical line rises from D through G and V to Z and Y, and a horizontal line joins Z to X.
+                        An hyperbola rises from A to its top near G and comes down to K; a straight line from G, the tangent, runs down to T on the line NX.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Let MX be the other asymptote, meeting the ordinate DG produced in V; and from the nature of the hyperbola, the rectangle of XV into VG will be given.
+            There is also given the ratio of DN to VX, and therefore the rectangle of DN into VG is given.
+            Let that be <m>bb</m>: and, completing the parallelogram DNXZ, let BN be called <m>a</m>; BD, <m>o</m>; NX, <m>c</m>; and let the given ratio of VZ to ZX or DN be <m>\frac{m}{n}</m>.
+            Then DN will be equal to <m>a - o</m>, VG equal to <m>\frac{bb}{a - o}</m>, VZ equal to <m>\frac{m}{n} \times \overline{a - o}</m>, and GD or <m>\mathrm{NX} - \mathrm{VZ} - \mathrm{VG}</m> equal to <m>c - \frac{m}{n}a + \frac{m}{n}o - \frac{bb}{a - o}</m>.
+            Let the term <m>\frac{bb}{a - o}</m> be resolved into the converging series <m>\frac{bb}{a} + \frac{bb}{aa}o + \frac{bb}{a^3}oo + \frac{bb}{a^4}o^3</m>, &amp;c., and GD will become equal to <m>c - \frac{m}{n}a - \frac{bb}{a} + \frac{m}{n}o - \frac{bb}{aa}o - \frac{bb}{a^3}o^2 - \frac{bb}{a^4}o^3</m>
+            <!-- page 273 (PDF 279) -->
+            &amp;c.
+            The second term <m>\frac{m}{n}o - \frac{bb}{aa}o</m> of this series is to be used for <m>\mathrm{Q}o</m>; the third <m>\frac{bb}{a^3}o^2</m>, with its sign changed for <m>\mathrm{R}o^2</m>; and the fourth <m>\frac{bb}{a^4}o^3</m>, with its sign changed also for <m>\mathrm{S}o^3</m>, and their coefficients <m>\frac{m}{n} - \frac{bb}{aa}</m>, <m>\frac{bb}{a^3}</m> and <m>\frac{bb}{a^4}</m> are to be put for Q, R, and S in the former rule.
+            Which being done, the density of the medium will come out as <m>\frac{\frac{bb}{a^4}}{\frac{bb}{a^3}\sqrt{1 + \frac{mm}{nn} - \frac{2mbb}{naa} + \frac{b^4}{a^4}}}</m> or <m>\frac{1}{\sqrt{aa + \frac{mm}{nn}aa - \frac{2mbb}{n} + \frac{b^4}{aa}}}</m>, that is, if in VZ you take VY equal to VG, as <m>\frac{1}{\mathrm{XY}}</m>.
+            For <m>aa</m> and <m>\frac{m^2}{n^2}a^2 - \frac{2mbb}{n} + \frac{b^4}{aa}</m> are the squares of XZ and ZY.
+            But the ratio of the resistance to gravity is found to be that of 3XY to 2YG; and the velocity is that with which the body would describe a parabola, whose vertex is G, diameter DG, <foreign xml:lang="la">latus rectum</foreign> <m>\frac{\mathrm{XY}^2}{\mathrm{VG}}</m>.
+            Suppose, therefore, that the densities of the medium in each of the places G are reciprocally as the distances XY, and that the resistance in any place G is to the gravity as 3XY to 2YG; and a body let go from the place A,<!-- The comma is broken on the page and looks like a full stop. --> with a due velocity,<!-- The comma is broken on the page and looks like a full stop. --> will describe that hyperbola AGK.
+            Q.E.I.
+        </p>
+    </example>
+
+    <!-- Original: Example 4 (printed in small capitals, "Example 4.") -->
+    <example xml:id="ch18-proposition-10-example-4">
+        <p>
+            Suppose, indefinitely, the line AGK to be an hyperbola described with the centre X, and the asymptotes MX, NX, so that, having constructed the rectangle XZDN, whose side ZD cuts the hyperbola in G and its asymptote in V, VG may be reciprocally as any power <m>\mathrm{DN}^n</m> of the line ZX or DN, whose index is the number <m>n</m>: to find the density of the medium in which a projected body will describe this curve.
+        </p>
+        <!-- Original: unnumbered diagram, page 273 (PDF 279), set at the right of the text: the diagram of page 272 printed again -->
+        <figure xml:id="ch18-figure-11">
+            <caption/>
+            <image source="ch18-figure-11" width="33%">
+                <description>
+                    <p>
+                        The diagram of Example 3 again.
+                        A horizontal line runs from M through A, B, D and K to N, and a vertical line rises from N to X.
+                        A straight line rises from M through V to X; a short line joins X to Y at the top.
+                        A vertical line rises from D through G and V to Z and Y, and a horizontal line joins Z to X.
+                        An hyperbola rises from A to its top near G and comes down to K; a straight line from G runs down to T on the line NX.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For BN, BD, NX, put A, O, C, respectively, and let VZ be to XZ or DN as <m>d</m> to <m>e</m>, and VG be equal to <m>\frac{bb}{\mathrm{DN}^n}</m>; then DN will be equal to <m>\mathrm{A} - \mathrm{O}</m>, <m>\mathrm{VG} = \frac{bb}{\overline{\mathrm{A} - \mathrm{O}}|^{n}}</m>, <m>\mathrm{VZ} = \frac{d}{e}\overline{\mathrm{A} - \mathrm{O}}</m>, and GD or <m>\mathrm{NX} - \mathrm{VZ} - \mathrm{VG}</m> equal to <m>\mathrm{C} - \frac{d}{e}\mathrm{A} + \frac{d}{e}\mathrm{O} - \frac{bb}{\overline{\mathrm{A} - \mathrm{O}}|^{n}}</m>.
+            Let the
+            <!-- page 274 (PDF 280) -->
+            term <m>\frac{bb}{\overline{\mathrm{A} - \mathrm{O}}|^{n}}</m> be resolved into an infinite series <m>\frac{bb}{\mathrm{A}^n} + \frac{nbb}{\mathrm{A}^{n + 1}} \times \mathrm{O} + \frac{nn + n}{2\mathrm{A}^{n + 2}} \times bb\mathrm{O}^2 + \frac{n^3 + 3nn + 2n}{6\mathrm{A}^{n + 3}} \times bb\mathrm{O}^3</m>, &amp;c., and GD will be equal to <m>\mathrm{C} - \frac{d}{e}\mathrm{A} - \frac{bb}{\mathrm{A}^n} + \frac{d}{e}\mathrm{O} - \frac{nbb}{\mathrm{A}^{n + 1}}\mathrm{O} - \frac{+nn + n}{2\mathrm{A}^{n + 2}}bb\mathrm{O}^2 - \frac{+n^3 + 3nn + 2n}{6\mathrm{A}^{n + 3}}bb\mathrm{O}^3</m>, &amp;c.
+            The second term <m>\frac{d}{e}\mathrm{O} - \frac{nbb}{\mathrm{A}^{n + 1}}\mathrm{O}</m> of this series is to be used for <m>\mathrm{Q}o</m>, the third <m>\frac{nn + n}{2\mathrm{A}^{n + 2}}bb\mathrm{O}^2</m> for <m>\mathrm{R}oo</m>, the fourth <m>\frac{n^3 + 3nn + 2n}{6\mathrm{A}^{n + 3}}bb\mathrm{O}^3</m> for <m>\mathrm{S}o^3</m>.
+            And thence the density of the medium <m>\frac{\mathrm{S}}{\mathrm{R}\sqrt{1 + \mathrm{QQ}}}</m>, in any place G, will be <m>\frac{n + 2}{3\sqrt{\mathrm{A}^2 + \frac{dd}{ee}\mathrm{A}^2 - \frac{2dnbb}{e\mathrm{A}^n}\mathrm{A} + \frac{nnb^4}{\mathrm{A}^{2n}}}}</m><!-- The e under "2dnbb" is worn and looks like an epsilon; the same expression a line below has a plain italic e. -->, and therefore if in VZ you take VY equal to <m>n \times \mathrm{VG}</m>, that density is reciprocally as XY.
+            For <m>\mathrm{A}^2</m> and <m>\frac{dd}{ee}\mathrm{A}^2 - \frac{2dnbb}{e\mathrm{A}^n}\mathrm{A} + \frac{nnb^4}{\mathrm{A}^{2n}}</m> are the squares of XZ and ZY.
+            But the resistance in the same place G is to the force of gravity as <m>3\mathrm{S} \times \frac{\mathrm{XY}}{\mathrm{A}}</m> to 4RR, that is, as XY to <m>\frac{2nn + 2n}{n + 2}\mathrm{VG}</m>.
+            And the velocity there is the same wherewith the projected body would move in a parabola, whose vertex is G, diameter GD, and <foreign xml:lang="la">latus rectum</foreign> <m>\frac{1 + \mathrm{QQ}}{\mathrm{R}}</m> or <m>\frac{2\mathrm{XY}^2}{\overline{nn + n} \times \mathrm{VG}}</m>.
+            Q.E.I.
+        </p>
+    </example>
+
+    <!-- Original: Scholium (unnumbered; after Proposition X) -->
+    <remark xml:id="ch18-scholium-2">
+        <title>Scholium</title>
+        <!-- Original: unnumbered diagram, page 274 (PDF 280), set at the left of the text: the diagram of page 268 printed again -->
+        <figure xml:id="ch18-figure-12">
+            <caption/>
+            <image source="ch18-figure-12" width="47%">
+                <description>
+                    <p>
+                        The diagram of Proposition X again.
+                        A horizontal line PQ with A, B, C, D and E marked along it.
+                        A curve rises from P to its top at F and comes down through G, H, I and K to Q.
+                        Ordinates rise from A to F and on to T, from B to G, from C to H and on to L, from D to I and on to N, and from E to K.
+                        A straight line runs from T down through L and N; a short horizontal line runs from H to M.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            In the same manner that the density of the medium comes out to be as <m>\frac{\mathrm{S} \times \mathrm{AC}}{\mathrm{R} \times \mathrm{HT}}</m>, in <xref ref="ch18-proposition-10-corollary-1" text="custom">Cor. 1</xref>, if the resistance is put as any power <m>\mathrm{V}^n</m> of the velocity V, the density of the medium will come out to be as <m>\frac{\mathrm{S}}{\mathrm{R}^{\frac{4 - n}{2}}} \times \left.\overline{\frac{\mathrm{AC}}{\mathrm{HT}}}\right|^{n - 1}</m>.
+        </p>
+        <p>
+            And therefore if a curve can be found, such that the ratio of <m>\frac{\mathrm{S}}{\mathrm{R}^{\frac{4 - n}{2}}}</m> to
+            <!-- page 275 (PDF 281) -->
+            <m>\left.\overline{\frac{\mathrm{HT}}{\mathrm{AC}}}\right|^{n - 1}</m><!-- The bar between HT and AC has not printed: the page shows HT over AC with the vinculum above HT and the upright stroke of the power at the right. -->, or of <m>\frac{\mathrm{S}^2}{\mathrm{R}^{4 - n}}</m> to <m>\overline{1 + \mathrm{QQ}}|^{n - 1}</m> may be given; the body, in an uniform medium, whose resistance is as the power <m>\mathrm{V}^n</m> of the velocity V, will move in this curve.
+            But let us return to more simple curves.
+        </p>
+        <!-- Original: unnumbered diagram, page 275 (PDF 281), set at the right of the text: the diagram of page 272 printed again -->
+        <figure xml:id="ch18-figure-13">
+            <caption/>
+            <image source="ch18-figure-13" width="32%">
+                <description>
+                    <p>
+                        The diagram of Example 3 again.
+                        A horizontal line runs from M through A, B, D and K to N, and a vertical line rises from N to X.
+                        A straight line rises from M through V to X; a short line joins X to Y at the top.
+                        A vertical line rises from D through G and V to Z and Y, and a horizontal line joins Z to X.
+                        An hyperbola rises from A to its top near G and comes down to K; a straight line from G runs down to T on the line NX.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Because there can be no motion in a parabola except in a non-resisting medium, but in the hyperbolas here described it is produced by a perpetual resistance; it is evident that the line which a projectile describes in an uniformly resisting medium approaches nearer to these hyperbolas than to a parabola.
+            That line is certainly of the hyperbolic kind, but about the vertex it is more distant from the asymptotes, and in the parts remote from the vertex draws nearer to them than these hyperbolas here described.
+            The difference, however, is not so great between the one and the other but that these latter may be commodiously<!-- The first i of "commodiously" is blotted on the page. --> enough used in practice instead of the former.
+            And perhaps these may prove more useful than an hyperbola that is more accurate, and at the same time more compounded.
+            They may be made use of, then, in this manner.
+        </p>
+        <p>
+            Complete the parallelogram XYGT, and the right line GT will touch the hyperbola in G, and therefore the density of the medium in G is reciprocally as the tangent GT, and the velocity there as <m>\sqrt{\frac{\mathrm{GT}^2}{\mathrm{GV}}}</m>; and the resistance is to the force of gravity as GT to <m>\frac{2nn + 2n}{n + 2} \times \mathrm{GV}</m>.
+        </p>
+        <!-- Original: unnumbered diagram, page 275 (PDF 281), set at the right of the text -->
+        <figure xml:id="ch18-figure-14">
+            <caption/>
+            <image source="ch18-figure-14" width="38%">
+                <description>
+                    <p>
+                        A horizontal line runs from M through A, E, <m>k</m>, K and N, and vertical lines rise from N through H to X, and from K and at the right edge.
+                        A straight line, the asymptote, rises from M through I and V to X; a line below it rises from C through E and F to H.
+                        An hyperbola rises from A through G and comes down to <m>k</m>; a second curve from A rises through F, H and <m>h</m>.
+                        Straight lines run from A to H and to <m>h</m>, and a dotted line from G to T.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Therefore if a body projected from the place A, in the direction of the right line AH, describes the hyperbola AGK and AH produced meets the asymptote NX in H, and AI drawn parallel to it meets the other asymptote MX in I; the density of the medium in A will be reciprocally as AH,<!-- The comma is broken on the page and looks like a full stop. --> and the velocity of the body as <m>\sqrt{\frac{\mathrm{AH}^2}{\mathrm{AI}}}</m><!-- The radical sign stands at the end of the line and the fraction at the start of the next, with no bar over it. -->, and the resistance there to the force of gravity as AH to <m>\frac{2nn + 2n}{n + 2} \times \mathrm{AI}</m>.
+            Hence the following rules are<!-- The r of "are" is broken on the page. --> deduced.
+        </p>
+        <!-- Original: Rule 1 (printed in small capitals, "Rule 1.") -->
+        <p xml:id="ch18-scholium-2-rule-1">
+            Rule 1.
+            If the density of the medium at A, and the velocity with which the body is projected remain the same, and the angle NAH be changed, the lengths AH, AI, HX will remain.
+            Therefore if those lengths, in any
+            <!-- page 276 (PDF 282) -->
+            one case, are found, the hyperbola may afterwards be easily determined from any given angle NAH.
+        </p>
+        <!-- Original: Rule 2 (printed in small capitals, "Rule 2.") -->
+        <p xml:id="ch18-scholium-2-rule-2">
+            Rule 2.
+            If the angle NAH, and the density of the medium at A, remain the same, and the velocity with which the body is projected be changed, the length AH will continue the same; and AI will be changed in a duplicate ratio of the velocity reciprocally.
+        </p>
+        <!-- Original: Rule 3 (printed in small capitals, "Rule 3.") -->
+        <p xml:id="ch18-scholium-2-rule-3">
+            Rule 3.
+            If the angle NAH, the velocity of the body at A, and the accelerative gravity remain the same, and the proportion of the resistance at A to the motive gravity be augmented in any ratio; the proportion of AH to AI will be augmented in the same ratio, the <foreign xml:lang="la">latus rectum</foreign> of the above-mentioned parabola remaining the same, and also the length <m>\frac{\mathrm{AH}^2}{\mathrm{AI}}</m> proportional to it; and therefore AH will be diminished in the same ratio, and AI will be diminished in the duplicate of that ratio.
+            But the proportion of the resistance to the weight is augmented, when either the specific gravity is made less, the magnitude remaining equal, or when the density of the medium is made greater, or when, by diminishing the magnitude, the resistance becomes diminished in a less ratio than the weight.
+        </p>
+        <!-- Original: Rule 4 (printed in small capitals, "Rule 4.") -->
+        <p xml:id="ch18-scholium-2-rule-4">
+            Rule 4.
+            Because the density of the medium is greater near the vertex of the hyperbola than it is in the place A, that a mean density may be preserved, the ratio of the least of the tangents GT to the tangent AH ought to be found, and the density in A augmented in a ratio a little greater than that of half the sum of those tangents to the least of the tangents GT.
+        </p>
+        <!-- Original: Rule 5 (printed in small capitals, "Rule 5.") -->
+        <p xml:id="ch18-scholium-2-rule-5">
+            Rule 5.
+            If the lengths AH, AI are given, and the figure AGK is to be described, produce HN to X, so that HX may be to AI as <m>n + 1</m> to 1; and with the centre X, and the asymptotes MX, NX, describe an hyperbola through the point A, such that AI may be to any of the lines VG as <m>\mathrm{XV}^n</m> to <m>\mathrm{XI}^n</m>.
+        </p>
+        <!-- Original: Rule 6 (printed in small capitals, "Rule 6.") -->
+        <p xml:id="ch18-scholium-2-rule-6">
+            Rule 6.
+            By how much the greater the number <m>n</m> is, so much the more accurate are these hyperbolas in the ascent of the body from A, and less accurate in its descent to K; and the contrary.
+            The conic hyperbola keeps a mean ratio between these, and is more simple than the rest.
+            Therefore if the hyperbola be of this kind, and you are to find the point K, where the projected body falls upon any right line AN passing through the point A, let AN produced meet the asymptotes MX, NX in M and N, and take NK equal to AM.
+        </p>
+        <!-- Original: Rule 7 (printed in small capitals, "Rule 7.") -->
+        <p xml:id="ch18-scholium-2-rule-7">
+            Rule 7.
+            And hence appears an expeditious method of determining this hyperbola from the phenomena.
+            Let two similar and equal bodies be projected with the same velocity, in different angles HAK, <m>h\mathrm{A}k</m>, and let them fall upon the plane of the horizon in K and <m>k</m>; and note the proportion of AK to <m>\mathrm{A}k</m>.
+            Let it be as <m>d</m> to <m>e</m>.
+            Then erecting a perpendicular AI of any length, assume any how the length AH or <m>\mathrm{A}h</m>, and thence graphically,
+            <!-- page 277 (PDF 283) -->
+            or by scale and compass, collect the lengths AK, <m>\mathrm{A}k</m> (by <xref ref="ch18-scholium-2-rule-6" text="custom">Rule 6</xref>).
+            If the ratio of AK to <m>\mathrm{A}k</m> be the same with that of <m>d</m> to <m>e</m>, the length of AH was rightly assumed.
+            If not, take on the indefinite right line SM, the length SM equal to the assumed AH; and erect a perpendicular MN equal to the difference <m>\frac{\mathrm{AK}}{\mathrm{A}k} - \frac{d}{e}</m> of the ratios drawn into any given right line.
+            By the like method, from several assumed lengths AH, you may find several points N; and draw through them all a regular curve NNXN, cutting the right line SMMM in X.
+            Lastly, assume AH equal to the abscissa SX, and thence find again the length AK; and the lengths, which are to the assumed length AI, and this last AH, as the length AK known by experiment, to the length AK last found, will be the true lengths AI and AH, which were to be found.
+            But these being given, there will be given also the resisting force of the medium in the place A, it being to the force of gravity as AH to <m>\frac{4}{3}\mathrm{AI}</m>.
+            Let the density of the medium be increased by <xref ref="ch18-scholium-2-rule-4" text="custom">Rule 4</xref>, and if the resisting force just found be increased in the same ratio, it will become still more accurate.
+        </p>
+        <!-- Original: unnumbered diagrams, page 277 (PDF 283), set side by side across the page within the text of Rule 7 -->
+        <figure xml:id="ch18-figure-15">
+            <caption/>
+            <image source="ch18-figure-15" width="35%">
+                <description>
+                    <p>
+                        The diagram of the rules: a horizontal line runs from M through A, E, <m>k</m>, K and N, and a vertical line rises from N through H to X.
+                        A straight line rises from M through I and V to X; a line below it rises from C through E and F to H.
+                        An hyperbola rises from A through G and comes down to <m>k</m>; a second curve from A rises through F and H to <m>h</m>.
+                        Straight lines run from A to H and to <m>h</m>, and a dotted line from G to T; a vertical line stands at the right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <figure xml:id="ch18-figure-16">
+            <caption/>
+            <image source="ch18-figure-16" width="26%">
+                <description>
+                    <p>
+                        A horizontal line runs from S through M, M, X and M, with a vertical line standing at the left near S.
+                        A curve NNXN crosses the line at X, coming down from N at the upper left through N to N at the lower right; short perpendiculars MN rise from the line to the curve at the first two points M.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <!-- Original: Rule 8 (printed in small capitals, "Rule 8.") -->
+        <p xml:id="ch18-scholium-2-rule-8">
+            Rule 8.
+            The lengths AH, HX being found; let there be now required the position of the line AH, according to which a projectile thrown with that given velocity shall fall upon any point K.
+            At the points<!-- The p of "points" is broken on the page. --> A and K, erect the lines AC, KF perpendicular to the horizon; whereof let AC be drawn downwards, and be equal to AI or <m>\frac{1}{2}\mathrm{HX}</m>.
+            With the asymptotes AK, KF, describe an hyperbola, whose conjugate shall pass through the point C; and from the centre A, with the interval AH, describe a circle cutting that hyperbola in the point H; then the projectile thrown in the direction of the right line AH will fall upon the point K.
+            Q.E.I.
+            For the point H, because of the given length AH, must be somewhere in the circumference of the described circle.
+            Draw CH meeting AK and KF in E and F; and because CH, MX are parallel, and AC, AI equal, AE will be equal to AM, and therefore also equal to KN.
+            But CE is to AE as FH to KN, and therefore CE and FH are equal.
+            Therefore the point H falls upon the hyperbolic curve described with the asymptotes AK, KF<!-- A speck stands between "AK," and "KF"; no comma after "KF". --> whose conjugate passes through the point C; and is therefore found in the
+            <!-- page 278 (PDF 284) -->
+            common intersection of this hyperbolic curve and the circumference of the described circle.
+            Q.E.D.
+            It is to be observed that this operation is the same, whether the right line AKN be parallel to the horizon, or inclined thereto in any angle; and that from two intersections H, <m>h</m>, there arise two angles NAH, <m>\mathrm{NA}h</m>; and that in mechanical practice it is sufficient once to describe a circle, then to apply a ruler CH, of an indeterminate length<!-- The t of "length" is broken on the page. -->, so to the point C, that its part FH, intercepted between the circle and the right line FK, may be equal to its part CE placed between the point C and the right line AK<!-- As printed: no full stop after "AK", at the end of the paragraph. -->
+        </p>
+        <!-- Original: unnumbered diagram, page 278 (PDF 284), set at the left of the text at the head of the page: the diagram of page 275 printed again -->
+        <figure xml:id="ch18-figure-17">
+            <caption/>
+            <image source="ch18-figure-17" width="37%">
+                <description>
+                    <p>
+                        The diagram of the rules again: a horizontal line runs from M through A, E, <m>k</m>, K and N, and a vertical line rises from N through H to X.
+                        A straight line rises from M through I and V to X; a line below it rises from C through E and F to H.
+                        An hyperbola rises from A through G and comes down to <m>k</m>; a second curve from A rises through F and H to <m>h</m>.
+                        Straight lines run from A to H and to <m>h</m>, and a dotted line from G to T.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <!-- Original: unnumbered diagram, page 278 (PDF 284), set at the left of the text -->
+        <figure xml:id="ch18-figure-18">
+            <caption/>
+            <image source="ch18-figure-18" width="30%">
+                <description>
+                    <p>
+                        A vertical line runs from T at the top down through N and H to X.
+                        A parabola, touched by the vertical line at X, rises from X through A and G, curving round to K at the right.
+                        A straight line from T runs down through G; a long straight line rises from H through A and I to V at the upper right, with a vertical line from V down to G.
+                        A horizontal line runs from N through A and I to K.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            What has been said of hyperbolas may be easily applied to parabolas<!-- The letters of "parabolas" are broken on the page. -->.
+            For if a parabola be represented by XAGK, touched by a right line XV in the vertex X, and the ordinates IA, VG be as any powers <m>\mathrm{XI}^n</m>, <m>\mathrm{XV}^n</m>, of the abscissas XI, XV; draw XT, GT, AH, whereof let XT be parallel to VG, and let GT, AH touch the parabola in G and A: and a body projected from any place A, in the direction of the right line AH, with a due velocity,<!-- The comma is broken on the page and looks like a full stop. --> will describe this parabola, if the density of the medium in each of the places G be reciprocally as the tangent GT.
+            In that case the velocity in G will be the same as would cause a body, moving in a non-resisting space, to describe a conic parabola, having G for its vertex, VG produced downwards for its diameter, and <m>\frac{2\mathrm{GT}^2}{\overline{nn - n} \times \mathrm{VG}}</m> for its <foreign xml:lang="la">latus rectum</foreign>.
+            And the resisting force in G will be to the force of gravity as GT to <m>\frac{2nn - 2n}{n - 2}\mathrm{VG}</m>.
+            Therefore if NAK represent an horizontal line, and both the density of the medium at A, and the velocity with which the body is projected, remaining the same, the angle NAH be any how altered, the lengths AH, AI, HX will remain; and thence will be given the vertex X of the parabola, and the position of the right line XI; and by taking VG to IA as <m>\mathrm{XV}^n</m> to <m>\mathrm{XI}^n</m>, there will be given all the points G of the parabola, through which the projectile will pass.
+        </p>
+    </remark>
 </chapter>
