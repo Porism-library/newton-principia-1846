@@ -1,0 +1,35 @@
+entry: ch27
+decisions:
+  - pdf_page: 391
+    where: "Rule III commentary, line 5 of the page: 'endowed with their proper vires inertia.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the zoom shows a plain final a in 'vires inertia.'; the transcription had silently written 'inertiæ'. Restored to the printed 'inertia', with the correction proposed in the next decision"
+  - pdf_page: 391
+    where: "Rule III commentary, line 5 of the page: 'endowed with their proper vires inertia.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '<foreign xml:lang="la">vires inertia</foreign>'
+    corrected: '<foreign xml:lang="la">vires inertiæ</foreign>'
+    prints: '"vires inertia"'
+    means: '"vires inertiæ"'
+    note: "a misspelled Latin term: the same phrase is printed 'vires inertiæ' two lines above and on PDF 390; 'inertia' (nominative) makes no grammar after 'vires'"
+  - pdf_page: 391
+    where: "end of Rule III commentary: 'their vis inertiæ, This is immutable.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '<foreign xml:lang="la">vis inertiæ</foreign>,'
+    corrected: '<foreign xml:lang="la">vis inertiæ</foreign>.'
+    prints: 'a comma after "vis inertiæ"'
+    means: 'a full stop'
+    reason: 'The next word, "This", begins a new sentence.'
+    note: "the zoom shows a faint comma at the line end; the capital 'This' that follows needs a full stop. The old 'As printed' comment is replaced by the CORRECTED marker"
+summary: "Both findings hold on PDF 391. The silently mended 'vires inertia' is now back to what the page prints and is proposed as misprint correction 1. The comma before 'This is immutable' is proposed as misprint correction 2 (a full stop is meant)."
