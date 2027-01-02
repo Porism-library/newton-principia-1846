@@ -669,7 +669,7 @@
         <title>Theorem XXIX</title>
         <statement>
             <p>
-                If a cylinder move uninformly<!-- As printed: "uninformly", for "uniformly". --> forward in a compressed, infinite, and non-elastic fluid, in the direction of its length, the resistance arising from the magnitude of its transverse section is to the force by which its whole motion may be destroyed or generated, in the time that it moves four times its length, as the density of the medium to the density of the cylinder, nearly.
+                If a cylinder move uniformly<fn xml:id="ch23-corrected-1">The original prints <q>uninformly</q>, an apparent typo for <q>uniformly</q>.</fn> forward in a compressed, infinite, and non-elastic fluid, in the direction of its length, the resistance arising from the magnitude of its transverse section is to the force by which its whole motion may be destroyed or generated, in the time that it moves four times its length, as the density of the medium to the density of the cylinder, nearly.
             </p>
         </statement>
     </proposition>
@@ -703,7 +703,7 @@
 
     <p>
         Let now the orifices of the canal EF, ST be closed, and let the little circle ascend in the fluid compressed on every side, and by its ascent let it oblige the water that lies above it to descend through the annular space between the little circle and the sides of the canal.
-        Then will the velocity of the ascending little circle be to the velocity of the descending water as the difference of the circles EF and PQ is to the circle FQ<!-- As printed: "FQ"; the little circle is PQ everywhere else. The first letter may be a P whose bowl has not printed: a reviewer should decide. -->; and the velocity of the ascending little circle will be to the sum of the velocities, that is, to the relative velocity of the descending water with which it passes by the little circle in its ascent, as the difference of the circles EF and PQ to the circle EF, or as <m>\mathrm{EF}^2 - \mathrm{PQ}^2</m> to <m>\mathrm{EF}^2</m>.
+        Then will the velocity of the ascending little circle be to the velocity of the descending water as the difference of the circles EF and PQ is to the circle PQ<fn xml:id="ch23-corrected-2">The original prints <q>FQ</q>, an apparent typo for <q>PQ</q>. The ascending little circle is PQ; since the water it drives down through the annular space equals what it sweeps out, its velocity is to that of the descending water as the difference of EF and PQ to PQ, which the next clause (to the sum of the velocities as that difference to EF) also requires.</fn>; and the velocity of the ascending little circle will be to the sum of the velocities, that is, to the relative velocity of the descending water with which it passes by the little circle in its ascent, as the difference of the circles EF and PQ to the circle EF, or as <m>\mathrm{EF}^2 - \mathrm{PQ}^2</m> to <m>\mathrm{EF}^2</m>.
         Let that relative velocity be equal to the velocity with which it was shewn above that the water would pass through the annular space, if the circle were to remain unmoved, that is, to the velocity which the water would acquire by falling, and in its fall describing the altitude IG; and the force of the water upon the ascending circle will be the same as before (by Cor. 5, of the Laws of Motion<!-- XREF: ch2, Corollary V -->); that is, the resistance of the ascending little circle will be to the weight of a cylinder of water whose base is that little circle, and its altitude <m>\frac{1}{2}\mathrm{IG}</m>, as <m>\mathrm{EF}^2</m> to <m>\mathrm{EF}^2 - \frac{1}{2}\mathrm{PQ}^2</m>, nearly.
         But the velocity of the little circle will be to the velocity which the water acquires by falling, and in its fall describing the altitude IG, as <m>\mathrm{EF}^2 - \mathrm{PQ}^2</m> to <m>\mathrm{EF}^2</m>.
     </p>
@@ -987,7 +987,7 @@
         A fifth column is added to all these, containing the spaces described in the same times by a body falling <foreign xml:lang="la">in vacuo</foreign> with the force of B its comparative weight.
     </p>
 
-    <!-- Original: unnumbered table, page 346 (PDF 352), ruled in five columns. The decimal separator is a comma, except in 0.4545405F, 0.7196609F, 4.6186570F, 8.6137964F and 0.36F, which the page prints with a point; both are kept as printed. -->
+    <!-- Original: unnumbered table, page 346 (PDF 352), ruled in five columns. The decimal separator is a comma, except in 0.4545405F, 0.7196609F, 4.6186570F, 8.6137964F, 0.6F, 0.8F and 0.36F, which the page prints with a point; both are kept as printed. -->
     <table xml:id="ch23-table-falling-fluid">
         <title/>
         <tabular halign="center" top="minor" bottom="minor" left="minor">
@@ -1035,14 +1035,14 @@
                 <cell>0,3G</cell>
                 <cell>29131261</cell>
                 <cell>0,0886815F</cell>
-                <cell>0,6F</cell>
+                <cell>0.6F</cell>
                 <cell>0,09F</cell>
             </row>
             <row>
                 <cell>0,4G</cell>
                 <cell>37994896</cell>
                 <cell>0,1559070F</cell>
-                <cell>0,8F</cell>
+                <cell>0.8F</cell>
                 <cell>0,16F</cell>
             </row>
             <row>
@@ -1436,7 +1436,7 @@
             </p>
 
             <p>
-                By like calculations applied to the other globes full of air, I composed the following table.
+                By like calculations applied to the other globes full of air, I composed the following table.<!-- CORRECTED 3 -->
             </p>
 
             <!-- Original: unnumbered table, page 353 (PDF 359). The heads of the columns are badly printed ("The weig ts of the glo e", "Th diame- ters", "The times of all ng from a height o 220 feet", "T e spaces which they woul describe by the heory"); they are given at their sensible reading. The first diameter is printed "5.1" with a point, the others with a comma. -->
@@ -1523,7 +1523,7 @@
                 In the following table I have compared the experiments with the theory; making the density of air to be to the density of rain-water as 1 to 860, and computing the spaces which by the theory the globes ought to describe in falling.
             </p>
 
-            <!-- Original: unnumbered table, page 354 (PDF 360). The heads are partly worn ("The weight of the bla ders", "272 f et"). The diameters 5.19 and 5.3: the first is printed with a comma (5,19), the second with a point; both as printed. -->
+            <!-- Original: unnumbered table, page 354 (PDF 360). The heads are partly worn ("The weight of the bla ders", "272 f et"). The diameters 5.19 and 5.3 are printed with a point, 5,28 and 5,26 with a comma; all as printed. -->
             <table xml:id="ch23-table-bladders">
                 <title/>
                 <tabular halign="left" top="minor" bottom="minor" left="minor">
@@ -1548,7 +1548,7 @@
                     </row>
                     <row>
                         <cell>156</cell>
-                        <cell>5,19</cell>
+                        <cell>5.19</cell>
                         <cell>17</cell>
                         <cell>272 <m>0\frac{1}{2}</m></cell>
                         <cell><m>+</m> 0 <m>0\frac{1}{2}</m></cell>

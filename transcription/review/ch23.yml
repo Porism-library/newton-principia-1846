@@ -1,0 +1,53 @@
+entry: ch23
+decisions:
+  - pdf_page: 344
+    where: "Prop. XXXVII, statement, 'If a cylinder move uninformly forward'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'uninformly'
+    corrected: 'uniformly'
+    prints: '"uninformly"'
+    means: '"uniformly"'
+    note: "the page clearly prints 'uninformly' (the OCR agrees); Lemma IV just above has 'move uniformly forward'. The 'As printed' comment is replaced by CORRECTED 2"
+  - pdf_page: 345
+    where: "Prop. XXXVII, proof, 'as the difference of the circles EF and PQ is to the circle FQ'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'is to the circle FQ'
+    corrected: 'is to the circle PQ'
+    prints: '"FQ"'
+    means: '"PQ"'
+    reason: 'The ascending little circle is PQ; since the water it drives down through the annular space equals what it sweeps out, its velocity is to that of the descending water as the difference of EF and PQ to PQ, which the next clause (to the sum of the velocities as that difference to EF) also requires.'
+    note: "the largest zoom shows an F with no bowl, beside a clear P in the preceding 'PQ'; whether a misprint or a P whose bowl failed to print, only PQ makes sense. The 'As printed' comment is replaced by CORRECTED 1"
+  - pdf_page: 352
+    where: "Table after Prop. XL, rows 0,3G and 0,4G, fourth column"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the zoom shows 0.6F and 0.8F printed with a point, while 0,4F above has a comma with a tail; the cells now read 0.6F and 0.8F and the table's comment lists them among the cells with a point"
+  - pdf_page: 359
+    where: "Table of the globes full of air, third row (599 grains), spaces and excesses"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "the page clearly prints 227 10 and 7 0. In every other row the excess is the theoretical space less 220 feet, so one of the two figures is wrong: either the excess should be 7 10 or the space 227 0. The page alone does not say which; the transcription keeps what is printed. A person must decide whether to correct one of them (comparing an earlier edition or the Latin would settle it)."
+    reading: 1
+    reader_note: 'In the third row of this table (599 grains) the original prints a theoretical space of 227 feet 10 inches and an excess of 7 feet 0 inches. In every other row the excess is the space less the 220 feet actually described, so one of these two figures is misprinted: either the excess should be 7 feet 10 inches or the space 227 feet 0 inches. We give the figures as printed.'
+    number: 1
+    printed_page: '353'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/26
+  - pdf_page: 360
+    where: "Bladder table, second row, diameter"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "at the largest zoom 5.19 has a point with no tail, like 5.3 below it, while 5,28 and 5,26 show comma tails; the cell now reads 5.19 and the table's comment says which diameters have a point"
+summary: "Three decimal separators in the tables were corrected to the points the page prints (0.6F, 0.8F on PDF 352; 5.19 on PDF 360). Two slips of the original go forward for correction ('uninformly'; 'circle FQ' for PQ). One question remains: in the air-globe table (PDF 359) the printed space 227 10 and excess 7 0 do not agree, and the page does not show which figure is wrong."
