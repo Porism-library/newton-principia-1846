@@ -295,7 +295,7 @@
         Let <m>\mathrm{B}a</m> be an arc described in one entire oscillation, C the lowest point of the cycloid, and CZ half the whole cycloidal arc, equal to the length of the pendulum; and let it be required to find the resistance of the body in
         <!-- page 308 (PDF 314) -->
         any place D.
-        Cut the indefinite right line OQ in the points O, S, P, Q, so that (erecting the perpendiculars OK, ST, PI, QE, and with the centre O, and the aysmptotes<!-- As printed: "aysmptotes", for "asymptotes". --> OK, OQ, describing the hyperbola TIGE cutting the perpendiculars ST, PI, QE in T, I, and E, and through the point I drawing KF, parallel to the asymptote OQ, meeting the asymptote OK in<!-- The n of "in" is broken at the end of the line. --> K, and the perpendiculars ST and QE in L and F) the hyperbolic area PIEQ may be to the hyperbolic area PITS as the arc BC, described in the descent of the body, to the arc <m>\mathrm{C}a</m> described in the ascent; and that the area IEF may be to the area ILT as OQ to OS.
+        Cut the indefinite right line OQ in the points O, S, P, Q, so that (erecting the perpendiculars OK, ST, PI, QE, and with the centre O, and the asymptotes<fn xml:id="ch22-corrected-1">The original prints <q>aysmptotes</q>, an apparent typo for <q>asymptotes</q>.</fn> OK, OQ, describing the hyperbola TIGE cutting the perpendiculars ST, PI, QE in T, I, and E, and through the point I drawing KF, parallel to the asymptote OQ, meeting the asymptote OK in<!-- The n of "in" is broken at the end of the line. --> K, and the perpendiculars ST and QE in L and F) the hyperbolic area PIEQ may be to the hyperbolic area PITS as the arc BC, described in the descent of the body, to the arc <m>\mathrm{C}a</m> described in the ascent; and that the area IEF may be to the area ILT as OQ to OS.
         Then with the perpendicular MN cut off the hyperbolic area PINM, and let that area be to the hyperbolic area PIEQ as the arc CZ to the arc BC described in the descent.
         And if the perpendicular RG cut off the hyperbolic area PIGR, which shall be to the area PIEQ as any arc CD to the arc BC described in the whole descent, the resistance in any place D will be to the force of gravity as the area <m>\frac{\mathrm{OR}}{\mathrm{OQ}}\,\mathrm{IEF} - \mathrm{IGH}</m> to the area PINM.
     </p>
@@ -556,7 +556,7 @@
             If in the first descent it described an arc of 4 inches, it lost <m>\frac{1}{8}</m> part of its motion in 121 oscillations, so as in its last ascent to describe an arc of <m>3\frac{1}{2}</m> inches.
             If in the first descent it described an arc of 8, 16, 32, or 64 inches, it lost <m>\frac{1}{8}</m> part of its motion in 69, <m>35\frac{1}{2}</m>, <m>18\frac{1}{2}</m>, <m>9\frac{2}{3}</m> oscillations, respectively.
             Therefore the difference between the arcs described in the first descent and the last ascent was in the 1st, 2d, 3d, 4th, 5th, 6th cases, <m>\frac{1}{4}</m>, <m>\frac{1}{2}</m>, 1, 2, 4, 8 inches respectively.
-            Divide those differences by the number of oscillations in each case, and in one mean oscillation, wherein an arc of <m>3\frac{3}{4}</m>, <m>7\frac{1}{2}</m>, 15, 30,
+            Divide those differences by the number of oscillations in each case, and in one mean oscillation, wherein an arc of <m>3\frac{3}{4}</m>, <m>7\frac{1}{2}</m>, 15, 30<!-- No comma is printed after "30", at the end of the line. -->
             <!-- page 314 (PDF 320) -->
             60, 120 inches was described, the difference of the arcs described in the descent and subsequent ascent will be <m>\frac{1}{656}</m>, <m>\frac{1}{242}</m>, <m>\frac{1}{69}</m>, <m>\frac{4}{71}</m>; <m>\frac{8}{37}</m>, <m>\frac{24}{29}</m> parts of an inch, respectively.
             But these differences in the greater oscillations are in the duplicate ratio of the arcs described nearly, but in lesser oscillations something greater than in that ratio; and therefore (by <xref ref="ch22-proposition-31-corollary-2" text="custom">Cor. 2, Prop. XXXI</xref> of this Book) the resistance of the globe, when it moves very swift, is in the duplicate ratio of the velocity, nearly; and when it moves slowly, somewhat greater than in that ratio.
@@ -755,7 +755,7 @@
             And I found that a leaden globe weighing <m>166\frac{1}{6}</m> ounces, and in diameter <m>3\frac{5}{8}</m> inches, moved therein as it is set down in the following table; the length of the pendulum from the point of suspension to a certain point marked in the thread being 126 inches, and to the centre of oscillation <m>134\frac{3}{8}</m> inches.
         </p>
 
-        <!-- Original: unnumbered table, page 318 (PDF 324). The row labels are italic, each closed by a brace; the entries of each row are separated by full stops, which are not decimal points. The page sets the two rows of oscillations from the left, under no particular columns; they are placed here under the columns the text assigns them: "In the experiments of the 4th column there were equal motions lost in 535 oscillations made in the air, and 1 1/5 in water" (page 319), so the air row stands under the 2d to 4th columns and the water row under the 3d to 9th. -->
+        <!-- Original: unnumbered table, page 318 (PDF 324). The row labels are italic, each closed by a brace; the entries of each row are separated by full stops, which are not decimal points. The page sets the two rows of oscillations from the left, under no particular columns; they are placed here under the columns the text assigns them: "In the experiments of the 4th column there were equal motions lost in 535 oscillations made in the air, and 1 1/5 in water", and the differences "in the case of the 4th column to the difference in the case of the 1st column as 2/535 to 16/85 1/2" (page 319). So the air row has 85 1/2 under the 1st column, 287 under the 3d (as the law AV + CV^2 found there requires) and 535 under the 4th; the water row stands under the 3d to 9th. -->
         <tabular>
             <row>
                 <cell>The arc described in the first descent, by a point marked in the thread was inches.</cell>
@@ -807,8 +807,8 @@
             </row>
             <row>
                 <cell>The number of the oscillations in air.</cell>
-                <cell/>
                 <cell><m>85\frac{1}{2}</m></cell>
+                <cell/>
                 <cell>287</cell>
                 <cell>535</cell>
                 <cell/>
