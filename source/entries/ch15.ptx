@@ -297,7 +297,7 @@
             <p>
                 Hence also is known the force by which a spheroid AGBC attracts any body P situate externally in its axis AB.
                 Let NKRM be a conic section whose ordinate ER perpendicular to PE may be always equal to the length of the line PD, continually drawn to the point D in which that ordinate cuts the spheroid.
-                From the vertices A, B, of the spheriod<!-- As printed: "spheriod" for "spheroid". -->, let there be erected to its axis AB the perpendiculars AK, BM, respectively equal to AP, BP, and therefore meeting the conic section in K and M; and join KM cutting off from it the segment KMRK.
+                From the vertices A, B, of the spheroid<fn xml:id="ch15-corrected-1">The original prints <q>spheriod</q>, an apparent typo for <q>spheroid</q>.</fn>, let there be erected to its axis AB the perpendiculars AK, BM, respectively equal to AP, BP, and therefore meeting the conic section in K and M; and join KM cutting off from it the segment KMRK.
                 Let S be the centre of the spheroid, and SC its greatest semi-diameter; and the force with which the spheroid attracts the body P will be to the force with which a sphere described with the diameter AB attracts the same body as <m>\frac{\mathrm{AS} \times \mathrm{CS}^2 - \mathrm{PS} \times \mathrm{KMRK}}{\mathrm{PS}^2 + \mathrm{CS}^2 - \mathrm{AS}^2}</m> is to <m>\frac{\mathrm{AS}^3}{3\mathrm{PS}^2}</m>.
                 And by a calculation founded on the same principles may be found the forces of the segments of the spheroid.
             </p>

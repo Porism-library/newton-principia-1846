@@ -1,0 +1,22 @@
+entry: ch15
+decisions:
+  - pdf_page: 243
+    where: "Prop. XC, solution paragraph, 'the area AHIL drawn into the altitude AP'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The 300-dpi zoom shows 'AHIL', and the file has it. This is not a certain slip. AHIL names the same region (from A to H, up HI, along the curve to L) as the later 'AHIKL', so the two differ only in lettering. An inconsistent letter name is not a slip to correct, and the mathematics does not change."
+  - pdf_page: 245
+    where: "Prop. XCI, Cor. 2, 'From the vertices A, B, of the spheriod'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'spheriod'
+    corrected: 'spheroid'
+    prints: '"spheriod"'
+    means: '"spheroid"'
+    note: "the 300-dpi zoom clearly shows 'spheriod'; the word is 'spheroid' everywhere else in the entry. The old 'As printed' comment was replaced by CORRECTED 1"
+summary: "The one finding (AHIL for AHIKL in Prop. XC) matches the page. It is a lettering inconsistency that names the same area, so it was rejected. The clear misspelling 'spheriod' on PDF 245 is passed on as a misprint to correct. 'AGOD' on PDF 246 stays as printed with its comment, because D is a point on the outer spheroid and the name is not certainly wrong. The missing full stop on PDF 244 is punctuation and is not a slip."
