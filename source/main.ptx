@@ -8,6 +8,12 @@
         <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
+            \newcommand{\saturn}{\text{♄}}
+            \newcommand{\jupiter}{\text{♃}}
+            \newcommand{\mars}{\text{♂}}
+            \newcommand{\earth}{\text{♁}}
+            \newcommand{\venus}{\text{♀}}
+            \newcommand{\mercury}{\text{☿}}
         </macros>
     </docinfo>
 

@@ -1,7 +1,388 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ch28" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Phaenomena, or appearances</title>
+    <!-- Original: unnumbered chapter, heading "PHÆNOMENA, OR APPEARANCES." -->
+    <title>Phænomena, or appearances</title>
+    <!-- page 386 (PDF 392) -->
+
+    <!-- Original: Phænomenon I -->
+    <fact xml:id="ch28-phen-1">
+        <title>Phænomenon I</title>
+        <statement>
+            <p>
+                That the circumjovial planets, by radii drawn to Jupiter's centre, describe
+                areas proportional to the times of description; and that their periodic
+                times, the fixed stars being at rest, are in the sesquiplicate proportion
+                of their distances from its centre.
+            </p>
+        </statement>
+    </fact>
     <p>
-        Not yet transcribed (printed pages 386-389).
+        This we know from astronomical observations. For the orbits of these planets
+        differ but insensibly from circles concentric to Jupiter; and their motions in
+        those circles are found to be uniform. And all astronomers agree that their
+        periodic times are in the sesquiplicate proportion of the semi-diameters of their
+        orbits; and so it manifestly appears from the following table.
+    </p>
+
+    <table xml:id="ch28-table-jupiter-times">
+        <title>The periodic times of the satellites of Jupiter</title>
+        <tabular>
+            <row>
+                <cell><m>1^{\mathrm{d}}.\ 18^{\mathrm{h}}.\ 27'.\ 34''.</m></cell>
+                <cell><m>3^{\mathrm{d}}.\ 13^{\mathrm{h}}.\ 13'\ 42''.</m></cell>
+                <cell><m>7^{\mathrm{d}}.\ 3^{\mathrm{h}}.\ 42'\ 36''.</m></cell>
+                <cell><m>16^{\mathrm{d}}.\ 16^{\mathrm{h}}.\ 32'\ 9''.</m></cell>
+            </row>
+        </tabular>
+    </table>
+
+    <table xml:id="ch28-table-jupiter-distances">
+        <title>The distances of the satellites from Jupiter's centre</title>
+        <tabular top="minor" bottom="minor" left="minor" right="minor">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row bottom="minor">
+                <cell halign="center"><em>From the observations of</em></cell>
+                <cell halign="center">1</cell>
+                <cell halign="center">2</cell>
+                <cell halign="center">3</cell>
+                <cell halign="center">4</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>Borelli</cell>
+                <cell><m>5\frac{2}{3}</m></cell>
+                <cell><m>8\frac{2}{3}</m></cell>
+                <cell>14</cell>
+                <cell><m>24\frac{2}{3}</m></cell>
+                <!-- The page sets "semi-diameter of Jupiter." once, to the right of a brace that spans the four rows Borelli to Cassini. -->
+                <cell halign="center"><em>semi-diameter of Jupiter.</em></cell>
+            </row>
+            <row>
+                <cell>Townly <em>by the Microm.</em></cell>
+                <cell>5,52</cell>
+                <cell>8,78</cell>
+                <cell>13,47</cell>
+                <cell>24,72</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>Cassini <em>by the Telescope</em></cell>
+                <cell>5</cell>
+                <cell>8</cell>
+                <cell>13</cell>
+                <cell>23</cell>
+                <cell/>
+            </row>
+            <row bottom="minor">
+                <cell>Cassini <em>by the eclip. of the satel.</em></cell>
+                <cell><m>5\frac{2}{3}</m></cell>
+                <cell>9</cell>
+                <!-- The fraction is printed with its bar broken in two, as 2/6 3/0: read as 23/60. -->
+                <cell><m>14\frac{23}{60}</m></cell>
+                <cell><m>25\frac{3}{10}</m></cell>
+                <cell/>
+            </row>
+            <row>
+                <cell halign="center"><em>From the periodic times</em></cell>
+                <cell>5,667</cell>
+                <cell>9,017</cell>
+                <cell>14,384</cell>
+                <cell>25,299</cell>
+                <cell/>
+            </row>
+        </tabular>
+    </table>
+
+    <p>
+        Mr. <em>Pound</em> has determined, by the help of excellent micrometers, the
+        diameters of Jupiter<!-- The final r of "Jupiter" is broken on the page. --> and the elongation of its satellites after the following
+        manner. The greatest heliocentric elongation of the fourth satellite from
+        Jupiter's centre was taken with a micrometer in a 15 feet telescope, and at the
+        mean distance of Jupiter from the earth was found about <m>8'\ 16''</m>. The
+        elongation of the third satellite was taken with a micrometer in a telescope of
+        123 feet, and at the same distance of Jupiter from the earth was found
+        <m>4'\ 42''</m>. The greatest elongations of the other satellites, at the same
+        distance of Jupiter from the earth, are found from the periodic times to be
+        <m>2'\ 56''\ 47'''</m>, and <m>1'\ 51''\ 6'''</m>.
+    </p>
+    <p>
+        The diameter of Jupiter taken with the micrometer in a 123 feet telescope several
+        times, and reduced to Jupiter's mean distance from the earth, proved always less
+        than <m>40''</m>, never less than <m>38''</m>, generally <m>39''</m>. This diameter
+        in shorter telescopes is <m>40''</m>, or <m>41''</m>; for Jupiter's light is a
+        little dilated by the unequal refrangibility of the rays,<!-- A stray mark stands above the comma after "rays". --> and this dilatation bears
+        a<!-- The "a" is blotted on the page. --> less ratio to the diameter of Jupiter in the longer and more perfect
+        telescopes than in those which are shorter and less perfect. The times in<!-- "times in" is worn at the line end. -->
+        <!-- page 387 (PDF 393) -->
+        which two satellites, the first and the third, passed over Jupiter's body, were
+        observed, from the beginning of the ingress to the beginning of the egress, and
+        from the complete ingress to the complete egress, with the long telescope. And
+        from the transit of the first satellite, the diameter of Jupiter at its mean
+        distance from the earth came forth <m>37\frac{1}{8}''</m>,<!-- The comma after 37 1/8″ has a speck above it and could be taken for a colon; read as a comma before "and". --> and from the transit of
+        the third <m>37\frac{3}{8}''</m>. There was observed also the time in which the
+        shadow of the first satellite passed over Jupiter's body, and thence the diameter
+        of Jupiter at its mean distance from the earth came out about <m>37''</m>. Let us
+        suppose its diameter to be <m>37\frac{1}{4}''</m> very nearly, and then the
+        greatest elongations of the first, second, third, and fourth satellite will be
+        respectively equal to 5,965, 9,494, 15,141, and 26,63 semi-diameters of Jupiter.
+    </p>
+
+    <!-- Original: Phænomenon II -->
+    <fact xml:id="ch28-phen-2">
+        <title>Phænomenon II</title>
+        <statement>
+            <p>
+                That the circumsaturnal planets, by radii drawn to Saturn's centre,
+                describe areas proportional to the times of description; and that their
+                periodic times, the fixed stars being at rest, are in the sesquiplicate
+                proportion of their distances from its centre.
+            </p>
+        </statement>
+    </fact>
+    <p>
+        For, as <em>Cassini</em> from his own observations has determined, their<!-- The final r of "their" is broken on the page. --> distances
+        from Saturn's centre and their periodic times are as follow.
+    </p>
+
+    <table xml:id="ch28-table-saturn-times">
+        <title>The periodic times of the satellites of Saturn</title>
+        <!-- The page sets the fifth time centred on a second line. -->
+        <tabular>
+            <row>
+                <cell><m>1^{\mathrm{d}}.\ 21^{\mathrm{h}}.\ 18'\ 27''.</m></cell>
+                <cell><m>2^{\mathrm{d}}.\ 17^{\mathrm{h}}.\ 41'\ 22''.</m></cell>
+                <cell><m>4^{\mathrm{d}}.\ 12^{\mathrm{h}}.\ 25'\ 12''.</m></cell>
+                <!-- The 1 of 14 and the full stop after 14″ are worn on the page. -->
+                <cell><m>15^{\mathrm{d}}.\ 22^{\mathrm{h}}.\ 41'\ 14''.</m></cell>
+                <cell><m>79^{\mathrm{d}}.\ 7^{\mathrm{h}}.\ 48'\ 00''.</m></cell>
+            </row>
+        </tabular>
+    </table>
+
+    <table xml:id="ch28-table-saturn-distances">
+        <title>The distances of the satellites from Saturn's centre, in semi-diameters of its ring</title>
+        <tabular>
+            <row>
+                <cell><em>From observations</em></cell>
+                <cell halign="right"><m>1\frac{19}{20}</m>.</cell>
+                <cell halign="right"><m>2\frac{1}{2}</m>.</cell>
+                <cell halign="right"><m>3\frac{1}{2}</m>.</cell>
+                <cell halign="right">8.</cell>
+                <!-- The full stop after 24 is faint. -->
+                <cell halign="right">24.</cell>
+            </row>
+            <row>
+                <cell><em>From the periodic times</em></cell>
+                <cell halign="right">1,93.</cell>
+                <cell halign="right">2,47.</cell>
+                <cell halign="right">3,45.</cell>
+                <cell halign="right">8.</cell>
+                <cell halign="right">23,35.</cell>
+            </row>
+        </tabular>
+    </table>
+
+    <p>
+        The greatest elongation of the fourth satellite from Saturn's centre is commonly
+        determined from the observations to be eight of those semi-diameters very nearly.
+        But the greatest elongation of this satellite from Saturn's centre, when taken
+        with an excellent micrometer in Mr. <em>Huygens'</em> telescope of 123 feet,
+        appeared to be eight semi-diameters and <m>\frac{7}{10}</m> of a semi-diameter. And
+        from this observation and the periodic times the distances of the satellites from
+        Saturn's centre in semi-diameters of the ring are 2,1. 2,69. 3,75. 8,7. and 25,35.
+        The diameter of Saturn observed in the same telescope was found to be to the
+        diameter of the ring as 3 to 7; and the diameter of the ring, <em>May</em>
+        28<ndash/>29, 1719, was found to be <m>43''</m>; and thence the diameter of the ring
+        when Saturn is at its mean distance from the earth is <m>42''</m>, and the diameter
+        of Saturn <m>18''</m>. These things appear so in very long and excellent
+        telescopes, because in such telescopes the apparent magnitudes of the heavenly
+        bodies bear a greater proportion to the dilatation of light in the extremities of
+        those bodies than in shorter telescopes.
+        <!-- page 388 (PDF 394) -->
+        If we, then, reject all the spurious light, the diameter of Saturn will not amount
+        to more than <m>16''</m>.
+    </p>
+
+    <!-- Original: Phænomenon III -->
+    <fact xml:id="ch28-phen-3">
+        <title>Phænomenon III</title>
+        <statement>
+            <p>
+                That the five primary planets, Mercury, Venus, Mars, Jupiter, and Saturn,
+                with their several orbits, encompass the sun.
+            </p>
+        </statement>
+    </fact>
+    <p>
+        That Mercury and Venus revolve about the sun, is evident from their moon-like
+        appearances. When they shine out with a full face, they are, in respect of us,
+        beyond or above the sun; when they appear half full, they are about the same
+        height on one side or other of the sun; when horned, they are below or between us
+        and the sun; and they are sometimes, <em>when directly under</em>, seen like spots
+        traversing the sun's disk. That Mars surrounds the sun, is as plain from its full
+        face when near its conjunction with the sun, and from the gibbous figure which it
+        shews in its quadratures. And the same thing is demonstrable of Jupiter and
+        Saturn, from their appearing full in all situations; for the shadows of their
+        satellites that appear sometimes upon their disks make it plain that the light
+        they shine with is not their own, but borrowed from the sun.
+    </p>
+
+    <!-- Original: Phænomenon IV -->
+    <fact xml:id="ch28-phen-4">
+        <title>Phænomenon IV</title>
+        <statement>
+            <p>
+                That the fixed stars being at rest, the periodic times of the five primary
+                planets, and (whether of the sun about the earth, or) of the earth about
+                the sun, are in the sesquiplicate proportion of their mean distances from
+                the sun.
+            </p>
+        </statement>
+    </fact>
+    <p>
+        This proportion, first observed by <em>Kepler</em>, is now received by all
+        astronomers; for the periodic times are the same, and the dimensions of the orbits
+        are the same, whether the sun revolves about the earth, or the earth about the sun.
+        And as to the measures of the periodic times, all astronomers are agreed about
+        them. But for the dimensions of the orbits, <em>Kepler</em> and
+        <em>Bullialdus</em>, above all others, have determined them from observations with
+        the greatest accuracy; and the mean distances corresponding to the periodic times
+        differ but insensibly from those which they have assigned, and for the most part
+        fall in between them; as we may see from the following table.
+    </p>
+
+    <table xml:id="ch28-table-planet-times">
+        <!-- The caption is italic except for the word "revolving", which the page sets upright. -->
+        <title>The periodic times with respect to the fixed stars, of the planets and earth revolving about the sun, in days and decimal parts of a day</title>
+        <tabular>
+            <row>
+                <cell halign="center"><m>\saturn</m></cell>
+                <cell halign="center"><m>\jupiter</m></cell>
+                <cell halign="center"><m>\mars</m></cell>
+                <cell halign="center"><m>\earth</m></cell>
+                <cell halign="center"><m>\venus</m></cell>
+                <cell halign="center"><m>\mercury</m></cell>
+            </row>
+            <row>
+                <cell>10759,275.</cell>
+                <cell>4332,514.</cell>
+                <cell>686,9785.</cell>
+                <cell>365,2565.</cell>
+                <cell>224,6176.</cell>
+                <cell>87,9692.</cell>
+            </row>
+        </tabular>
+    </table>
+
+    <table xml:id="ch28-table-planet-distances">
+        <title>The mean distances of the planets and of the earth from the sun</title>
+        <!-- The table runs over two pages: Saturn, Jupiter and Mars on page 388, the earth, Venus and Mercury on page 389. -->
+        <!-- The ditto marks (“) in the first column stand for "According", as printed. -->
+        <tabular>
+            <row>
+                <cell/>
+                <cell halign="right"><m>\saturn</m></cell>
+                <cell halign="right"><m>\jupiter</m></cell>
+                <cell halign="right"><m>\mars</m></cell>
+            </row>
+            <row>
+                <!-- The first word is heavily inked on the page. -->
+                <cell>According to <em>Kepler</em></cell>
+                <cell halign="right">951000.</cell>
+                <cell halign="right">519650.</cell>
+                <cell halign="right">152350.</cell>
+            </row>
+            <row>
+                <cell><lq/> to <em>Bullialdus</em></cell>
+                <cell halign="right">954198.</cell>
+                <cell halign="right">522520.</cell>
+                <cell halign="right">152350.</cell>
+            </row>
+            <row>
+                <cell><lq/> to the periodic times</cell>
+                <cell halign="right">954006.</cell>
+                <cell halign="right">520096.</cell>
+                <cell halign="right">152369</cell>
+            </row>
+            <!-- page 389 (PDF 395) -->
+            <row>
+                <cell/>
+                <cell halign="right"><m>\earth</m></cell>
+                <cell halign="right"><m>\venus</m></cell>
+                <cell halign="right"><m>\mercury</m></cell>
+            </row>
+            <row>
+                <cell>According to <em>Kepler</em></cell>
+                <cell halign="right">100000.</cell>
+                <cell halign="right">72400.</cell>
+                <cell halign="right">38806</cell>
+            </row>
+            <row>
+                <cell><lq/> to <em>Bullialdus</em></cell>
+                <cell halign="right">100000.</cell>
+                <cell halign="right">72398.</cell>
+                <cell halign="right">38585</cell>
+            </row>
+            <row>
+                <cell><lq/> to the periodic times</cell>
+                <cell halign="right">100000.</cell>
+                <cell halign="right">72333.</cell>
+                <cell halign="right">38710.</cell>
+            </row>
+        </tabular>
+    </table>
+
+    <p>
+        As to Mercury and Venus, there can be no doubt about their distances from the sun;
+        for they are determined by the elongations of those planets from the sun; and for
+        the distances of the superior planets, all dispute is cut off by the eclipses of
+        the satellites of Jupiter. For by those eclipses the position of the shadow which
+        Jupiter projects is determined; whence we have the heliocentric longitude of
+        Jupiter. And from its heliocentric and geocentric longitudes compared together, we
+        determine its distance.
+    </p>
+
+    <!-- Original: Phænomenon V -->
+    <fact xml:id="ch28-phen-5">
+        <title>Phænomenon V</title>
+        <statement>
+            <p>
+                Then<!-- As printed: "Then"; "That", as every other Phænomenon begins, is meant. --> the primary planets, by radii drawn to the earth, describe areas no
+                wise proportional to the times; but that the areas which they describe by
+                radii drawn to the sun are proportional to the times of description.
+            </p>
+        </statement>
+    </fact>
+    <p>
+        For to the earth they appear sometimes direct, sometimes stationary, nay, and
+        sometimes retrograde. But from the sun they are always seen direct, and to proceed
+        with a motion nearly uniform, that is to say, a little swifter in the perihelion
+        and a little slower in the aphelion distances, so as to maintain an equality in the
+        description of the areas. This a<!-- As printed: "This a noted proposition"; "This is a noted proposition" is meant. --> noted proposition among astronomers, and
+        particularly demonstrable in Jupiter, from the eclipses of his satellites; by the
+        help of which eclipses, as we have said, the heliocentric longitudes of that
+        planet, and its distances from the sun, are determined.
+    </p>
+
+    <!-- Original: Phænomenon VI -->
+    <fact xml:id="ch28-phen-6">
+        <title>Phænomenon VI</title>
+        <statement>
+            <p>
+                That the moon, by a radius drawn to the earth's centre, describes an area
+                proportional to the time of description.
+            </p>
+        </statement>
+    </fact>
+    <p>
+        This we gather from the apparent motion of the moon, compared with its apparent
+        diameter. It is true that the motion of the moon is a little disturbed by the
+        action of the sun: but in laying down these Phænomena I neglect those small and
+        inconsiderable errors.
     </p>
 </chapter>
