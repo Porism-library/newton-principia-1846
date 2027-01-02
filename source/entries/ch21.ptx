@@ -143,7 +143,7 @@
         Let the fluid be distinguished into concentric orbs of equal thickness, by the innumerable spherical superficies BFK, CGL<!-- The B of "BFK" and the L of "CGL" are broken on the page; read from the figure and from page 295. -->: and
         <!-- page 295 (PDF 301) -->
         conceive the force of gravity to act only in the upper superficies of every orb, and the actions to be equal on the equal parts of all the superficies.
-        Therefore the upper superficies AE<!-- As printed: "AE", at the end of the line; the superficies is called AEI above and in the figure. --> is pressed by the single force of its own gravity, by which all the parts of the upper orb, and the second superficies BFK, will (by <xref ref="ch21-proposition-19" text="custom">Prop. XIX</xref>), according to its measure, be equally pressed.
+        Therefore the upper superficies AEI<fn xml:id="ch21-corrected-1">The original prints <q>AE</q>, an apparent typo for <q>AEI</q>. The upper superficies is named AEI a few lines above and in the figure, as the next ones are BFK and CGL.</fn> is pressed by the single force of its own gravity, by which all the parts of the upper orb, and the second superficies BFK, will (by <xref ref="ch21-proposition-19" text="custom">Prop. XIX</xref>), according to its measure, be equally pressed.
         The second superficies BFK is pressed likewise by the force of its own gravity, which, added to the former force, makes the pressure double.
         The third superficies CGL is, according to its measure, acted on by this pressure and the force of its own gravity besides, which makes its pressure triple.
         And in like manner the fourth superficies receives a quadruple pressure, the fifth superficies a quintuple, and so on.
@@ -335,7 +335,7 @@
         <statement>
             <p>
                 Hence if the density of the fluid in two places, as A and E, be given, its density in any other place Q may be collected.
-                With the centre S, and the rectangular asymptotes SQ, SX, describe an hyperbola cutting the perpendiculars AH, EM, QT in <m>a</m>, <m>e</m>, and <m>q</m>, as also the perpendiculars HX, MY, TZ, let fall upon the asypmtote<!-- As printed: "asypmtote", for "asymptote". --> SX, in <m>h</m>, <m>m</m>, and <m>t</m>.
+                With the centre S, and the rectangular asymptotes SQ, SX, describe an hyperbola cutting the perpendiculars AH, EM, QT in <m>a</m>, <m>e</m>, and <m>q</m>, as also the perpendiculars HX, MY, TZ, let fall upon the asymptote<fn xml:id="ch21-corrected-2">The original prints <q>asypmtote</q>, an apparent typo for <q>asymptote</q>.</fn> SX, in <m>h</m>, <m>m</m>, and <m>t</m>.
                 Make the area <m>\mathrm{Y}mt\mathrm{Z}</m> to the given area <m>\mathrm{Y}mh\mathrm{X}</m> as the given area <m>\mathrm{E}eq\mathrm{Q}</m> to the given area <m>\mathrm{E}ea\mathrm{A}</m><!-- The a of "EeaA" is worn and looks like an italic u; the A is broken. Read as "EeaA", as the next sentence prints it. -->; and the line <m>\mathrm{Z}t</m> produced will cut off the line QT proportional to the density.
                 For if the lines SA, SE, SQ are continually proportional, the areas <m>\mathrm{E}eq\mathrm{Q}</m>, <m>\mathrm{E}ea\mathrm{A}</m> will be equal, and thence
                 <!-- page 299 (PDF 305) -->
