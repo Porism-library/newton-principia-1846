@@ -1,0 +1,34 @@
+entry: ch21
+decisions:
+  - pdf_page: 301
+    where: "Prop. XX, demonstration: 'Therefore the upper superficies AE'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Therefore the upper superficies AE'
+    corrected: 'Therefore the upper superficies AEI'
+    prints: '"AE"'
+    means: '"AEI"'
+    reason: 'The upper superficies is named AEI a few lines above and in the figure, as the next ones are BFK and CGL.'
+    note: "the zoom shows a clear 'AE' at the line end, no I; the superficies is AEI on PDF 300 and in the figure, and the parallel names BFK, CGL have three letters. The old 'As printed' comment was replaced by CORRECTED 1"
+  - pdf_page: 304
+    where: "Cor. of Prop. XXI: 'let fall upon the asypmtote SX'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'let fall upon the asypmtote'
+    corrected: 'let fall upon the asymptote'
+    prints: '"asypmtote"'
+    means: '"asymptote"'
+    note: "the zoom shows 'asypmtote' clearly; 'asymptotes' is spelled right two lines above. The old 'As printed' comment was replaced by CORRECTED 2"
+  - pdf_page: 306
+    where: "Prop. XXII, demonstration: 'Suppose several of these terms. and the sum'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "the zoom at 300 dpi shows a clear full stop before a lower-case 'and'. It is a punctuation slip, but the fix is not unique (a comma or a semicolon would do) and it does not change the sense, so it is kept as printed with its existing comment and no correction note"
+summary: "The single reviewer's three findings were checked on the page images. Two slips of the original are sent on for correction: 'AE' for the superficies AEI (PDF 301) and 'asypmtote' (PDF 304). The stray full stop on PDF 306 is kept as printed because the correct mark is not certain and the sense is unaffected. I found no transcription errors."

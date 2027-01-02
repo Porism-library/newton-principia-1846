@@ -1,8 +1,488 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: V. Of the density and compression of fluids; and of hydrostatics -->
 <chapter xml:id="ch21" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 293 (PDF 299): the section begins at the head of the page -->
+    <!-- Original: Section V (printed "SECTION V."; the title is printed in italic, with a final full stop) -->
     <title>Of the density and compression of fluids; and of hydrostatics</title>
+
+    <!-- Original: unnumbered definition, printed with the heading "THE DEFINITION OF A FLUID." in small capitals; the statement is in italic -->
+    <definition xml:id="ch21-definition-fluid">
+        <title>The definition of a fluid</title>
+        <statement>
+            <p>
+                A <term>fluid</term> is any body whose parts yield to any force impressed on it, by yielding, are easily moved among themselves.
+            </p>
+        </statement>
+    </definition>
+
+    <!-- Original: Proposition XIX. Theorem XIV (printed without a full stop after "XIV") -->
+    <proposition xml:id="ch21-proposition-19">
+        <title>Theorem XIV</title>
+        <statement>
+            <p>
+                All the parts of a homogeneous and unmoved fluid included in any unmoved vessel, and compressed on every side (setting aside the consideration of condensation, gravity, and all centripetal forces), will be equally pressed on every side, and remain in their places without any motion arising from that pressure.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 293 (PDF 299), set at the right of the text of Case 1 -->
+    <figure xml:id="ch21-figure-1">
+        <caption/>
+        <image source="ch21-figure-1" width="30%">
+            <description>
+                <p>
+                    A circle, the spherical vessel ABC, with A at the top, B at the left and C at the lower right.
+                    Inside it, near the top, a small dotted circle, the spherical part EF, with E at its left and F at its right.
+                    At the left, a very small circle marked D.
+                    At the right, a dotted four-sided figure GHI, with G near the upper right of the vessel, H towards the middle and I near the lower right.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Case 1 (printed in small capitals, "Case 1.") -->
+    <paragraphs xml:id="ch21-proposition-19-case-1">
+        <title>Case 1</title>
+        <p>
+            Let a fluid be included in the spherical vessel ABC, and uniformly compressed on every side: I say, that no part of it will be moved by that pressure.
+            For if any part, as D, be moved, all such parts at the same distance from the centre on every side must necessarily be moved at the same time by a like motion; because the pressure of them all is similar and equal; and all other motion is excluded that does not arise from that pressure.
+            But if these parts come all of them nearer to the centre, the fluid must be condensed towards the centre, contrary to the supposition.
+            If they recede from it, the fluid must be condensed towards the circumference; which is also contrary to the supposition.
+            Neither can they move in any one direction retaining their distance from the centre, because for the same reason, they may move in a contrary direction; but the same part cannot be moved contrary ways at the same time.
+            Therefore no part of the fluid will be moved from its place.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 2 -->
+    <paragraphs xml:id="ch21-proposition-19-case-2">
+        <title>Case 2</title>
+        <p>
+            I say now, that all the spherical parts of this fluid are equally pressed on every side.
+            For let EF be a spherical part of the fluid; if this be not pressed equally on every side, augment the lesser pressure till it be pressed equally on every side; and its parts (by <xref ref="ch21-proposition-19-case-1" text="custom">Case 1</xref>) will remain in their places.
+            But before the increase of the pressure, they would remain in their places (by <xref ref="ch21-proposition-19-case-1" text="custom">Case 1</xref>); and by the addition of a new pressure they will be moved, by the <xref ref="ch21-definition-fluid" text="custom">definition of a fluid</xref>, from those places.
+            Now these two conclusions contradict each other.
+            Therefore it was false to say that the sphere EF was not pressed equally on every side.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 3 -->
+    <paragraphs xml:id="ch21-proposition-19-case-3">
+        <title>Case 3</title>
+        <p>
+            I say besides, that different spherical parts have equal pressures.
+            For the contiguous spherical parts press each other mutually and equally in the point of contact (by <xref ref="ch2-law-3" text="custom">Law III</xref>).
+            But (by <xref ref="ch21-proposition-19-case-2" text="custom">Case 2</xref>) they are pressed on every side with the same force.
+            Therefore any two spherical parts not
+            <!-- page 294 (PDF 300) -->
+            contiguous, since an intermediate spherical part can touch both, will be pressed with the same force.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 4 -->
+    <paragraphs xml:id="ch21-proposition-19-case-4">
+        <title>Case 4</title>
+        <p>
+            I say now, that all the parts of the fluid are every where pressed equally.
+            For any two parts may be touched by spherical parts in any points whatever; and there they will equally press those spherical parts (by <xref ref="ch21-proposition-19-case-3" text="custom">Case 3</xref>), and are reciprocally equally pressed by them (by <xref ref="ch2-law-3" text="custom">Law III</xref>).
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 5 -->
+    <paragraphs xml:id="ch21-proposition-19-case-5">
+        <title>Case 5</title>
+        <p>
+            Since, therefore, any part GHI of the fluid is inclosed by the rest of the fluid as in a vessel, and is equally pressed on every side; and also its parts equally press one another, and are at rest among themselves; it is manifest that all the parts of any fluid as GHI, which is pressed equally on every side, do press each other mutually and equally, and are at rest among themselves.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 6 -->
+    <paragraphs xml:id="ch21-proposition-19-case-6">
+        <title>Case 6</title>
+        <p>
+            Therefore if that fluid be included in a vessel of a yielding substance, or that is not rigid, and be not equally pressed on every side, the same will give way to a stronger pressure, by the <xref ref="ch21-definition-fluid" text="custom">Definition of fluidity</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 7 -->
+    <paragraphs xml:id="ch21-proposition-19-case-7">
+        <title>Case 7</title>
+        <p>
+            And therefore, in an inflexible or rigid vessel, a fluid will not sustain a stronger pressure on one side than on the other, but will give way to it, and that in a moment of time; because the rigid side of the vessel does not follow the yielding liquor.
+            But the fluid, by thus yielding, will press against the opposite side, and so the pressure will tend on every side to equality.
+            And because the fluid, as soon as it endeavours to recede from the part that is most pressed, is withstood by the resistance of the vessel on the opposite side, the pressure will on every side be reduced to equality, in a moment of time, without any local motion: and from thence the parts of the fluid (by <xref ref="ch21-proposition-19-case-5" text="custom">Case 5</xref>) will press each other mutually and equally, and be at rest among themselves.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Cor. (of Proposition XIX) -->
+    <corollary xml:id="ch21-proposition-19-corollary">
+        <statement>
+            <p>
+                Whence neither will a motion of the parts of the fluid among themselves be changed by a pressure communicated to the external superficies, except so far as either the figure of the superficies may be somewhere altered, or that all the parts of the fluid, by pressing one another more intensely or remissly, may slide with more or less difficulty among themselves.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition XX. Theorem XV. -->
+    <proposition xml:id="ch21-proposition-20">
+        <title>Theorem XV</title>
+        <statement>
+            <p>
+                If all the parts of a spherical fluid, homogeneous at equal distances from the centre, lying on a spherical concentric bottom, gravitate towards the centre of the whole, the bottom will sustain the weight of a cylinder, whose base is equal to the superficies of the bottom, and whose altitude is the same with that of the incumbent fluid.
+            </p>
+        </statement>
+    </proposition>
+
     <p>
-        Not yet transcribed (printed pages 293-303).
+        Let DHM be the superficies of the bottom, and AEI the upper superficies of the fluid.
+        Let the fluid be distinguished into concentric orbs of equal thickness, by the innumerable spherical superficies BFK, CGL<!-- The B of "BFK" and the L of "CGL" are broken on the page; read from the figure and from page 295. -->: and
+        <!-- page 295 (PDF 301) -->
+        conceive the force of gravity to act only in the upper superficies of every orb, and the actions to be equal on the equal parts of all the superficies.
+        Therefore the upper superficies AEI<fn xml:id="ch21-corrected-1">The original prints <q>AE</q>, an apparent typo for <q>AEI</q>. The upper superficies is named AEI a few lines above and in the figure, as the next ones are BFK and CGL.</fn> is pressed by the single force of its own gravity, by which all the parts of the upper orb, and the second superficies BFK, will (by <xref ref="ch21-proposition-19" text="custom">Prop. XIX</xref>), according to its measure, be equally pressed.
+        The second superficies BFK is pressed likewise by the force of its own gravity, which, added to the former force, makes the pressure double.
+        The third superficies CGL is, according to its measure, acted on by this pressure and the force of its own gravity besides, which makes its pressure triple.
+        And in like manner the fourth superficies receives a quadruple pressure, the fifth superficies a quintuple, and so on.
+        Therefore the pressure acting on every superficies is not as the solid quantity of the incumbent fluid, but as the number of the orbs reaching to the upper surface of the fluid; and is equal to the gravity of the lowest orb multiplied by the number of orbs: that is, to the gravity of a solid whose ultimate ratio to the cylinder above-mentioned (when the number of the orbs is increased and their thickness diminished, <foreign xml:lang="la">ad infinitum</foreign>, so that the action of gravity from the lowest superficies to the uppermost may become continued) is the ratio of equality.
+        Therefore the lowest superficies sustains the weight of the cylinder above determined.
+        Q.E.D.
+        And by a like reasoning the Proposition will be evident, where the gravity of the fluid decreases in any assigned ratio of the distance from the centre, and also where the fluid is more rare above and denser below.
+        Q.E.D.
     </p>
+
+    <!-- Original: unnumbered diagram, page 295 (PDF 301), set at the right of the text -->
+    <figure xml:id="ch21-figure-2">
+        <caption/>
+        <image source="ch21-figure-2" width="38%">
+            <description>
+                <p>
+                    Four concentric circles about the centre S: the innermost drawn solid, the three outer ones dotted, the outermost partly broken.
+                    A vertical line runs up from S through the tops of all four circles, where D, C, B and A are marked from the inside outwards.
+                    At the lower left the circles are marked H, G, F and E from the inside outwards, and at the lower right M, L, K and I.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. 1 (of Proposition XX) -->
+    <corollary xml:id="ch21-proposition-20-corollary-1">
+        <statement>
+            <p>
+                Therefore the bottom is not pressed by the whole weight of the incumbent fluid, but only sustains that part of it which is described in the Proposition; the rest of the weight being sustained archwise by the spherical figure of the fluid.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition XX) -->
+    <corollary xml:id="ch21-proposition-20-corollary-2">
+        <statement>
+            <p>
+                The quantity of the pressure is the same always at equal distances from the centre, whether the superficies pressed be parallel to the horizon, or perpendicular, or oblique; or whether the fluid, continued upwards from the compressed superficies, rises perpendicularly in a rectilinear direction, or creeps obliquely through crooked cavities and canals, whether those passages be regular or irregular, wide or narrow.
+                That the pressure is not altered by any of these circumstances, may be collected by applying the demonstration of this Theorem to the several cases of fluids.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition XX) -->
+    <corollary xml:id="ch21-proposition-20-corollary-3">
+        <statement>
+            <p>
+                From the same demonstration it may also be collected (by <xref ref="ch21-proposition-19" text="custom">Prop. XIX</xref>), that the parts of a heavy fluid acquire no motion among themselves by the pressure of the incumbent weight, except that motion which arises from condensation.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- page 296 (PDF 302) -->
+    <!-- Original: Cor. 4 (of Proposition XX) -->
+    <corollary xml:id="ch21-proposition-20-corollary-4">
+        <statement>
+            <p>
+                And therefore if another body of the same specific gravity, incapable of condensation, be immersed in this fluid, it will acquire no motion by the pressure of the incumbent weight: it will neither descend nor ascend, nor change its figure.
+                If it be spherical, it will remain so, notwithstanding the pressure; if it be square, it will remain square; and that, whether it be soft or fluid; whether it swims freely in the fluid, or lies at the bottom.
+                For any internal part of a fluid is in the same state with the submersed body; and the case of all submersed bodies that have the same magnitude, figure, and specific gravity, is alike.
+                If a submersed body, retaining its weight, should dissolve and put on the form of a fluid, this body, if before it would have ascended, descended, or from any pressure assume a new figure, would now likewise ascend, descend, or put on a new figure; and that, because its gravity and the other causes of its motion remain.
+                But (by <xref ref="ch21-proposition-19-case-5" text="custom">Case 5, Prop. XIX</xref>)<!-- The closing bracket is broken on the page. --> it would now be at rest, and retain its figure.
+                Therefore also in the former case.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 5 (of Proposition XX) -->
+    <corollary xml:id="ch21-proposition-20-corollary-5">
+        <statement>
+            <p>
+                Therefore a body that is specifically heavier than a fluid contiguous to it will sink; and that which is specifically lighter will ascend, and attain so much motion and change of figure as that excess or defect of gravity is able to produce.
+                For that excess or defect is the same thing as an impulse, by which a body, otherwise <foreign xml:lang="la">in equilibrio</foreign> with the parts of the fluid, is acted on; and may be compared with the excess or defect of a weight in one of the scales of a balance.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 6 (of Proposition XX) -->
+    <corollary xml:id="ch21-proposition-20-corollary-6">
+        <statement>
+            <p>
+                Therefore bodies placed in fluids have a twofold gravity<!-- The colon after "gravity" is worn: only its lower dot shows clearly. -->: the one true and absolute, the other apparent, vulgar, and comparative.
+                <term>Absolute gravity</term> is the whole force with which the body tends downwards; <term>relative and vulgar gravity</term> is the excess of gravity with which the body tends downwards more than the ambient fluid.
+                By the first kind of gravity the parts of all fluids and bodies gravitate in their proper places; and therefore their weights taken together compose the weight of the whole.
+                For the whole taken together is heavy, as may be experienced in vessels full of liquor; and the weight of the whole is equal to the weights of all the parts, and is therefore composed of them.
+                By the other kind of gravity bodies do not gravitate in their places; that is, compared with one another, they do not preponderate, but, hindering one another's endeavours to descend, remain in their proper places, as if they were not heavy.
+                Those things which are in the air, and do not preponderate, are commonly looked on as not heavy.
+                Those which do preponderate are commonly reckoned heavy, in as much as they are not sustained by the weight of the air.
+                The common weights are nothing else but the excess of the true weights above the weight of the air.
+                Hence also, vulgarly, those things are called <term>light</term> which are less heavy, and, by yielding to the preponderating air, mount upwards.
+                But these are only comparatively light,<!-- The letters "ht," of "light," are lost in a blot on the page; only "lig" shows. --> and not truly so, because they<!-- The t of "they" is broken at the start of the line. --> descend <foreign xml:lang="la">in vacuo</foreign>.
+                Thus, in water, bodies which,<!-- The letters "wh" of "which" are lost in a blot on the page; only "ich," shows. --> by their greater or
+                <!-- page 297 (PDF 303) -->
+                less gravity, descend or ascend, are comparatively and apparently heavy or light; and their comparative and apparent gravity or levity is the excess or defect by which their true gravity either exceeds the gravity of the water or is exceeded by it.
+                But those things which neither by preponderating descend, nor, by yielding to the preponderating fluid, ascend, although by their true weight they do increase the weight of the whole, yet comparatively, and in the sense of the vulgar, they do not gravitate in the water.
+                For these cases are alike demonstrated.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 7 (of Proposition XX) -->
+    <corollary xml:id="ch21-proposition-20-corollary-7">
+        <statement>
+            <p>
+                These things which have been demonstrated concerning gravity take place in any other centripetal forces.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 8 (of Proposition XX) -->
+    <corollary xml:id="ch21-proposition-20-corollary-8">
+        <statement>
+            <p>
+                Therefore if the medium in which any body moves be acted on either by its own gravity, or by any other centripetal force, and the body be urged more powerfully by the same force; the difference of the forces is that very motive force, which, in the foregoing Propositions, I have considered as a centripetal force.
+                But if the body be more lightly urged by that force, the difference of the forces becomes a centrifugal force, and is to be considered as such.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 9 (of Proposition XX) -->
+    <corollary xml:id="ch21-proposition-20-corollary-9">
+        <statement>
+            <p>
+                But since fluids by pressing the included bodies do not change their external figures, it appears also (by <xref ref="ch21-proposition-19-corollary" text="custom">Cor. Prop. XIX</xref>) that they will not change the situation of their internal parts in relation to one another; and therefore if animals were immersed therein, and that all sensation did arise from the motion of their parts, the fluid will neither hurt the immersed bodies, nor excite any sensation, unless so far as those bodies may be condensed by the compression.
+                And the case is the same of any system of bodies encompassed with a compressing fluid.
+                All the parts of the system will be agitated with the same motions as if they were placed in a vacuum, and would only retain their comparative gravity; unless so far as the fluid may somewhat resist their motions, or be requisite to conglutinate them by compression.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition XXI. Theorem XVI. -->
+    <proposition xml:id="ch21-proposition-21">
+        <title>Theorem XVI</title>
+        <statement>
+            <p>
+                Let the density of any fluid be proportional to the compression, and its parts be attracted downwards by a centripetal force reciprocally proportional to the distances from the centre: I say, that, if those distances be taken continually proportional, the densities of the fluid at the same distances will be also continually proportional.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let ATV denote the spherical bottom of the fluid, S the centre, SA, SB, SC, SD, SE, SF, &amp;c., distances continually proportional.
+        Erect the perpendiculars AH, BI, CK, DL, EM, FN, &amp;c., which shall be as the densities of the medium in the places A, B, C, D, E, F; and the specific gravities in those places will be as <m>\frac{\mathrm{AH}}{\mathrm{AS}}, \frac{\mathrm{BI}}{\mathrm{BS}}, \frac{\mathrm{CK}}{\mathrm{CS}}</m>, &amp;c., or, which is all one, as
+        <!-- page 298 (PDF 304) -->
+        <m>\frac{\mathrm{AH}}{\mathrm{AB}}, \frac{\mathrm{BI}}{\mathrm{BC}}, \frac{\mathrm{CK}}{\mathrm{CD}}</m>, &amp;c.
+        Suppose, first, these gravities to be uniformly continued from A to B, from B to C, from C to D, &amp;c., the decrements in the points B, C, D, &amp;c., being taken by steps.
+        And these gravities drawn into the altitudes AB, BC, CD, &amp;c., will give the pressures AH, BI, CK, &amp;c., by which the bottom ATV is acted on (by <xref ref="ch21-proposition-20" text="custom">Theor. XV</xref>).
+        Therefore the particle A sustains all the pressures AH, BI, CK, DL, &amp;c., proceeding <foreign xml:lang="la">in infinitum</foreign>; and the particle B sustains the pressures of all but the first AH; and the particle C all but the two first AH, BI; and so on: and therefore the density AH of the first particle A is to the density BI of the second particle B as the sum of all <m>\mathrm{AH} + \mathrm{BI} + \mathrm{CK} + \mathrm{DL}</m>, <foreign xml:lang="la">in infinitum</foreign>, to the sum of all <m>\mathrm{BI} + \mathrm{CK} + \mathrm{DL}</m>, &amp;c.
+        And BI the density of the second particle B is to CK the density of the third C, as the sum of all <m>\mathrm{BI} + \mathrm{CK} + \mathrm{DL}</m>, &amp;c., to the sum of all <m>\mathrm{CK} + \mathrm{DL}</m>, &amp;c.
+        Therefore these sums are proportional to their differences AH, BI, CK, &amp;c., and therefore continually proportional (by <xref ref="ch17-lemma-1" text="custom">Lem. 1 of this Book</xref>); and therefore the differences AH, BI, CK, &amp;c., proportional to the sums, are also continually proportional.
+        Wherefore since the densities in the places A, B, C, &amp;c., are as AH, BI, CK, &amp;c., they will also be continually proportional.
+        Proceed intermissively, and, <foreign xml:lang="la">ex æquo</foreign>, at the distances SA, SC, SE, continually proportional, the densities AH, CK, EM will be continually proportional.
+        And by the same reasoning, at any distances SA, SD, SG, continually proportional, the densities AH, DL, GO, will be continually proportional.
+        Let now the points A, B, C, D, E, &amp;c., coincide, so that the progression of the specific gravities from the bottom A to the top of the fluid may be made continual; and at any distances SA, SD, SG, continually proportional, the densities AH, DL, GO, being all along continually proportional, will still remain continually proportional.
+        Q.E.D.
+    </p>
+
+    <!-- Original: unnumbered diagram, page 298 (PDF 304), set at the left of the text at the head of the page -->
+    <figure xml:id="ch21-figure-3">
+        <caption/>
+        <image source="ch21-figure-3" width="26%">
+            <description>
+                <p>
+                    A circle, the spherical bottom ATV, with T at its left, V at its right and the centre S inside it.
+                    A vertical line rises from S through A, at the top of the circle, and on upwards through B, C, D, E, F and G, marked at its left.
+                    From each of these points a short horizontal perpendicular runs to the right, ending at H, I, K, L, M, N and O; the perpendiculars grow shorter upwards, AH being the longest and GO the shortest.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: unnumbered diagram, page 298 (PDF 304), set at the left of the text of the Corollary -->
+    <figure xml:id="ch21-figure-4">
+        <caption/>
+        <image source="ch21-figure-4" width="26%">
+            <description>
+                <p>
+                    Two rectangular asymptotes meeting at S: one vertical, rising through A, E and Q, and one horizontal, running to the right through Z, Y and X.
+                    A hyperbola comes down from the top and runs off to the right.
+                    Horizontal perpendiculars run from Q, E and A to T, M and H, cutting the hyperbola at <m>q</m>, <m>e</m> and <m>a</m>.
+                    From T, M and H vertical perpendiculars run down to Z, Y and X, cutting the hyperbola at <m>t</m>, <m>m</m> and <m>h</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. (of Proposition XXI) -->
+    <corollary xml:id="ch21-proposition-21-corollary">
+        <statement>
+            <p>
+                Hence if the density of the fluid in two places, as A and E, be given, its density in any other place Q may be collected.
+                With the centre S, and the rectangular asymptotes SQ, SX, describe an hyperbola cutting the perpendiculars AH, EM, QT in <m>a</m>, <m>e</m>, and <m>q</m>, as also the perpendiculars HX, MY, TZ, let fall upon the asymptote<fn xml:id="ch21-corrected-2">The original prints <q>asypmtote</q>, an apparent typo for <q>asymptote</q>.</fn> SX, in <m>h</m>, <m>m</m>, and <m>t</m>.
+                Make the area <m>\mathrm{Y}mt\mathrm{Z}</m> to the given area <m>\mathrm{Y}mh\mathrm{X}</m> as the given area <m>\mathrm{E}eq\mathrm{Q}</m> to the given area <m>\mathrm{E}ea\mathrm{A}</m><!-- The a of "EeaA" is worn and looks like an italic u; the A is broken. Read as "EeaA", as the next sentence prints it. -->; and the line <m>\mathrm{Z}t</m> produced will cut off the line QT proportional to the density.
+                For if the lines SA, SE, SQ are continually proportional, the areas <m>\mathrm{E}eq\mathrm{Q}</m>, <m>\mathrm{E}ea\mathrm{A}</m> will be equal, and thence
+                <!-- page 299 (PDF 305) -->
+                the areas <m>\mathrm{Y}mt\mathrm{Z}</m>, <m>\mathrm{X}hm\mathrm{Y}</m>, proportional to them, will be also equal; and the lines SX, SY, SZ, that is, AH, EM, QT continually proportional, as they ought to be.
+                And if the lines SA, SE, SQ, obtain any other order in the series of continued proportionals, the lines AH, EM, QT, because of the proportional hyperbolic areas, will obtain the same order in another series of quantities continually proportional.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition XXII. Theorem XVII. (printed without a full stop after "XXII") -->
+    <proposition xml:id="ch21-proposition-22">
+        <title>Theorem XVII</title>
+        <statement>
+            <p>
+                Let the density of any fluid be proportional to the compression, and its parts be attracted downwards by a gravitation reciprocally proportional to the squares of the distances from the centre: I say, that if the distances be taken in harmonic progression, the densities of the fluid at those distances will be in a geometrical progression.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 299 (PDF 305), set at the right of the text -->
+    <figure xml:id="ch21-figure-5">
+        <caption/>
+        <image source="ch21-figure-5" width="53%">
+            <description>
+                <p>
+                    Two asymptotes meeting at the centre S: one vertical, rising through A, B, C, D and E, and one horizontal, running to the right through <m>z</m>, <m>y</m>, <m>x</m>, <m>w</m>, <m>u</m> and <m>t</m>.
+                    Horizontal perpendiculars run from A, B, C, D and E to H, I, K, L and M, and one from a point above E to N; they grow shorter upwards.
+                    From H, I, K, L, M and N vertical lines run down to <m>t</m>, <m>u</m>, <m>w</m>, <m>x</m>, <m>y</m> and <m>z</m>.
+                    A hyperbola comes down from the top left, cutting the horizontal perpendiculars at <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> and <m>e</m>, and runs off to the right, close above the horizontal asymptote, cutting the vertical lines at <m>n</m>, <m>m</m>, <m>l</m>, <m>k</m>, <m>i</m> and <m>h</m>.
+                    Below the hyperbola short horizontal lines mark the small rectangles at <m>r</m>, <m>q</m> and <m>p</m>, with a dotted line from <m>p</m> to <m>h</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let S denote the centre, and SA, SB, SC, SD, SE, the distances in geometrical progression.
+        Erect the perpendiculars AH, BI, CK, &amp;c., which shall be as the densities of the fluid in the places A, B, C, D, E, &amp;c., and the specific gravities thereof in those places will be as <m>\frac{\mathrm{AH}}{\mathrm{SA}^2}, \frac{\mathrm{BI}}{\mathrm{SB}^2}, \frac{\mathrm{CK}}{\mathrm{SC}^2}</m>, &amp;c.
+        Suppose these gravities to be uniformly continued, the first from A to B, the second from B to C, the third from C to D, &amp;c.
+        And these drawn into the altitudes AB, BC, CD, DE, &amp;c., or, which is the same thing, into the distances SA, SB, SC, &amp;c., proportional to those altitudes, will give <m>\frac{\mathrm{AH}}{\mathrm{SA}}, \frac{\mathrm{BI}}{\mathrm{SB}}, \frac{\mathrm{CK}}{\mathrm{SC}}</m>, &amp;c. the exponents of the pressures.
+        Therefore since the densities are as the sums of those pressures, the differences <m>\mathrm{AH} - \mathrm{BI}</m>, <m>\mathrm{BI} - \mathrm{CK}</m>, &amp;c., of the<!-- The e of "the" is broken at the end of the line. --> densities will be as the differences of those sums <m>\frac{\mathrm{AH}}{\mathrm{SA}}, \frac{\mathrm{BI}}{\mathrm{SB}}, \frac{\mathrm{CK}}{\mathrm{SC}}</m>, &amp;c.<!-- The bar of the third fraction is not visible on the page. -->
+        With the centre S, and the asymptotes SA, <m>\mathrm{S}x</m>, describe any hyperbola, cutting the perpendiculars AH, BI, CK, &amp;c., in <m>a</m>, <m>b</m>, <m>c</m>, &amp;c., and the perpendiculars <m>\mathrm{H}t</m>, <m>\mathrm{I}u</m>, <m>\mathrm{K}w</m>, let fall upon the asymptote <m>\mathrm{S}x</m>, in <m>h</m>, <m>i</m>, <m>k</m>; and the differences of the densities <m>tu</m>, <m>uw</m>, &amp;c., will be as <m>\frac{\mathrm{AH}}{\mathrm{SA}}, \frac{\mathrm{BI}}{\mathrm{SB}}</m>, &amp;c.
+        And the rectangles <m>tu \times th</m>, <m>uw \times ui</m>, &amp;c., or <m>tp</m>, <m>uq</m>, &amp;c., as <m>\frac{\mathrm{AH} \times th}{\mathrm{SA}}, \frac{\mathrm{BI} \times ui}{\mathrm{SB}}</m>, &amp;c., that is, as <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, &amp;c.
+        For, by the nature of the hyperbola, SA is to AH or <m>\mathrm{S}t</m> as <m>th</m> to <m>\mathrm{A}a</m><!-- The a of "Aa" is broken on the page and looks like a c. -->, and therefore <m>\frac{\mathrm{AH} \times th}{\mathrm{SA}}</m> is equal to <m>\mathrm{A}a</m>.
+        And, by a like
+        <!-- page 300 (PDF 306) -->
+        reasoning, <m>\frac{\mathrm{BI} \times ui}{\mathrm{SB}}</m> is equal to <m>\mathrm{B}b</m>, &amp;c.
+        But <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m>, &amp;c., are continually proportional, and therefore proportional to their differences <m>\mathrm{A}a - \mathrm{B}b</m>, <m>\mathrm{B}b - \mathrm{C}c</m>, &amp;c., therefore the rectangles <m>tp</m>, <m>uq</m>, &amp;c., are proportional to those differences; as also the sums of the rectangles <m>tp + uq</m>, or <m>tp + uq + wr</m> to the sums of the differences <m>\mathrm{A}a - \mathrm{C}c</m> or <m>\mathrm{A}a - \mathrm{D}d</m>.
+        Suppose several of these terms.<!-- As printed: a full stop after "terms", where the sentence runs on; a comma seems meant. --> and the sum of all the differences, as <m>\mathrm{A}a - \mathrm{F}f</m>, will be proportional to the sum of all the rectangles, as <m>zthn</m>.
+        Increase the number of terms, and diminish the distances of the points A, B, C, &amp;c., <foreign xml:lang="la">in infinitum</foreign>, and those rectangles will become equal to the hyperbolic area <m>zthn</m>, and therefore the difference <m>\mathrm{A}a - \mathrm{F}f</m> is proportional to this area.
+        Take now any distances, as SA, SD, SF, in harmonic progression, and the differences <m>\mathrm{A}a - \mathrm{D}d</m>, <m>\mathrm{D}d - \mathrm{F}f</m> will be equal; and therefore the areas <m>thlx</m>, <m>xlnz</m>, proportional to those differences will be equal among themselves, and the densities <m>\mathrm{S}t</m>, <m>\mathrm{S}x</m>, <m>\mathrm{S}z</m>, that is, AH, DL, FN, continually proportional.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. (of Proposition XXII) -->
+    <corollary xml:id="ch21-proposition-22-corollary">
+        <statement>
+            <p>
+                Hence if any two densities of the fluid, as AH and BI, be given, the area <m>thiu</m>, answering to their difference <m>tu</m>, will be given; and thence the density FN will be found at any height SF, by taking the area <m>thnz</m> to that given area <m>thiu</m> as the difference <m>\mathrm{A}a - \mathrm{F}f</m> to the difference <m>\mathrm{A}a - \mathrm{B}b</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Scholium (unnumbered) -->
+    <remark xml:id="ch21-scholium-1">
+        <title>Scholium</title>
+        <p>
+            By a like reasoning it may be proved, that if the gravity of the particles of a fluid be diminished in a triplicate ratio of the distances from the centre; and the reciprocals of the squares of the distances SA, SB, SC, &amp;c., (namely, <m>\frac{\mathrm{SA}^3}{\mathrm{SA}^2}, \frac{\mathrm{SA}^3}{\mathrm{SB}^2}, \frac{\mathrm{SA}^3}{\mathrm{SC}^2}</m>) be taken in an arithmetical progression, the densities AH, BI, CK, &amp;c., will be in a geometrical progression.
+            And if the gravity be diminished in a quadruplicate ratio of the distances, and the reciprocals of the cubes of the distances (as <m>\frac{\mathrm{SA}^4}{\mathrm{SA}^3}, \frac{\mathrm{SA}^4}{\mathrm{SB}^3}, \frac{\mathrm{SA}^4}{\mathrm{SC}^3}</m>, &amp;c.,) be taken in arithmetical progression, the densities AH, BI, CK, &amp;c., will be in geometrical progression.
+            And so <foreign xml:lang="la">in infinitum</foreign>.
+            Again; if the gravity of the particles of the fluid be the same at all distances, and the distances be in arithmetical progression, the densities will be in a geometrical progression as Dr. <em>Halley</em> has found.
+            If the gravity be as the distance, and the squares of the distances be in arithmetical progression, the densities will be in geometrical progression.
+            And so <foreign xml:lang="la">in infinitum</foreign>.
+            These things will be so, when the density of the fluid condensed by compression is as the force of compression; or, which is the same thing, when the space possessed by the fluid is reciprocally as this force.
+            Other laws of condensation may be supposed, as that the cube of the compressing force may be as the biquadrate of the
+            <!-- page 301 (PDF 307) -->
+            density; or the triplicate ratio of the force the same with the quadruplicate ratio of the density: in which case, if the gravity be reciprocally as the square of the distance from the centre, the density will be reciprocally as the cube of the distance.
+            Suppose that the cube of the compressing force be as the quadrato-cube of the density; and if the gravity be reciprocally as the square of the distance, the density will be reciprocally in a sesquiplicate ratio of the distance.
+            Suppose the compressing force to be in a duplicate ratio of the density, and the gravity reciprocally in a duplicate ratio of the distance, and the density will be reciprocally as the distance.
+            To run over all the cases that might be offered would be tedious.
+            But as to our own air, this is certain from experiment, that its density is either accurately, or very nearly at least, as the compressing force; and therefore the density of the air in the atmosphere of the earth is as the weight of the whole incumbent air, that is, as the height of the mercury in the barometer.
+        </p>
+    </remark>
+
+    <!-- Original: Proposition XXIII. Theorem XVIII. -->
+    <proposition xml:id="ch21-proposition-23">
+        <title>Theorem XVIII</title>
+        <statement>
+            <p>
+                If a fluid be composed of particles mutually flying each other, and the density be as the compression, the centrifugal forces of the particles will be reciprocally proportional to the distances of their centres.
+                And, <foreign xml:lang="la">vice versa</foreign>, particles flying each other, with forces that are reciprocally proportional to the distances of their centres, compose an elastic fluid, whose density is as the compression.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 301 (PDF 307), set at the right of the text -->
+    <figure xml:id="ch21-figure-6">
+        <caption/>
+        <image source="ch21-figure-6" width="27%">
+            <description>
+                <p>
+                    Two cubes drawn in perspective, a greater one above and a lesser one below.
+                    The greater cube ACE has A at its upper left front corner, E at its upper right back corner, D and C at the lower corners of its front face, and B at the upper right of the front face; a dotted horizontal line FG runs across the front face through its middle, and on to H on the right side face.
+                    A dotted square DP marks the lower left part of the front face, P at its upper right corner.
+                    The lesser cube has <m>a</m> at its upper left front corner, <m>e</m> at its upper right back corner, <m>d</m> and <m>c</m> at the lower corners of its front face, and <m>b</m> at the upper right of the front face; a dotted line <m>fg</m> runs across its front face and on to <m>h</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let the fluid be supposed to be included in a cubic space ACE, and then to be reduced by compression into a lesser cubic space <m>ace</m>; and the distances of the particles retaining a like situation with respect to each other in both the spaces, will be as the sides AB, <m>ab</m> of the cubes; and the densities of the mediums will be reciprocally as the containing spaces <m>\mathrm{AB}^3</m>, <m>ab^3</m>.
+        In the plane side of the greater cube ABCD take the square DP equal to the plane side <m>db</m> of the lesser cube: and, by the supposition, the pressure with which the square DP urges the inclosed fluid will be to the pressure with which that square <m>db</m> urges the inclosed fluid as the densities of the mediums are to each other, that is, as <m>ab^3</m> to <m>\mathrm{AB}^3</m>.
+        But the pressure with which the square DB urges the included fluid is to the pressure with which the square DP urges the same fluid as the square DB to the square DP, that is, as <m>\mathrm{AB}^2</m> to <m>ab^2</m>.
+        Therefore, <foreign xml:lang="la">ex æquo</foreign>, the pressure with which the square DB urges the fluid is to the pressure with which the square <m>db</m> urges the fluid as <m>ab</m> to AB.
+        Let the planes FGH, <m>fgh</m>, be drawn through the middles of the two cubes, and divide the fluid into two parts.
+        These parts will press each other mutually with the same forces with which they
+        <!-- page 302 (PDF 308) -->
+        are themselves pressed by the planes AC, <m>ac</m>, that is, in the proportion of <m>ab</m> to AB: and therefore the centrifugal forces by which these pressures are sustained are in the same ratio.
+        The number of the particles being equal, and the situation alike, in both cubes, the forces which all the particles exert, according to the planes FGH, <m>fgh</m>, upon all, are as the forces which each exerts on each.
+        Therefore the forces which each exerts on each, according to the plane FGH in the greater cube, are to the forces which each exerts on each, according to the plane <m>fgh</m> in the lesser cube, as <m>ab</m> to AB, that is, reciprocally as the distances of the particles from each other.
+        Q.E.D.
+    </p>
+
+    <p>
+        And, <foreign xml:lang="la">vice versa</foreign>, if the forces of the single particles are reciprocally as the distances, that is, reciprocally as the sides of the cubes AB, <m>ab</m>; the sums of the forces will be in the same ratio, and the pressures of the sides DB<!-- The D of "DB" is broken at the start of the line. -->, <m>db</m> as the sums of the forces; and the pressure of the square DP to the pressure of the side DB as <m>ab^2</m> to <m>\mathrm{AB}^2</m>.
+        And, <foreign xml:lang="la">ex æquo</foreign>, the pressure of the square DP to the pressure of the side <m>db</m> as <m>ab^3</m> to <m>\mathrm{AB}^3</m>; that is, the force of compression in the one to the force of compression in the other as the density in the former to the density in the latter.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Scholium (unnumbered) -->
+    <remark xml:id="ch21-scholium-2">
+        <title>Scholium</title>
+        <p>
+            By a like reasoning, if the centrifugal forces of the particles are reciprocally in the duplicate ratio of the distances between the centres, the cubes of the compressing forces will be as the biquadrates of the densities.
+            If the centrifugal forces be reciprocally in the triplicate or quadruplicate ratio of the distances, the cubes of the compressing forces will be as the quadrato-cubes, or cubo-cubes of the densities.
+            And universally, if D be put for the distance, and E for the density of the compressed fluid, and the centrifugal forces be reciprocally as any power <m>\mathrm{D}^n</m> of the distance, whose index is the number <m>n</m>, the compressing forces will be as the cube roots of the power <m>\mathrm{E}^{n+2}</m><!-- The page sets the exponent with the plus sign on the line: "E^n + ^2". -->, whose index is the number <m>n + 2</m>; and the contrary.
+            All these things are to be understood of particles whose centrifugal forces terminate in those particles that are next them, or are diffused not much further.
+            We have an example of this in magnetical bodies.
+            Their attractive virtue is terminated nearly in bodies of their own kind that are next them.
+            The virtue of the magnet is contracted by the interposition of an iron plate, and is almost terminated at it: for bodies further off are not attracted by the magnet so much as by the iron plate.
+            If in this manner particles repel others of their own kind that lie next them, but do not exert their virtue on the more remote, particles of this kind will compose such fluids as are treated of in this Proposition.
+            If the virtue of any particle diffuse itself every way <foreign xml:lang="la">in infinitum</foreign>, there will be required a greater force to produce an equal condensation of a greater quantity of the fluid.
+            But whether
+            <!-- page 303 (PDF 309) -->
+            elastic fluids do really consist of particles so repelling each other, is a physical question.
+            We have here demonstrated mathematically the property of fluids consisting of particles of this kind, that hence philosophers may take occasion to discuss that question.
+        </p>
+    </remark>
 </chapter>
