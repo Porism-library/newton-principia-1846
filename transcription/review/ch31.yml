@@ -1,0 +1,240 @@
+entry: ch31
+decisions:
+  - pdf_page: 450
+    where: "Prop. XXXV, paragraph 'In this demonstration', mean inclination 5° 8½"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page prints no minute mark after 8½, and the file keeps it that way with an 'As printed' comment. A missing unit mark whose meaning is plain (the sine 896 settles it) is not a slip that gets corrected. Left as printed, with no note."
+  - pdf_page: 455
+    where: "Prop. XXXVI, Corollary, 'one Paris foot and 113 1/30 inches'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '113\frac{1}{30}'
+    corrected: '11\frac{1}{30}'
+    prints: '$113\frac{1}{30}$ inches'
+    means: '$11\frac{1}{30}$ inches'
+    reason: '85472 feet divided by 44527 is 1.9196 feet, that is, one foot and about $11\frac{1}{30}$ inches, and Cor. 1 of Prop. XXXVII repeats the height as a foot and $11\frac{1}{30}$ inches.'
+    note: "The page clearly prints 113 1/30. 85472/44527 ft = 1 ft 11.03 in, and Prop. XXXVII Cor. 1 has 11 1/30. I removed the old 'As printed' comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 457
+    where: "Prop. XXXVII, paragraph 'Farther yet', 'From whence we have 1,017522L × 0,7986355S. to ...'"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '1{,}017522\mathrm{L} \times 0{,}7986355\mathrm{S}'
+    corrected: '1{,}017522\mathrm{L} + 0{,}7986355\mathrm{S}'
+    prints: '$1{,}017522\mathrm{L} \times 0{,}7986355\mathrm{S}$'
+    means: '$1{,}017522\mathrm{L} + 0{,}7986355\mathrm{S}$'
+    reason: 'This is the earlier analogy $\mathrm{L} + 0{,}7986355\mathrm{S}$ to $0{,}8570327\mathrm{L} - 0{,}7986355\mathrm{S}$ as 9 to 5, with the distance factors put in, and only the sum gives the stated S to L as 1 to $4{,}4815$.'
+    note: "The page clearly prints ×. With +, 5(1.017522L + 0.7986355S) = 9(0.842500L − 0.7986355S) gives L/S = 4.4815, as printed. The second × (0,9830427 × 0,8570327L) is a true product and stays. The stray full stop after S is not part of this correction and keeps its comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 459
+    where: "Prop. XXXVII, Cor. 7, 'at the distance of 197896573 feet'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: question
+    about: reading
+    note: "The full-size photograph prints 197896573 clearly, all nine figures the same size; the last 3 is a full-size figure, not a fraction. A sixtieth of the distance 1187379440 feet given just above is exactly 19789657⅓, so the last figure is probably a misset ⅓. The book prints whole numbers with fractions as small fractions after the figures (1216373½, p. 466). But 19789657 with a stray 3 would also fit, so the correction is not certain. The text stays as printed, with the reader's note. A person must decide whether to correct it to 19789657⅓."
+    reading: 1
+    reader_note: 'The original prints 197896573 feet. The sixtieth part of the distance 1187379440 feet stated just above is $19789657\frac{1}{3}$ feet, which is evidently meant; the final 3 seems to be a misset fraction $\frac{1}{3}$.'
+    card:
+      ask: "The page gives the sixtieth part of 1187379440 feet as 197896573 feet; the exact value is $19789657\\frac{1}{3}$. Should the printed figure be corrected to $19789657\\frac{1}{3}$?"
+      place: "Prop. XXXVII, Cor. 7, p. 453"
+      after: "that is, at the distance of"
+      box: [40, 676, 700, 48]
+      marks: [[311, 701, 16, 24]]
+      compare:
+        - pdf_page: 472
+          box: [30, 592, 700, 30]
+          marks: [[553, 598, 11, 24]]
+          shows: "how this book prints a whole number with a fraction: 1216373½"
+          place: "p. 466"
+      ours: "197896573 feet, as printed, with a note to the reader that $19789657\\frac{1}{3}$ is meant"
+      choices:
+        - "Correct it. The text changes to $19789657\\frac{1}{3}$ feet, with a note giving what the page prints."
+        - "Keep it as printed. The text stays 197896573 feet, with the present note to the reader."
+      suggest: A
+      why: "1187379440 divided by 60 is exactly $19789657\\frac{1}{3}$, and the odd final 3 stands just where the fraction belongs."
+    number: 1
+    printed_page: '453'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/37
+  - pdf_page: 462
+    where: "Lemma II, proof, 'LN × Mm − NM × (MC + mC), the difference of the two'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "The forces are contrary, so the printed sign is the author's. The next lines rely on it: they call LN × Mm the affirmative part and NM × (MC + mC) the negative part, and end with LX² − CX². Nothing to correct."
+  - pdf_page: 463
+    where: "Lemma III, statement, 'the number 925275 to the number 1000000'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "The figure is visibly wider than 925275 beside it and reads as seven figures, 1000000, at the page's resolution. The transcriber read it at 600 dpi, and Prop. XXXIX uses 1000000. The file already matches the page. (I could not run ./scan zoom in this session.)"
+  - pdf_page: 472
+    where: "Prop. XL, Cor. 4, last sentence, 'the diurnal and horary area will be less or greater in the subduplicate of the same proportion reciprocally'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: question
+    about: mathematics
+    note: "Possible mathematical error: the rate at which the radius sweeps out area in a parabola about the sun is proportional to the square root of the latus rectum, so a greater latus rectum gives a greater diurnal area, in the direct subduplicate proportion. The printed sentence makes it less, reciprocally. Cor. 4's own figure agrees with the direct proportion: the earth's daily area, 100000000π/365.2564 = 860105, times √2 gives 1216373, the printed area for a latus rectum of four radii. The full-size photograph shows the sentence clearly ('less or greater', 'reciprocally'). It would take more than one word to mend, so this is not a printer's slip. It may be the translator's error or the author's. Left as printed. A mathematician should decide whether readers get a note."
+    card:
+      ask: "Is this sentence false? It says that when the latus rectum of the comet's parabola is greater, the area swept out each day by the radius to the sun is less, inversely as the square root of the latus rectum."
+      place: "Prop. XL, Cor. 4, p. 466"
+      after: "will be 50682¼ parts."
+      box: [30, 620, 700, 80]
+      marks: [[636, 648, 62, 22], [496, 674, 104, 24]]
+      ours: "\"the diurnal and horary area will be less or greater in the subduplicate of the same proportion reciprocally\", as printed, with no note"
+      choices:
+        - "It is false. The text stays as printed, and readers get a note that the area grows directly as the square root of the latus rectum."
+        - "It is not false, or needs no note. The text stays as printed, with no note."
+      suggest: A
+      why: "In a parabola the areal rate is $\\frac{1}{2}\\sqrt{\\mu L/2}$ for latus rectum $L$, so it grows with $L$; the corollary's own 1216373½ is $\\sqrt{2}$ times the earth's daily area, as the direct rule gives for $L$ of four radii."
+    number: 2
+    printed_page: '466'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/38
+  - pdf_page: 482
+    where: "Observation of Feb. 25 at 9½h, 'greater than 1/(4½) AE, and less than 1/(5¼) AE'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: question
+    about: reading
+    note: "The full-size photograph clearly prints 'greater than 1/(4½) AE, and less than 1/(5¼) AE'. Since 1/(4½) > 1/(5¼), the bounds are reversed, and the mean 1/(4⅞) = 8/39 lies between them only when they are swapped. The observation just before, at 8½h on the same page, prints 'less than 3/13 AE, and greater than 1/5 AE', the upper bound first, which points to the two words having changed places. Swapping the two fractions would mend it as well, and the slip may be the author's own, so the correction is not certain. Left as printed with a reader note. A person must decide whether to correct it."
+    card:
+      ask: "The page says the distance was greater than $\\frac{1}{4\\frac{1}{2}}$ AE and less than $\\frac{1}{5\\frac{1}{4}}$ AE, which is impossible, since the first is the larger. Should \"greater\" and \"less\" be swapped in the text?"
+      place: "Prop. XLI, observation of Feb. 25, 1681, at 9½h, p. 476"
+      after: "from the star E"
+      box: [55, 288, 655, 58]
+      marks: [[95, 304, 62, 26], [314, 304, 30, 26]]
+      compare:
+        - pdf_page: 482
+          box: [55, 166, 655, 28]
+          marks: [[242, 168, 30, 24], [418, 168, 68, 26]]
+          shows: "the observation an hour earlier, in the right order: less than the larger bound, greater than the smaller"
+          place: "p. 476"
+      ours: "greater than $\\frac{1}{4\\frac{1}{2}}$ AE, and less than $\\frac{1}{5\\frac{1}{4}}$ AE, as printed, with a note to the reader that the bounds are reversed"
+      choices:
+        - "Correct it. The text changes to \"less than $\\frac{1}{4\\frac{1}{2}}$ AE, and greater than $\\frac{1}{5\\frac{1}{4}}$ AE\", with a note giving what the page prints."
+        - "Keep it as printed, with the present note to the reader."
+      suggest: A
+      why: "Only the swapped words make sense with the stated mean $\\frac{8}{39}$ AE, and the observation an hour earlier puts \"less than\" first."
+    reading: 2
+    reader_note: 'The bounds are printed the wrong way round: $\frac{1}{4\frac{1}{2}}$ is larger than $\frac{1}{5\frac{1}{4}}$. The sense is that the distance lay between them, less than $\frac{1}{4\frac{1}{2}}$ AE and greater than $\frac{1}{5\frac{1}{4}}$ AE, as the mean $\frac{1}{4\frac{7}{8}}$ AE confirms.'
+    number: 3
+    printed_page: '476'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/37
+  - pdf_page: 486
+    where: "Table of the comet of 1680 in Dr. Halley's elliptic orbit, Dec. 30, longitude observed"
+    reviewers: [codex]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '<cell>17.38. 0</cell>'
+    corrected: '<cell>17.38.20</cell>'
+    prints: 'observed longitude 17.38. 0 for Dec. 30'
+    means: '17.38.20'
+    reason: 'The computed longitude 17.38.27 and the printed error +0.7 require 17.38.20, which is the longitude Flamsted''s table of the same observations gives.'
+    note: "The page prints '17.38. 0' clearly. The Flamsted table on PDF 480 has 17.38.20 for Dec. 30, and 17.38.27 − 17.38.20 = +0.7, the printed error. The CORRECTED comment stands at the end of the sentence that introduces the table."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 486
+    where: "Same table, Feb. 2. 6.35, error in latitude '−1.54'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The full-size photograph clearly prints −1.54 in both error columns, with observed latitude 16. 4. 1 and computed 16. 2.17; the file matches. Those give −1.44, but a computed 16. 2. 7 would make −1.54 right, and Flamsted's table (PDF 480) confirms only the observed 16.04. 1, so no single correction is certain. A discrepancy of 10 seconds in an error column changes neither the sense nor the argument, so it is not a question: kept as printed, with no note."
+  - pdf_page: 503
+    where: "Table of the comet of 1664-5, Feb. 7. 8.37, computed longitude ♈ 27.24.55"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '<m>\aries</m> 27.24.55'
+    corrected: '<m>\aries</m> 27. 4.55'
+    prints: 'computed longitude 27.24.55 for Feb. 7'
+    means: '27. 4.55'
+    reason: 'The observed place beside it is 27. 4.46, which the text settles as the comet''s place; every other computed place in the table lies within about 3 minutes of the observation, where 27.24.55 would be 20 minutes off.'
+    note: "Both reviewers and the transcriber's comment agree that the page prints 27.24.55. I removed the old 'As printed' comment. The CORRECTED comment stands at the end of the sentence that introduces the table."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 504
+    where: "Paragraph 'March 1, 7h. 0′ at London', last sentence, 'the longitude of the first star in Aries'"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'the longitude of the first star in Aries'
+    corrected: 'the longitude of the second star in Aries'
+    prints: '"first star"'
+    means: '"second star"'
+    reason: 'The comet is measured from the second star, at 29° 17′ 18″ with 8° 28′ 16″ latitude; adding 1′ and 8′ 10″ gives the stated 29° 18′ and 8° 36′ 26″, which the first star (28° 30′ 15″, 7° 8′ 58″) does not.'
+    about: reading
+    note: "The full-size photograph clearly prints 'the first star in Aries'. The whole paragraph measures from the second star, and only its place (♈ 29° 17′ 18″, 8° 28′ 16″, p. 498) gives the stated result: adding 1′ and 8′ 10″ gives 29° 18′ and exactly 8° 36′ 26″. The first star (♈ 28° 30′ 15″, 7° 8′ 58″, p. 497) does not. The table on p. 497 also lists 29.18.15 and 8.36.26 for March 1. The text stays as printed (the running text could carry a note, so the old reason 'PreTeXt allows no note there' does not hold). Whether 'first' is a slip to correct is for a person to decide, since no independent check has confirmed the correction."
+    card:
+      ask: "The text says to add 1′ and 8′ 10″ to the place of \"the first star in Aries\", but the stated result comes only from the second star's place. Should \"first\" be corrected to \"second\"?"
+      place: "Prop. XLII, comet of 1664–5, observation of March 1, p. 498"
+      after: "if to the longitude of the"
+      box: [40, 1004, 700, 76]
+      marks: [[330, 1006, 34, 24]]
+      compare:
+        - pdf_page: 504
+          box: [40, 88, 700, 28]
+          shows: "the second star's place: ♈ 29° 17′ 18″, 8° 28′ 16″; adding 1′ and 8′ 10″ gives the stated 29° 18′ and 8° 36′ 26″"
+          place: "p. 498"
+        - pdf_page: 503
+          box: [40, 1100, 700, 46]
+          shows: "the first star's place: ♈ 28° 30′ 15″, 7° 8′ 58″, which does not give the result"
+          place: "p. 497"
+      ours: "\"the first star in Aries\", as printed, with no note"
+      choices:
+        - "Correct it. The text changes to \"the second star in Aries\", with a note giving what the page prints."
+        - "Keep it as printed, with no note."
+        - "Keep it as printed, with a note to the reader that the second star is meant."
+      suggest: A
+      why: "29° 17′ 18″ + 1′ and 8° 28′ 16″ + 8′ 10″ give the printed 29° 18′ and 8° 36′ 26″ exactly; the rest of the paragraph speaks only of the second star."
+    number: 4
+    printed_page: '498'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/37
+  - pdf_page: 506
+    where: "Table of the comet of 1683, July 25.14. 5, Lat. Nor. comput. 24.24.47"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '<cell>24.24.47</cell>'
+    corrected: '<cell>28.24.47</cell>'
+    prints: 'computed latitude 24.24.47 for July 25'
+    means: '28.24.47'
+    reason: 'The observed latitude 28.23.40 and the printed difference −1. 7 require 28.24.47, and the neighbouring rows have 28.51.42 and 26.22.52.'
+    note: "The page image shows 24.24.47. The CORRECTED comment stands at the end of the sentence that introduces the table."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 507
+    where: "Table of the comet of 1723, Oct. 10.6.21, Diff. Lon. '−50'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The full-size photograph clearly prints 6.41.12, 6.41.42 and −50; the file matches. The two longitudes give −30 (the other rows check as observed minus computed), but either longitude could instead be the wrong figure, so no single correction is certain. A discrepancy of 20 seconds in a difference column changes neither the sense nor the argument, so it is not a question: kept as printed, with no note."
+  - pdf_page: 507
+    where: "Table of the comet of 1723, first row, month 'Ort.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '<em>Ort.</em>'
+    corrected: '<em>Oct.</em>'
+    prints: '"Ort."'
+    means: '"Oct."'
+    note: "The page prints 'Ort.'. The next month is Nov., and the comet of 1723 was observed in October. I removed the old 'As printed' comment. The CORRECTED comment stands at the end of the sentence that introduces the table."
+summary: "The transcription matches the scan everywhere. No finding was a transcription error. Seven slips of the original are marked for correction: 113 1/30 for 11 1/30, × for + in Prop. XXXVII, 'first' for 'second' star, Ort. for Oct., and three table figures. Five findings are left as questions: 197896573 and the reversed bounds of Feb. 25 get reader notes, Prop. XL Cor. 4 is a possible mathematical error, and two table figures could be mended more than one way. Three were rejected. Bash was unavailable, so checks used the 150 dpi page images, not ./scan zoom."

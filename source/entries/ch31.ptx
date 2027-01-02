@@ -261,7 +261,7 @@
     <corollary xml:id="ch31-proposition-36-corollary">
         <statement>
             <p>
-                Since the centrifugal force of the parts of the earth, arising from the earth's diurnal motion, which is to the force of gravity as 1 to 289, raises the waters under the equator to a height exceeding that under the poles by 85472 <em>Paris</em> feet, as above, in Prop. XIX.<!-- XREF: ch29, Prop. XIX -->, the force of the sun, which we have now shewed to be to the force of gravity as 1 to 12868200, and therefore is to that centrifugal force as 289 to 12868200, or as 1 to 44527, will be able to raise the waters in the places directly under and directly opposed to the sun to a height exceeding that in the places which are 90 degrees removed from the sun only by one <em>Paris</em> foot and <m>113\frac{1}{30}</m><!-- As printed: "113 1/30" (zoomed at 600 dpi); "11 1/30", as Cor. 1 of Prop. XXXVII has it, seems to be meant. --> inches; for this measure is to the measure of 85472 feet as 1 to 44527.
+                Since the centrifugal force of the parts of the earth, arising from the earth's diurnal motion, which is to the force of gravity as 1 to 289, raises the waters under the equator to a height exceeding that under the poles by 85472 <em>Paris</em> feet, as above, in Prop. XIX.<!-- XREF: ch29, Prop. XIX -->, the force of the sun, which we have now shewed to be to the force of gravity as 1 to 12868200, and therefore is to that centrifugal force as 289 to 12868200, or as 1 to 44527, will be able to raise the waters in the places directly under and directly opposed to the sun to a height exceeding that in the places which are 90 degrees removed from the sun only by one <em>Paris</em> foot and <m>11\frac{1}{30}</m><fn xml:id="ch31-corrected-1">The original prints <m>113\frac{1}{30}</m> inches, an apparent misprint for <m>11\frac{1}{30}</m> inches. 85472 feet divided by 44527 is 1.9196 feet, that is, one foot and about <m>11\frac{1}{30}</m> inches, and Cor. 1 of Prop. XXXVII repeats the height as a foot and <m>11\frac{1}{30}</m> inches.</fn> inches; for this measure is to the measure of 85472 feet as 1 to 44527.
             </p>
         </statement>
     </corollary>
@@ -308,7 +308,7 @@
     <p>
         Farther yet; the diameters of the orbit in which the moon should move, setting aside the consideration of eccentricity, are one to the other as 69 to 70; and therefore the moon's distance from the earth in the syzygies is to its distance in the quadratures, <foreign xml:lang="la">cæteris paribus</foreign>, as 69 to 70; and its distances, when <m>18\frac{1}{2}</m> degrees advanced beyond the syzygies, where the greatest tide was excited, and when <m>18\frac{1}{2}</m> degrees passed by the quadratures, where the least tide was produced, are to its mean distance as <m>69{,}098747</m> and <m>69{,}897345</m> to <m>69\frac{1}{2}</m>.
         But the force of the moon to move the sea is in the reciprocal triplicate proportion of its distance; and therefore its forces, in the greatest and least of those distances, are to its force in its mean distance as <m>0.9830427</m><!-- As printed: a full stop, not the book's decimal comma, in "0.9830427" here; the next line has "0,9830427". --> and <m>1{,}017522</m> to 1.
-        From whence we have <m>1{,}017522\mathrm{L} \times 0{,}7986355\mathrm{S}</m>.<!-- As printed: a full stop after "0,7986355S", before "to" (zoomed at 600 dpi); it seems to be a stray point. --> to <m>0{,}9830427 \times 0{,}8570327\mathrm{L} - 0{,}7986355\mathrm{S}</m> as 9 to 5; and S to L as 1 to <m>4{,}4815</m>.
+        From whence we have <m>1{,}017522\mathrm{L} + 0{,}7986355\mathrm{S}</m><fn xml:id="ch31-corrected-2">The original prints <m>1{,}017522\mathrm{L} \times 0{,}7986355\mathrm{S}</m>, an apparent misprint for <m>1{,}017522\mathrm{L} + 0{,}7986355\mathrm{S}</m>. This is the earlier analogy <m>\mathrm{L} + 0{,}7986355\mathrm{S}</m> to <m>0{,}8570327\mathrm{L} - 0{,}7986355\mathrm{S}</m> as 9 to 5, with the distance factors put in, and only the sum gives the stated S to L as 1 to <m>4{,}4815</m>.</fn>.<!-- As printed: a full stop after "0,7986355S", before "to" (zoomed at 600 dpi); it seems to be a stray point. --> to <m>0{,}9830427 \times 0{,}8570327\mathrm{L} - 0{,}7986355\mathrm{S}</m> as 9 to 5; and S to L as 1 to <m>4{,}4815</m>.
         Wherefore since the force of the sun is to the force of gravity as 1 to 12868200, the moon's force will be to the force of gravity as 1 to 2871400.
     </p>
 
@@ -390,7 +390,7 @@
                 And this distance (by the <xref ref="ch31-proposition-37-corollary-6" text="custom">preceding Cor.</xref>) is to the distance of the moon's centre from the common centre of gravity of the earth and moon as <m>40.788</m><!-- As printed: a full stop, not the book's decimal comma, in "40.788" here (zoomed at 600 dpi); Cor. 6 has "40,788". --> to <m>39{,}788</m>; which latter distance, therefore, is 1158268534 feet.
                 And since the moon, in respect of the fixed stars, performs its revolution in <m>27^{\mathrm{d}}.\ 7^{\mathrm{h}}.\ 43\frac{4}{9}'</m>, the versed sine of that angle which the moon in a minute of time describes is 12752341 to the radius <m>1000{,}000000{,}000000</m>; and as the radius is to this versed sine, so are 1158268534 feet to <m>14{,}7706353</m> feet.
                 The moon, therefore, falling towards the earth by that force which retains it in its orbit, would in one minute of time describe <m>14{,}7706353</m> feet; and if we augment this force in the proportion of <m>178\frac{29}{40}</m> to <m>177\frac{29}{40}</m>, we shall have the total force of gravity at the orbit of the moon, by Cor. Prop. III<!-- XREF: ch29, Prop. III, Cor. -->; and the moon falling by this force, in one minute of time would describe <m>14{,}8538067</m> feet.
-                And at the 60th part of the distance of the moon from the earth's centre, that is, at the distance of 197896573 feet from the centre of the earth, a body falling by its weight, would, in one second of time, likewise describe <m>14{,}8538067</m> feet.
+                And at the 60th part of the distance of the moon from the earth's centre, that is, at the distance of 197896573<fn xml:id="ch31-reading-1">The original prints 197896573 feet. The sixtieth part of the distance 1187379440 feet stated just above is <m>19789657\frac{1}{3}</m> feet, which is evidently meant; the final 3 seems to be a misset fraction <m>\frac{1}{3}</m>. <url href="https://github.com/Porism-library/newton-principia-1846/issues/37" visual="the question on GitHub">See the question on GitHub</url></fn> feet from the centre of the earth, a body falling by its weight, would, in one second of time, likewise describe <m>14{,}8538067</m> feet.
                 And, therefore, at the distance of 19615800, which compose one mean semi-diameter of the earth, a heavy body would describe in falling <m>15{,}11175</m>, or 15 feet, 1 inch, and <m>4\frac{1}{11}</m> lines, in the same time.
                 This will be the descent of bodies in the latitude of 45 degrees.
                 And by the foregoing table, to be found under Prop. XX<!-- XREF: ch29, Prop. XX -->, the descent in the latitude of <em>Paris</em> will be a little greater by an excess of about <m>\frac{2}{3}</m> parts of a line.
@@ -1544,7 +1544,7 @@
         </p>
 
         <p>
-            The same night, at <m>9\frac{1}{2}^{\mathrm{h}}</m>., the distance of the comet in P from the star E was greater than <m>\frac{1}{4\frac{1}{2}}</m> AE, and less than <m>\frac{1}{5\frac{1}{4}}</m> AE, and therefore nearly equal to <m>\frac{1}{4\frac{7}{8}}</m> of AE, or <m>\frac{8}{39}\mathrm{AE}</m>.
+            The same night, at <m>9\frac{1}{2}^{\mathrm{h}}</m>., the distance of the comet in P from the star E was greater than <m>\frac{1}{4\frac{1}{2}}</m> AE, and less than <m>\frac{1}{5\frac{1}{4}}</m> AE<fn xml:id="ch31-reading-2">The bounds are printed the wrong way round: <m>\frac{1}{4\frac{1}{2}}</m> is larger than <m>\frac{1}{5\frac{1}{4}}</m>. The sense is that the distance lay between them, less than <m>\frac{1}{4\frac{1}{2}}</m> AE and greater than <m>\frac{1}{5\frac{1}{4}}</m> AE, as the mean <m>\frac{1}{4\frac{7}{8}}</m> AE confirms. <url href="https://github.com/Porism-library/newton-principia-1846/issues/37" visual="the question on GitHub">See the question on GitHub</url></fn>, and therefore nearly equal to <m>\frac{1}{4\frac{7}{8}}</m> of AE, or <m>\frac{8}{39}\mathrm{AE}</m>.
             But the distance of the comet from the perpendicular let fall from the star A upon the right line PE was <m>\frac{4}{5}\mathrm{PE}</m>.
         </p>
 
@@ -1880,7 +1880,7 @@
 
         <p>
             Moreover, Dr. <em>Halley</em>, observing that a remarkable comet had appeared four times at equal intervals of 575 years (that is, in the month of <em>September</em> after <em>Julius Cæsar</em> was killed; <foreign xml:lang="la">An. Chr.</foreign> 531, in the consulate of <em>Lampadius</em> and <em>Orestes</em>; <foreign xml:lang="la">An. Chr.</foreign> 1106, in the month of <em>February</em>; and at the end of the year 1680; and that with a long and remarkable tail, except when it was seen after <em>Cæsar's</em> death, at which time, by reason of the inconvenient situation of the earth, the tail was not so conspicuous), set himself to find out an elliptic orbit whose greater axis should be 1382957 parts, the mean distance of the earth from the sun containing 10000 such; in which orbit a comet might revolve in 575 years; and, placing the ascending node in <m>\cancer\ 2^\circ\ 2'</m>, the inclination of the plane of the orbit to the plane of the ecliptic in an angle of <m>61^\circ\ 6'\ 48''</m>, the perihelion of the comet in this plane in <m>\sagittarius\ 22^\circ\ 44'\ 25''</m>, the equal time of the perihelion <em>December</em> <m>7^{\mathrm{d}}.\ 23^{\mathrm{h}}.\ 9'</m>, the distance of the perihelion from the ascending node in the plane of the ecliptic <m>9^\circ\ 17'\ 35''</m>, and its conjugate axis <m>18481{,}2</m>, he computed the motions of the comet in this elliptic orbit.
-            The places of the comet, as deduced from the observations, and as arising from computation made in this orbit, may be seen in the following table.
+            The places of the comet, as deduced from the observations, and as arising from computation made in this orbit, may be seen in the following table.<fn xml:id="ch31-corrected-3">The original prints observed longitude 17.38. 0 for Dec. 30, an apparent typo for 17.38.20. The computed longitude 17.38.27 and the printed error +0.7 require 17.38.20, which is the longitude Flamsted's table of the same observations gives.</fn>
         </p>
         <!-- page 480 (PDF 486) -->
         <table xml:id="ch31-table-comet-1680-halley-ellipse">
@@ -2047,7 +2047,7 @@
                 <row>
                     <cell/>
                     <cell>30. 8.10</cell>
-                    <cell>17.38. 0</cell>
+                    <cell>17.38.20</cell>
                     <cell>28.11.53</cell>
                     <cell>17.38.27</cell>
                     <cell>28.11.37</cell>
@@ -2490,7 +2490,7 @@
         But from the same observations Dr. <em>Halley</em> did again compute its places; and from those new places determined its trajectory, finding its ascending node in <m>\gemini\ 21^\circ\ 13'\ 55''</m>; the inclination of the orbit to the plane of the ecliptic <m>21^\circ\ 18'\ 40''</m>; the distance of its perihelion from the node, estimated in the comet's orbit, <m>49^\circ\ 27'\ 30''</m>,<!-- The comma after "30″" is blotted. --> its perihelion in <m>\leo\ 8^\circ\ 40'\ 30''</m>, with heliocentric latitude south
         <!-- page 497 (PDF 503) -->
         <m>16^\circ\ 01'\ 45''</m>; the comet to have been in its perihelion <em>November</em> <m>24^{\mathrm{d}}.\ 11^{\mathrm{h}}.\ 52'</m> P.M. equal time at <em>London</em>, or <m>13^{\mathrm{h}}.\ 8'</m> at <em>Dantzick</em>, O. S.; and that the <foreign xml:lang="la">latus rectum</foreign> of the parabola was 410286 such parts as the sun's mean distance from the earth is supposed to contain 100000.
-        And how nearly the places of the comet computed in this orbit agree with the observations, will appear from the annexed table, calculated by Dr. <em>Halley</em>.
+        And how nearly the places of the comet computed in this orbit agree with the observations, will appear from the annexed table, calculated by Dr. <em>Halley</em>.<fn xml:id="ch31-corrected-4">The original prints computed longitude 27.24.55 for Feb. 7, an apparent typo for 27. 4.55. The observed place beside it is 27. 4.46, which the text settles as the comet's place; every other computed place in the table lies within about 3 minutes of the observation, where 27.24.55 would be 20 minutes off.</fn>
     </p>
 
     <table xml:id="ch31-table-comet-1664">
@@ -2766,7 +2766,7 @@
                 <cell/>
                 <cell>Long. <m>\aries</m></cell>
                 <cell>27. 4.46</cell>
-                <cell><m>\aries</m> 27.24.55<!-- As printed: "27.24.55", where the observed place is 27° 4′ 46″; 27. 4.55 may be meant. --></cell>
+                <cell><m>\aries</m> 27. 4.55</cell>
             </row>
             <row bottom="minor">
                 <cell>7. 8.37</cell>
@@ -2873,7 +2873,7 @@
 
     <p>
         This theory is likewise confirmed by the motion of that comet, which in the year 1683 appeared retrograde, in an orbit whose plane contained almost a right angle with the plane of the ecliptic, and whose ascending node (by the computation of Dr. <em>Halley</em>) was in <m>\virgo\ 23^\circ\ 23'</m>; the inclination of its orbit to the ecliptic <m>83^\circ\ 11'</m>; its perihelion in <m>\gemini\ 25^\circ\ 29'\ 30''</m><!-- As printed: no punctuation after "30″", at the end of the line. --> its perihelion distance from the sun 56020 of such parts as the radius of the <foreign xml:lang="la">orbis magnus</foreign> contains 100000; and the time of its perihelion <em>July</em> <m>2^{\mathrm{d}}.\ 3^{\mathrm{h}}.\ 50'</m>.
-        And the places thereof, computed by Dr. <em>Halley</em> in this orbit, are compared with the places of the same observed by Mr. <em>Flamsted</em>, in the following table:<mdash/>
+        And the places thereof, computed by Dr. <em>Halley</em> in this orbit, are compared with the places of the same observed by Mr. <em>Flamsted</em>, in the following table:<fn xml:id="ch31-corrected-5">The original prints computed latitude 24.24.47 for July 25, an apparent typo for 28.24.47. The observed latitude 28.23.40 and the printed difference −1. 7 require 28.24.47, and the neighbouring rows have 28.51.42 and 26.22.52.</fn><mdash/>
     </p>
     <!-- page 500 (PDF 506) -->
     <table xml:id="ch31-table-comet-1683">
@@ -2953,7 +2953,7 @@
                 <cell>25.14. 5</cell>
                 <cell>12.35.28</cell>
                 <cell>3.27.53</cell>
-                <cell>24.24.47</cell>
+                <cell>28.24.47</cell>
                 <cell>3.27. 0</cell>
                 <cell>28.23.40</cell>
                 <cell><m>-</m>0.53</cell>
@@ -3252,7 +3252,7 @@
         Its perihelion distance from the sun 998651 parts, of which the radius of the <foreign xml:lang="la">orbis magnus</foreign> contains 1000000, and the equal time of its perihelion <em>September</em> <m>16^{\mathrm{d}}</m>
         <!-- page 501 (PDF 507) -->
         <m>16^{\mathrm{h}}.\ 10'</m>.
-        The places of this comet computed in this orbit by Mr. <em>Bradley</em>, and compared with the places observed by himself, his uncle Mr. <em>Pound</em>, and Dr. <em>Halley</em>, may be seen in the following table.
+        The places of this comet computed in this orbit by Mr. <em>Bradley</em>, and compared with the places observed by himself, his uncle Mr. <em>Pound</em>, and Dr. <em>Halley</em>, may be seen in the following table.<fn xml:id="ch31-corrected-6">The original prints <q>Ort.</q>, an apparent typo for <q>Oct.</q>.</fn>
     </p>
 
     <table xml:id="ch31-table-comet-1723">
@@ -3286,7 +3286,7 @@
                 <cell><m>''</m></cell>
             </row>
             <row>
-                <cell><em>Ort.</em><!-- As printed: "Ort." for "Oct." (zoomed at 600 dpi). --> 9.8. 5</cell>
+                <cell><em>Oct.</em> 9.8. 5</cell>
                 <cell><m>\aquarius</m> 7.22.15</cell>
                 <cell>5. 2. 0</cell>
                 <cell><m>\aquarius</m> 7.21.26</cell>
