@@ -1,0 +1,29 @@
+entry: ch22
+decisions:
+  - pdf_page: 314
+    where: "Prop. XXIX, first paragraph: 'and the aysmptotes OK, OQ'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'aysmptotes'
+    corrected: 'asymptotes'
+    prints: '"aysmptotes"'
+    means: '"asymptotes"'
+    note: "the page clearly prints 'aysmptotes'; the same sentence spells 'asymptote' correctly twice. The 'As printed' comment is replaced by the CORRECTED marker"
+  - pdf_page: 319
+    where: "General Scholium, last line of the page: 'wherein an arc of 3¾, 7½, 15, 30'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "the 300 dpi zoom shows no comma after '30' at the line end; the comma is taken out and a comment records that none is printed"
+  - pdf_page: 324
+    where: "General Scholium, table of the pendulum in water, row 'The number of the oscillations in air.'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: structure
+    note: "the page sets 85½ at the left under 64, and the text on PDF 325 compares the 4th column with the 1st 'as 2/535 to 16/85½', so 85½ belongs to the 1st column. Moved from the 2d to the 1st cell; 287 stays under the 3d column (the law AV + CV² found on PDF 325 gives about 4/306 there, while the 2d column would need about 8/164) and 535 under the 4th. The comment before the table is updated"
+summary: "Both reviewer findings were right and are fixed: 85½ in the water-resistance table on PDF 324 moved to the 1st column, as the text on PDF 325 requires, and a comma the page does not print after '30' on PDF 319 taken out. I also sent the misspelling 'aysmptotes' (PDF 314) for correction. The other 'As printed' items in the notes (a misplaced comma on PDF 312 and on PDF 325, '0.4475' with a point, '0,61675', which the later figure 45,453 relies on) are the author's and are left as printed."
