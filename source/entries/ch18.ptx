@@ -353,7 +353,7 @@
 
     <p>
         For let the force of gravity be expounded by the given line AC; the force of resistance by the indefinite line AK; the absolute force in the descent of the body by the difference KC: the velocity of the body by a line AP, which shall be a mean proportional between AK and AC, and therefore in a subduplicate ratio of the resistance; the increment of the resistance made in a given particle of time by the lineola KL, and the contemporaneous increment of the velocity by the lineola PQ; and with the centre C, and rectangular asymptotes CA, CH, describe any hyperbola BNS meeting the erected perpendiculars AB, KN, LO in B, N and O.
-        Because AK is as <m>\mathrm{AP}^2</m>, the moment KL of the one will be as the moment 2APQ of the other, that is, as <m>\mathrm{AP} \times \mathrm{KC}</m>; for the increment PQ of the velocity is (by Law II<!-- XREF: ch2, Law II -->) proportional to the generating force KC.
+        Because AK is as <m>\mathrm{AP}^2</m>, the moment KL of the one will be as the moment 2APQ of the other, that is, as <m>\mathrm{AP} \times \mathrm{KC}</m>; for the increment PQ of the velocity is (by Law <xref ref="ch2" text="custom">II</xref>) proportional to the generating force KC.
         Let the ratio of KL be compounded with the ratio KN, and the rectangle <m>\mathrm{KL} \times \mathrm{KN}</m> will become as <m>\mathrm{AP} \times \mathrm{KC} \times \mathrm{KN}</m>; that is (because the rectangle <m>\mathrm{KC} \times \mathrm{KN}</m> is given), as AP.
         But the ultimate ratio of the hyperbolic area KNOL to the rectangle <m>\mathrm{KL} \times \mathrm{KN}</m> becomes, when the points K and L coincide, the ratio of equality.
         Therefore that hyperbolic evanescent area is as AP.
