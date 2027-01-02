@@ -98,7 +98,7 @@
         <title>Case 1</title>
         <p>
             Let a motion be propagated from the point A through the hole BC, and, if it be possible, let it proceed in the conic space BCQP according to right lines diverging from the point A.
-            And let us first suppose this motion to be that of waves in the surface of standing water; and let <m>de</m>, <m>fg</m>, <m>hi</m>, <m>kl</m>, &amp;c., be the tops of the several waves, divided from each other by as any<!-- As printed: "by as any"; "as many" may be meant. --> intermediate valleys or hollows.
+            And let us first suppose this motion to be that of waves in the surface of standing water; and let <m>de</m>, <m>fg</m>, <m>hi</m>, <m>kl</m>, &amp;c., be the tops of the several waves, divided from each other by as many<fn xml:id="ch24-corrected-1">The original prints <q>as any</q>, an apparent typo for <q>as many</q>. An <q>m</q> has dropped out at the start of the line, which is indented where the letter should stand.</fn> intermediate valleys or hollows.
             Then, because the water in the
             <!-- page 358 (PDF 364) -->
             ridges of the waves is higher than in the unmoved parts of the fluid KL, NO, it will run down from off the tops of those ridges, <m>e</m>, <m>g</m>, <m>i</m>, <m>l</m>, &amp;c., <m>d</m>, <m>f</m>, <m>h</m>, <m>k</m>, &amp;c., this way and that way towards KL and NO; and because the water is more depressed in the hollows of the waves than in the unmoved parts of the fluid KL, NO, it will run down into those hollows out of these unmoved parts.
@@ -363,7 +363,7 @@
         Let there be drawn the right line PS equal to the right line <m>\mathrm{E}e</m>.
         Bisect the same in O, and from the centre O, with the interval OP, describe the circle <m>\mathrm{SIP}i</m>.
         Let the whole time of one vibration; with its proportional parts, be expounded by the whole circumference<!-- The first letters of "ference" are damaged at the start of the line. --> of this circle and its parts, in such sort, that, when any time PH or <m>\mathrm{PHS}h</m> is completed, if there be let fall to PS the perpendicular HL or <m>hl</m>, and there be taken <m>\mathrm{E}\varepsilon</m> equal to PL or <m>\mathrm{P}l</m>, the physical point E may be found in <m>\varepsilon</m>.
-        A point, as E, moving acccording<!-- As printed: "acccording", with three c's, for "according". --> to this law with a reciprocal motion, in its going from E through <m>\varepsilon</m> to <m>e</m>, and returning again through <m>\varepsilon</m> to E, will perform its several vibrations with the same degrees of acceleration and retardation with those of an oscillating pendulum.
+        A point, as E, moving according<fn xml:id="ch24-corrected-2">The original prints <q>acccording</q>, an apparent typo for <q>according</q>.</fn> to this law with a reciprocal motion, in its going from E through <m>\varepsilon</m> to <m>e</m>, and returning again through <m>\varepsilon</m> to E, will perform its several vibrations with the same degrees of acceleration and retardation with those of an oscillating pendulum.
         We are now to prove that the several physical points of the medium will be agitated with such a kind of motion.
         Let us suppose, then, that a medium hath such a motion excited in it from any cause whatsoever, and consider what will follow from thence.
     </p>
