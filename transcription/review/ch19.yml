@@ -1,0 +1,17 @@
+entry: ch19
+decisions:
+  - pdf_page: 289
+    where: "Prop. XIV, first paragraph after the figures: \"that is, as AP² × 2BAP\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\mathrm{AP}^2 \times 2\mathrm{BAP}'
+    corrected: '\mathrm{AP}^2 + 2\mathrm{BAP}'
+    prints: '$\mathrm{AP}^2 \times 2\mathrm{BAP}$'
+    means: '$\mathrm{AP}^2 + 2\mathrm{BAP}$'
+    reason: 'The resistance is taken as the sum of these two parts throughout Props. XIII and XIV, and in the same sentence AK, which is as the resistance, is put equal to $(\mathrm{AP}^2 + 2\mathrm{BAP})/\mathrm{Z}$.'
+    note: "the 300 dpi zoom shows a clear ×; the resistance is AP² + 2BAP everywhere else (Prop. XIII, and AK = (AP² + 2BAP)/Z in the same line), and nothing later relies on the ×"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "One finding, a slip of the original: a printed × where + is meant (PDF 289, Prop. XIV). Confirmed on the zoom and marked for correction as CORRECTED 1, replacing the old as-printed comment. Nothing else needed changing."
