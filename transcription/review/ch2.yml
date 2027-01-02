@@ -1,0 +1,15 @@
+entry: ch2
+decisions:
+  - pdf_page: 96
+    where: "Scholium, first paragraph, \"complete the paralellogram ABDC\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'paralellogram'
+    corrected: 'parallelogram'
+    prints: '"paralellogram"'
+    means: '"parallelogram"'
+    note: "the 300 dpi zoom clearly shows \"paralello-\" at the line end (one l after \"ra\"); the word is spelled \"parallelogram\" on PDF 90. The old as-printed comment is replaced by the CORRECTED 1 marker."
+summary: "The single reviewer found nothing, and no other transcription errors turned up. One slip of the original is marked for correction: the misspelling \"paralellogram\" on PDF 96. The other as-printed items (missing punctuation after \"gravity\", \"line\" and \"2\", and EFG/EGF, which name the same part) are not slips, so they stay as printed."
