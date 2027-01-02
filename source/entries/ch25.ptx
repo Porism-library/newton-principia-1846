@@ -30,7 +30,7 @@
         <image source="ch25-figure-1" width="47%">
             <description>
                 <p>
-                    A small solid circle about the centre S (the cylinder AFL) is surrounded by five concentric dotted circles, labelled on their upper left F, G, H, I, K from the inside outwards and on their lower left L, M, N, O, P.
+                    A small solid circle about the centre S (the cylinder AFL), labelled F on its upper left and L on its lower left, is surrounded by four concentric dotted circles, labelled on their upper left G, H, I, K from the inside outwards and on their lower left M, N, O, P.
                     A horizontal right line runs from S to the right to Q; where it meets the solid circle and the dotted circles in turn stand the points A, B, C, D, E.
                     From each of these points rises a perpendicular (solid at A, dotted at B, C, D, E) to a hyperbolic curve, which falls steeply from <m>a</m> high above A through <m>b</m>, <m>c</m>, <m>d</m>, <m>e</m>, and flattens out towards Q.
                 </p>
@@ -47,7 +47,7 @@
         But the differences of
         <!-- page 371 (PDF 377) -->
         the angular motions about the axis are as those translations applied to the distances, or as the translations directly<!-- The i of "directly" is broken and shows as a dot. --> and the distances inversely; that is, joining these ratios together, as the squares of the distances inversely.
-        Therefore if there be erected the lines <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m>, <m>\mathrm{D}d</m>, <m>\mathrm{E}e</m>, &amp;c., perpendicular to the several parts of he<!-- As printed: "he", with a space before it where the t has not printed; "the" is meant. --> infinite right line SABCDEQ, and reciprocally proportional to the squares of SA, SB, SC, SD, SE, &amp;c., and through the extremities of those perpendiculars there be supposed to pass an hyperbolic curve, the sums of the differences, that is, the whole angular motions, will be as the correspondent sums of the lines <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m>, <m>\mathrm{D}d</m>, <m>\mathrm{E}e</m>, that is (if to constitute a medium uniformly fluid the number of the orbs be increased and their breadth diminished <foreign xml:lang="la">in infinitum</foreign>), as the hyperbolic areas <m>\mathrm{A}a\mathrm{Q}</m>, <m>\mathrm{B}b\mathrm{Q}</m>, <m>\mathrm{C}c\mathrm{Q}</m>, <m>\mathrm{D}d\mathrm{Q}</m>, <m>\mathrm{E}e\mathrm{Q}</m>, &amp;c., analogous to the sums; and the times, reciprocally proportional to the angular motions, will be also reciprocally proportional to those areas.
+        Therefore if there be erected the lines <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m>, <m>\mathrm{D}d</m>, <m>\mathrm{E}e</m>, &amp;c., perpendicular to the several parts of the<fn xml:id="ch25-corrected-1">The original prints <q>he</q>, an apparent typo for <q>the</q>.</fn> infinite right line SABCDEQ, and reciprocally proportional to the squares of SA, SB, SC, SD, SE, &amp;c., and through the extremities of those perpendiculars there be supposed to pass an hyperbolic curve, the sums of the differences, that is, the whole angular motions, will be as the correspondent sums of the lines <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m>, <m>\mathrm{D}d</m>, <m>\mathrm{E}e</m>, that is (if to constitute a medium uniformly fluid the number of the orbs be increased and their breadth diminished <foreign xml:lang="la">in infinitum</foreign>), as the hyperbolic areas <m>\mathrm{A}a\mathrm{Q}</m>, <m>\mathrm{B}b\mathrm{Q}</m>, <m>\mathrm{C}c\mathrm{Q}</m>, <m>\mathrm{D}d\mathrm{Q}</m>, <m>\mathrm{E}e\mathrm{Q}</m>, &amp;c., analogous to the sums; and the times, reciprocally proportional to the angular motions, will be also reciprocally proportional to those areas.
         Therefore the periodic time of any particle as D,<!-- The comma after "D" is faint and shows almost as a full stop. --> is reciprocally as the area <m>\mathrm{D}d\mathrm{Q}</m>, that is (as appears from the known methods of quadratures of curves), directly as the distance SD.
         Q.E.D.
     </p>
@@ -130,7 +130,7 @@
         <image source="ch25-figure-2" width="47%">
             <description>
                 <p>
-                    The same diagram as for the cylinder, printed again, here standing for a sphere: a solid circle about the centre S (the sphere AFL), five concentric dotted circles labelled F, G, H, I, K on their upper left and L, M, N, O, P on their lower left, a right line from S through A, B, C, D, E to Q, and perpendiculars from A, B, C, D, E up to a hyperbolic curve through <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m>, <m>e</m> that falls towards Q.
+                    The same diagram as for the cylinder, printed again, here standing for a sphere: a solid circle about the centre S (the sphere AFL), labelled F on its upper left and L on its lower left, four concentric dotted circles labelled G, H, I, K on their upper left and M, N, O, P on their lower left, a right line from S through A, B, C, D, E to Q, and perpendiculars from A, B, C, D, E up to a hyperbolic curve through <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m>, <m>e</m> that falls towards Q.
                 </p>
             </description>
         </image>
@@ -318,7 +318,7 @@
 
         <p>
             I have endeavoured in this Proposition to investigate the properties of vortices, that I might find whether the celestial phænomena can be explained by them; for the phænomenon is this, that the periodic times of the planets revolving about Jupiter are in the sesquiplicate ratio of their distances from Jupiter's centre; and the same rule obtains also among the planets that revolve about the sun.
-            And these rules obtain also with the greatest accuracy, as far as has been yet discovered by astronomical obsertion<!-- As printed: "obser-" at the end of one line and "tion." at the start of the next; "observation" is meant. -->.
+            And these rules obtain also with the greatest accuracy, as far as has been yet discovered by astronomical observation<fn xml:id="ch25-corrected-2">The original prints <q>obsertion</q>, an apparent typo for <q>observation</q>.</fn>.
             Therefore if those planets are carried round in vortices revolving about Jupiter and the sun, the vortices must revolve according to that law.
             But here we found the periodic times of the parts of the vortex to be in the duplicate ratio of the distances from the centre of motion; and this ratio cannot be diminished and reduced to the sesquiplicate, unless either the matter of the vortex be more fluid the farther it is from the centre, or the resistance arising from the want of lubricity in the parts of the fluid should, as the velocity with which the parts of the fluid are separated goes on increasing, be augmented with it in a greater ratio than that in which the velocity increases.
             But neither of these suppositions seem reasonable.
