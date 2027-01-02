@@ -1,8 +1,295 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XIV. Of the motion of very small bodies when agitated by centripetal forces tending to the several parts of any very great body -->
 <chapter xml:id="ch16" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 243 (PDF 249): the section begins below the end of Section XIII's Scholium -->
+    <!-- Original: Section XIV (printed "SECTION XIV."; the title is printed in italic, with a final full stop) -->
     <title>Of the motion of very small bodies when agitated by centripetal forces tending to the several parts of any very great body</title>
+
+    <!-- Original: Proposition XCIV. Theorem XLVIII. -->
+    <proposition xml:id="ch16-proposition-94">
+        <title>Theorem XLVIII</title>
+        <statement>
+            <p>
+                If two similar mediums be separated from each other by a space terminated on both sides by parallel planes, and a body in its passage through that space be attracted or impelled perpendicularly towards either of those mediums, and not agitated or hindered by any other force; and the attraction be every where the same at equal distances from either plane, taken towards the same hand of the plane; I say, that the sine of incidence upon either plane will be to the sine of emergence from the other plane in a given ratio.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 243 (PDF 249), set at the right of the text of Case 1 -->
+    <figure xml:id="ch16-figure-1">
+        <caption/>
+        <image source="ch16-figure-1" width="34%">
+            <description>
+                <p>
+                    Two horizontal parallel lines: the upper, the plane <m>\mathrm{A}a</m>, with A at the left, H a little to the right of it, R and <m>a</m> at the right; the lower, the plane <m>\mathrm{B}b</m>, with B at the left and <m>b</m> at the right.
+                    A straight line runs down from G above the upper plane through H, P, L and Q to M, below the lower plane.
+                    A vertical line runs from R down through N, O and I to M.
+                    The line KI, from K at the lower right through I, is produced to meet HM in L.
+                    A dotted circle about the centre L passes through P, N, I and Q; dotted lines join L to N and to I, and LO is drawn perpendicular to MI at O.
+                    A dotted curve, the path HI, runs from H down to I.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Case 1 (printed in small capitals, "Case 1.") -->
+    <paragraphs xml:id="ch16-proposition-94-case-1">
+        <title>Case 1</title>
+        <p>
+            Let <m>\mathrm{A}a</m> and <m>\mathrm{B}b</m> be two parallel planes, and let the body light upon the first plane <m>\mathrm{A}a</m> in the direction of the line GH, and in its whole passage through the intermediate space let it be attracted or impelled towards the medium of incidence, and by that action let it be made to describe a curve line HI, and let it emerge in the direction of the line IK.
+            Let there be erected IM perpendicular to <m>\mathrm{B}b</m> the plane of emergence, and meeting the line of incidence GH prolonged in M, and the plane of incidence <m>\mathrm{A}a</m> in R; and let the line of emergence KI be produced and meet HM in L.
+            About the centre L, with the interval LI, let a circle be described cutting both HM in P and Q, and MI produced in N; and, first, if the attraction or impulse be supposed uniform, the curve HI (by what <em>Galileo</em> has demonstrated) be a parabola, whose property is that of a rec<!-- page 244 (PDF 250) -->tangle under its given <foreign xml:lang="la">latus rectum</foreign> and the line IM is equal to the square of HM; and moreover the line HM will be bisected in L.
+            Whence if to MI there be let fall the perpendicular LO<!-- The L of "LO" is faint on the page. -->, MO, OR will be equal; and adding the equal lines ON, OI, the wholes MN, IR will be equal also.
+            Therefore since IR is given, MN is also given, and the rectangle NMI is to the rectangle under the <foreign xml:lang="la">latus rectum</foreign> and IM, that is, to <m>\mathrm{HM}^2</m> in a given ratio.
+            But the rectangle NMI is equal to the rectangle PMQ, that is, to the difference of the squares <m>\mathrm{ML}^2</m>, and <m>\mathrm{PL}^2</m> or <m>\mathrm{LI}^2</m>; and <m>\mathrm{HM}^2</m> hath a given ratio to its fourth part <m>\mathrm{ML}^2</m>; therefore the ratio of <m>\mathrm{ML}^2 - \mathrm{LI}^2</m> to <m>\mathrm{ML}^2</m> is given, and by conversion the ratio of <m>\mathrm{LI}^2</m> to <m>\mathrm{ML}^2</m><!-- The exponent 2 of this ML is faint on the page. -->, and its subduplicate, the ratio of LI to ML<!-- The L of "ML" is broken on the page. -->.
+            But in every triangle, as LMI, the sines of<!-- The o of "of" is faint on the page. --> the angles are proportional to the opposite sides.
+            Therefore the ratio of the sine of the angle of incidence LMR to the sine of the angle of emergence LIR is given.
+            Q.E.D.<!-- The D is blotted on the page. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered diagram, page 244 (PDF 250), set at the left of the text of Case 2 -->
+    <figure xml:id="ch16-figure-2">
+        <caption/>
+        <image source="ch16-figure-2" width="38%">
+            <description>
+                <p>
+                    Four horizontal parallel lines, the planes <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m> and <m>\mathrm{D}d</m>, labelled A, B, C, D at the left and <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> at the right, the spaces between them growing narrower downwards.
+                    A line, the path of the body, comes down from the upper left and crosses all four planes, bending a little at each.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Case 2 (printed in small capitals, "Case 2.") -->
+    <paragraphs xml:id="ch16-proposition-94-case-2">
+        <title>Case 2</title>
+        <p>
+            Let now the body pass successively through several spaces terminated with parallel planes <m>\mathrm{A}ab\mathrm{B}</m><!-- The bowl of the italic b is broken on the page, so that it looks like an h. -->, <m>\mathrm{B}bc\mathrm{C}</m>, &amp;c., and let it be acted on by a force which is uniform in each of them separately, but different in the different spaces; and by what was just demonstrated, the sine of the angle of incidence on the first plane <m>\mathrm{A}a</m> is to the sine of emergence from the second plane <m>\mathrm{B}b</m> in a given ratio; and this sine of incidence upon the second plane <m>\mathrm{B}b</m> will be to the sine of emergence from the third plane <m>\mathrm{C}c</m> in a given ratio; and this sine to the sine of emergence from the fourth plane <m>\mathrm{D}d</m> in a given ratio; and so on <foreign xml:lang="la">in infinitum</foreign>; and, by equality, the sine of incidence on the first plane to the sine of emergence from the last plane in a given ratio.
+            Let now the intervals of the planes be diminished, and their number be infinitely increased, so that the action of attraction or impulse, exerted according to any assigned law, may become continual, and the ratio of the sine of incidence on the first plane to the sine of emergence from the last plane being all along given, will be given then also.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Proposition XCV. Theorem XLIX. -->
+    <proposition xml:id="ch16-proposition-95">
+        <title>Theorem XLIX</title>
+        <statement>
+            <p>
+                The same things being supposed, I say, that the velocity of the body before its incidence is to its velocity after emergence as the sine of emergence to the sine of incidence<!-- The letters "de" of "incidence" are broken on the page. -->.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 244 (PDF 250), set at the left of the text -->
+    <figure xml:id="ch16-figure-3">
+        <caption/>
+        <image source="ch16-figure-3" width="32%">
+            <description>
+                <p>
+                    Four horizontal parallel lines, the planes <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m> and <m>\mathrm{D}d</m>, labelled at both ends.
+                    A vertical line AG rises from A on the top plane to G.
+                    The line of incidence runs from G through T to H on the top plane, with a dotted perpendicular from T down to <m>v</m> on the plane; from H a curve, the path of the body, runs down through the planes to I on the lowest plane and on to K.
+                    A short vertical line <m>d</m>K drops from <m>d</m> on the lowest plane to K.
+                </p>
+            </description>
+        </image>
+    </figure>
+
     <p>
-        Not yet transcribed (printed pages 243-248).
+        Make AH and <m>\mathrm{I}d</m> equal, and erect the perpendiculars AG, <m>d\mathrm{K}</m> meeting the lines of incidence and emergence GH, IK, in G and K.
+        In GH take TH equal to IK, and to the plane <m>\mathrm{A}a</m> let fall a perpendicular <m>\mathrm{T}v</m>.
+        And (by Cor. 2 of the Laws of Motion<!-- XREF: ch2, Corollary II -->) let the motion of the body be resolved into two, one perpendicular to the planes
+        <!-- page 245 (PDF 251) -->
+        <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m>, &amp;c,<!-- As printed: "&c," without the full stop of the abbreviation. --> and another parallel to them.
+        The force of attraction or impulse, acting in directions perpendicular to those planes, does not at all alter the motion in parallel directions; and therefore the body proceeding with this motion will in equal times go through those equal parallel intervals that lie between the line AG and the point H, and between the point I and the line <m>d\mathrm{K}</m>; that is, they will describe the lines GH, IK in equal times.
+        Therefore the velocity before incidence is to the velocity after emergence as GH to IK or TH, that is, as AH or <m>\mathrm{I}d</m> to <m>v\mathrm{H}</m>, that is (supposing TH or IK radius), as the sine of emergence to the sine of incidence.
+        Q.E.D.
     </p>
+
+    <!-- Original: Proposition XCVI. Theorem L. -->
+    <proposition xml:id="ch16-proposition-96">
+        <title>Theorem L</title>
+        <statement>
+            <p>
+                The same things being supposed, and that the motion before incidence is swifter than afterwards; I say, that if the line of incidence be inclined continually, the body will be at last reflected, and the angle of reflexion will be equal to the angle of incidence.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 245 (PDF 251), set at the right of the text -->
+    <figure xml:id="ch16-figure-4">
+        <caption/>
+        <image source="ch16-figure-4" width="44%">
+            <description>
+                <p>
+                    Five horizontal parallel lines, the planes <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m>, <m>\mathrm{D}d</m> and <m>\mathrm{E}e</m>, labelled A to E at the left and <m>a</m> to <m>e</m> at the right.
+                    A path comes down from G at the upper left, crossing the planes at H, P and Q, touches the plane <m>\mathrm{D}d</m> at R, and rises again symmetrically through <m>q</m>, <m>p</m> and <m>h</m> to <m>g</m> at the upper right.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For conceive the body passing between the parallel planes <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m>, &amp;c., to describe parabolic arcs as above; and let those arcs be HP, PQ, QR, &amp;c.
+        And let the obliquity of the line of incidence GH to the first plane <m>\mathrm{A}a</m> be such that the sine of incidence may be to the radius of the circle whose sine it is, in the same ratio which the same sine of incidence hath to the sine of emergence from the plane <m>\mathrm{D}d</m> into the space <m>\mathrm{D}de\mathrm{E}</m>; and because the sine of emergence is now become equal to radius, the angle of emergence will be a right one, and therefore the line of emergence will coincide with the plane <m>\mathrm{D}d</m>.
+        Let the body come to this plane in the point R; and because the line of emergence coincides with that plane, it is manifest that the body can proceed no farther towards the plane <m>\mathrm{E}e</m>.
+        But neither can it proceed in the line of emergence <m>\mathrm{R}d</m>; because it is perpetually attracted or impelled towards the medium of incidence.
+        It will return, therefore, between the planes <m>\mathrm{C}c</m>, <m>\mathrm{D}d</m>, describing an arc of a parabola <m>\mathrm{QR}q</m>, whose principal vertex (by what <em>Galileo</em> has demonstrated) is in R, cutting the plane <m>\mathrm{C}c</m> in the same angle at <m>q</m>, that it did before at Q; then going on in the parabolic arcs <m>qp</m>, <m>ph</m>, &amp;c., similar and equal to the former arcs QP, PH, &amp;c., it will cut the rest of the planes in the same angles at <m>p</m>, <m>h</m>, &amp;c., as it did before in P, H, &amp;c., and will emerge at last with the same obliquity at <m>h</m> with which it first impinged on that plane at H.
+        Conceive now the intervals of the planes <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, <m>\mathrm{C}c</m>, <m>\mathrm{D}d</m>, <m>\mathrm{E}e</m>, &amp;c., to be infinitely diminished, and the number infinitely increased, so that the action of attraction or impulse, exerted according to any assigned law, may become continual; and, the angle of emergence remaining all along<!-- The n of "along" is broken on the page. --> equal to the angle of incidence, will be equal to the same also at last.
+        Q.E.D.
+    </p>
+
+    <!-- page 246 (PDF 252) -->
+    <!-- Original: Scholium (unnumbered) -->
+    <remark xml:id="ch16-scholium-1">
+        <title>Scholium</title>
+        <p>
+            These attractions bear a great resemblance to the reflexions and refractions of light made in a given ratio of the secants, as was discovered by <em>Snellius</em>; and consequently in a given ratio of the sines, as was exhibited by <em>Des Cartes</em>.
+            For it is now certain from the phenomena of <em>Jupiter's</em> satellites, confirmed by the observations of different astronomers, that light is propagated in succession, and requires about seven or eight minutes to travel from the sun to the earth.
+            Moreover, the rays of light that are in our air (as lately was discovered by <em>Grimaldus</em>, by the admission of light into a dark room through a small hole, which I have also tried) in their passage near the angles of bodies, whether transparent or opaque (such as the circular and rectangular edges of gold, silver and brass coins, or of knives, or broken pieces of stone or glass), are bent or inflected round those bodies as if they were attracted to them; and those rays which in their passage come nearest to the bodies are the most inflected, as if they were most attracted; which thing I myself have also carefully observed.
+            And those which pass at greater distances are less inflected; and those at still greater distances are a little inflected the contrary way, and form three fringes of colours.
+            In the figure <m>s</m> represents the edge of a knife, or any kind of wedge <m>\mathrm{A}s\mathrm{B}</m>; and <m>gowog</m>, <m>fnvnf</m><fn xml:id="ch16-corrected-1">The original prints <m>fnunf</m>, an apparent misprint for <m>fnvnf</m>. The arc of this ray is printed <m>nvn</m>, the figure marks the points <m>n</m> and <m>v</m> on it, and every other ray repeats the letters of its arc (<m>gowog</m> and <m>owo</m>, <m>emtme</m> and <m>mtm</m>, <m>dlsld</m> and <m>lsl</m>).</fn>, <m>emtme</m>, <m>dlsld</m>, are rays inflected towards the knife in the arcs <m>owo</m>, <m>nvn</m>, <m>mtm</m>, <m>lsl</m>; which inflection is greater or less according to their distance from the knife.
+            Now since this inflection of the rays is performed in the air without the knife, it follows that the rays which fall upon the knife are first inflected in the air before they touch the knife.
+            And the case is the same of the rays falling upon glass.
+            The refraction, therefore, is made not in the point of incidence, but gradually, by a continual inflection of the rays; which is done partly in the air before they touch the glass, partly (if I mistake not) within the glass, after they have entered it; as is represented in the rays <m>ckzc</m>, <m>biyb</m><!-- The dot of the i is faint on the page. -->, <m>ahxa</m>, falling upon <m>r</m>, <m>q</m>, <m>p</m>, and inflected between <m>k</m> and <m>z</m>, <m>i</m> and <m>y</m>, <m>h</m> and <m>x</m>.
+            Therefore because of the analogy there is between the propagation of the rays of<!-- The o of "of" has not printed; a blank space stands before the f. --> light and the motion of bodies, I thought it not amiss to add the following<!-- The n of "following" has not printed; a blank space stands in its place. --> Propositions for optical uses; not at all considering the nature of the rays of light, or inquiring whether they are bodies or not; but only determining the trajectories of bodies which are extremely like the trajectories of the rays.
+        </p>
+        <!-- Original: unnumbered diagram, page 246 (PDF 252), set across the page between "or any" and "kind of wedge" -->
+        <figure xml:id="ch16-figure-5">
+            <caption/>
+            <image source="ch16-figure-5" width="79%">
+                <description>
+                    <p>
+                        Two drawings side by side.
+                        On the left, the knife: two lines from A and B at the top converge downwards to its edge <m>s</m>.
+                        Dotted rays come in from the upper left, marked <m>d</m>, <m>c</m>, <m>f</m>, <m>g</m> at the left edge, bend in small arcs near the edge (the points <m>l</m>, <m>s</m>, <m>m</m>, <m>t</m>, <m>n</m>, <m>v</m>, <m>o</m>, <m>w</m> are marked there), and go out to the right towards <m>d</m>, <m>e</m>, <m>f</m>, <m>g</m>.
+                        On the right, the glass: a horizontal line is its surface.
+                        Three dotted rays come down from <m>c</m>, <m>b</m>, <m>a</m> at the upper right through <m>k</m>, <m>i</m>, <m>h</m>, meet the surface at <m>r</m>, <m>q</m>, <m>p</m>, pass <m>z</m>, <m>y</m>, <m>x</m> below it, and go on down to <m>c</m>, <m>b</m>, <m>a</m> at the bottom, bending gradually as they cross.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </remark>
+
+    <!-- page 247 (PDF 253) -->
+    <!-- Original: Proposition XCVII. Problem XLVII. -->
+    <proposition xml:id="ch16-proposition-97">
+        <title>Problem XLVII</title>
+        <statement>
+            <p>
+                Supposing the sine of incidence upon any superficies to be in a given ratio to the sine of emergence; and that the inflection of the paths of those bodies near that superficies is performed in a very short space, which may be considered as a point; it is required to determine such a superficies as may cause all the corpuscles issuing from any one given place to converge to another given place.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 247 (PDF 253), set at the right of the text -->
+    <figure xml:id="ch16-figure-6">
+        <caption/>
+        <image source="ch16-figure-6" width="41%">
+            <description>
+                <p>
+                    A horizontal axis runs from A at the left through C, N and M to B at the right.
+                    A curve rises from C through D and on towards E.
+                    Lines run from A through D to beyond E, and from D down to B; a second curve, drawn near B, crosses the axis there.
+                    From E short perpendiculars fall on AD produced at F and on DB at G.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let A be the place from whence the corpuscles diverge; B the place to which they should converge; CDE the curve line which by its revolution round the axis AB describes the superficies sought; D, E, any two points of that curve; and EF, EG, perpendiculars let fall on the paths of the bodies AD, DB.
+        Let the point D approach to and coalesce with the point E; and the ultimate ratio of the line DF by which AD is increased, to the line DG by which DB is diminished, will be the same as that of the sine of incidence to the sine of emergence.<!-- The full stop has not printed; a sentence-wide space stands after "emergence" before "Therefore". -->
+        Therefore the ratio of the increment of the line AD to the decrement of the line DB is given; and therefore if in the axis AB there be taken any where the point C through which the curve CDE must pass, and CM the increment of AC be taken in that given ratio to CN the decrement of BC, and from the centres A, B, with the intervals AM, BN, there be described two circles cutting each other in D; that point D will touch the curve sought CDE, and, by touching it any where at pleasure, will determine that curve.
+        Q.E.I.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition XCVII) -->
+    <corollary xml:id="ch16-proposition-97-corollary-1">
+        <statement>
+            <p>
+                By causing the point A or B to go off sometimes <foreign xml:lang="la">in infinitum</foreign>, and sometimes to move towards other parts of the point C, will be obtained all those figures which <em>Cartesius</em> has exhibited in his <pubtitle>Optics</pubtitle> and <pubtitle>Geometry</pubtitle> relating to refractions.
+                The invention of which <em>Cartesius</em> having thought fit to conceal, is here laid open in this Proposition.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: unnumbered diagram, page 247 (PDF 253), set at the right of the text of Cor. 2 -->
+    <figure xml:id="ch16-figure-7">
+        <caption/>
+        <image source="ch16-figure-7" width="40%">
+            <description>
+                <p>
+                    A horizontal line runs from A at the left through C.
+                    A line rises from A through P to D, and a curve, the superficies CD, rises from C through D and beyond.
+                    A horizontal line runs from Q through D to K.
+                    Dotted curves run from C up to P and to Q.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. 2 (of Proposition XCVII) -->
+    <corollary xml:id="ch16-proposition-97-corollary-2">
+        <statement>
+            <p>
+                If a body lighting on any superficies CD in the direction of a right line AD, drawn according to any law, should emerge in the direction of another right line DK; and from the point C there be drawn curve lines CP, CQ, always perpendicular to AD, DK; the increments of the lines PD, QD, and therefore the lines themselves PD, QD, generated by those increments, will be as the sines of incidence and emergence to each other, and <foreign xml:lang="la">è contra</foreign>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition XCVIII. Problem XLVIII. -->
+    <proposition xml:id="ch16-proposition-98">
+        <title>Problem XLVIII</title>
+        <statement>
+            <p>
+                The same things supposed; if round the axis AB any attractive superficies be described as CD, regular or irregular, through which the bodies issuing from the given place A must pass; it is required to find
+                <!-- page 248 (PDF 254) -->
+                a second attractive superficies EF, which may make those bodies converge to a given place B.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 248 (PDF 254), set at the left of the text -->
+    <figure xml:id="ch16-figure-8">
+        <caption/>
+        <image source="ch16-figure-8" width="60%">
+            <description>
+                <p>
+                    A horizontal axis runs from A at the left through C, E and B to G at the right.
+                    A long line rises from A through P and D to H at the upper right.
+                    A curve, the first superficies, rises from C through D; a second curve, the superficies EF, rises from E to F.
+                    A horizontal line runs from Q through D and S to K, and a line runs from K down through B to L; lines join D to L and F to B, with R marked on FB.
+                    Dotted curves run from C up to P and Q, and from E up to R and S.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let a line joining AB cut the first superficies in C and the second in E, the point D being taken any how at pleasure.
+        And supposing the sine of incidence on the first superficies to the sine of emergence from the same, and the sine of emergence from the second superficies to the sine of incidence on the same, to be as any given quantity M to another given quantity N; then produce AB to G, so that BG may be to CE as <m>\mathrm{M} - \mathrm{N}</m> to N; and AD to H, so that AH may be equal to AG<!-- A speck stands over the A of "AG" on the page. -->; and DF to K, so that DK may be to DH as N to M.
+        Join KB, and about the centre D with the interval DH describe a circle meeting KB produced in L, and draw BF parallel to DL; and the point F will touch the line EF, which, being turned round the axis AB, will describe the superficies sought.
+        Q.E.F.
+    </p>
+
+    <p>
+        For conceive the lines CP, CQ to be every where perpendicular to AD, DF, and the lines ER, ES to FB, FD respectively, and therefore QS to be always equal to CE; and (by <xref ref="ch16-proposition-97-corollary-2" text="custom">Cor. 2, Prop. XCVII</xref>) PD will be to QD as M to N, and therefore as DL to DK, or FB to FK; and by division as <m>\mathrm{DL} - \mathrm{FB}</m> or <m>\mathrm{PH} - \mathrm{PD} - \mathrm{FB}</m> to FD or <m>\mathrm{FQ} - \mathrm{QD}</m>; and by composition as <m>\mathrm{PH} - \mathrm{FB}</m> to FQ, that is (because PH and CG, QS and CE, are equal), as <m>\mathrm{CE} + \mathrm{BG} - \mathrm{FR}</m> to <m>\mathrm{CE} - \mathrm{FS}</m>.
+        But (because BG is to CE as <m>\mathrm{M} - \mathrm{N}</m> to N) it comes to pass also that <m>\mathrm{CE} + \mathrm{BG}</m> is to CE as M to N; and therefore, by division, FR is to FS as M to N; and therefore (by <xref ref="ch16-proposition-97-corollary-2" text="custom">Cor. 2, Prop XCVII</xref><!-- As printed: "Prop" without its full stop. -->) the superficies EF compels a body, falling upon it in the direction DF, to go on in the line FR to the place B.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Scholium (unnumbered) -->
+    <remark xml:id="ch16-scholium-2">
+        <title>Scholium</title>
+        <p>
+            In the same manner one may go on to three or more superficies.
+            But of all figures the sphærical is the most proper for optical uses.
+            If the object glasses of telescopes were made of two glasses of a sphærical figure, containing water between them, it is not unlikely that the errors of the refractions made in the extreme parts of the superficies of the glasses may be accurately enough corrected by the refractions of the water.
+            Such object glasses are to be preferred before elliptic and hyperbolic glasses, not only because they may be formed with more ease and accuracy, but because the pencils of rays situate without the axis of the glass would be more accurately refracted by them.
+            But the different refrangibility of different rays is the real obstacle that hinders optics from being made perfect by sphærical or any other figures.
+            Unless the errors thence arising can be corrected, all the labour spent in correcting the others is quite thrown away.
+        </p>
+    </remark>
 </chapter>

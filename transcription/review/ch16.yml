@@ -1,0 +1,32 @@
+entry: ch16
+decisions:
+  - pdf_page: 252
+    where: "Scholium, the rays inflected towards the knife"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '<m>fnunf</m>'
+    corrected: '<m>fnvnf</m>'
+    prints: '$fnunf$'
+    means: '$fnvnf$'
+    reason: 'The arc of this ray is printed $nvn$, the figure marks the points $n$ and $v$ on it, and every other ray repeats the letters of its arc ($gowog$ and $owo$, $emtme$ and $mtm$, $dlsld$ and $lsl$).'
+    note: "the page clearly prints fnunf, a u for v; the arc nvn, the figure's labels n and v, and the pattern of the other rays allow only fnvnf; the old 'As printed' comment was taken out"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 253
+    where: "Prop. XCVII, solution, \"to the sine of emergence Therefore the ratio\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page leaves a full sentence-wide space after \"emergence\" before the capital of \"Therefore\": the full stop failed to print, like the o of \"of\" and the n of \"following\" on the facing page, which the entry already restores with comments. The full stop is now written, with a comment saying what the page shows, instead of the 'As printed' comment"
+  - pdf_page: 254
+    where: "Prop. XCVIII, proof, second citation \"Cor. 2, Prop XCVII\"; also PDF 251, first line \"&c,\""
+    pdf_pages: [254, 251]
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "both pages print the abbreviations without a full stop and with no gap for one (\"Prop XCVII\", \"&c,\"); a missing abbreviation point changes neither the sense nor the reference and is not a slip Porism corrects, so the text stays as printed with its existing comments"
+summary: "Three misprint findings settled on the page images: \"fnunf\" for \"fnvnf\" sent for correction (CORRECTED 1); the unprinted full stop after \"emergence\" restored as a faint mark; the missing abbreviation points in \"Prop XCVII\" and \"&c,\" left as printed."
