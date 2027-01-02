@@ -1,0 +1,30 @@
+entry: ch20
+decisions:
+  - pdf_page: 293
+    where: "Lemma III, second paragraph of the proof, \"ex æquo perturbatè, to TQ to PQ\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'to TQ to PQ'
+    corrected: 'TQ to PQ'
+    prints: '"to TQ to PQ"'
+    means: '"TQ to PQ"'
+    reason: 'The compounded proportion is TQ to PQ as PQ to 2PS, which gives $\mathrm{PQ}^2 = \mathrm{TQ} \times 2\mathrm{PS}$ in the next sentence; the first "to" is a stray word.'
+    note: "the page clearly prints 'to TQ to PQ as PQ to 2PS'; the leading 'to' is superfluous and only its removal makes sense of the sentence; the as-printed comment is replaced by the CORRECTED marker"
+  - pdf_page: 294
+    where: "Prop. XV, proof, after \"as OS/(OP × SP)\" at the end of the line"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page indeed has no full stop after the fraction; the transcription keeps this with a comment. A missing full stop changes nothing in the sense and is not mended as a slip"
+  - pdf_page: 296
+    where: "Cor. 8 of Prop. XV, \"between every two circles. the motion\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints a full stop and lower-case 'the', as transcribed with a comment; a comma or a capital 'The' would both mend it, so there is no single correction and the sense is unaffected"
+summary: "All three findings confirmed on the scan. The stray \"to\" in Lemma III is marked for correction (CORRECTED 1). The two punctuation slips (no full stop on PDF 294, full stop before lower case on PDF 296) stay as printed with their comments."

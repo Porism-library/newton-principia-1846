@@ -40,7 +40,7 @@
     </p>
 
     <p>
-        Draw QD, SE perpendicular to OP, and the ultimate ratios of the lines will be as follows: TQ to PD as TS or PS to PE, or 2PO to 2PS;<!-- The semicolon after "2PS" is broken on the page: only a raised dot shows. --> and PD to PQ as PQ to 2PO; and, <foreign xml:lang="la">ex æquo perturbatè</foreign>, to TQ to PQ as PQ to 2PS.<!-- As printed: "to TQ to PQ"; the first "to" looks superfluous ("TQ to PQ as PQ to 2PS"). -->
+        Draw QD, SE perpendicular to OP, and the ultimate ratios of the lines will be as follows: TQ to PD as TS or PS to PE, or 2PO to 2PS;<!-- The semicolon after "2PS" is broken on the page: only a raised dot shows. --> and PD to PQ as PQ to 2PO; and, <foreign xml:lang="la">ex æquo perturbatè</foreign>, TQ to PQ as PQ to 2PS.<fn xml:id="ch20-corrected-1">The original prints <q>to TQ to PQ</q>, an apparent typo for <q>TQ to PQ</q>. The compounded proportion is TQ to PQ as PQ to 2PS, which gives <m>\mathrm{PQ}^2 = \mathrm{TQ} \times 2\mathrm{PS}</m> in the next sentence; the first <q>to</q> is a stray word.</fn>
         Whence <m>\mathrm{PQ}^2</m> becomes equal to <m>\mathrm{TQ} \times 2\mathrm{PS}</m>.
         Q.E.D.
     </p>
