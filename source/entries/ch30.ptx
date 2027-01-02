@@ -1,7 +1,109 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: unnumbered heading "OF THE MOTION OF THE MOON'S NODES." in large capitals, below a rule; Machin's paper, which Newton inserts at the end of the Scholium to Prop. XXXIII (ch29). Every paragraph of the paper opens with a quotation mark, and only its last closes one; these marks are written with lq and rq. -->
 <chapter xml:id="ch30" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 437 (PDF 443): the heading stands about half-way down the page, below the end of Newton's Scholium to Prop. XXXIII -->
     <title>Of the motion of the moon's nodes</title>
+    <!-- No byline is printed; Newton's Scholium just before (ch29) says that the paper is Mr. Machin's. -->
+
+    <!-- Original: Proposition I (printed "“ PROPOSITION I.", with an opening quotation mark before the heading, which a PreTeXt title cannot hold) -->
+    <proposition xml:id="ch30-proposition-1">
+        <statement>
+            <p>
+                <!-- The opening quotation mark before "The" is worn to a single stroke. -->
+                <lq/>The mean motion of the sun from the node is defined by a geometric mean proportional between the mean motion of the sun and that mean motion with which the sun recedes with the greatest swiftness from the node in the quadratures.
+            </p>
+        </statement>
+    </proposition>
+
     <p>
-        Not yet transcribed (printed pages 437-440).
+        <lq/>Let T be the earth's place, <m>\mathrm{N}n</m> the line of the moon's nodes at any given time, KTM a perpendicular thereto, TA a right line revolving about the centre with the same angular velocity with which the sun and the node recede from one another, in such sort that the angle between the quiescent right line <m>\mathrm{N}n</m> and the revolving line TA may be always equal to the distance of the places of the sun and node.
+        Now if any right line TK be divided into parts TS and SK, and those parts be taken as the mean horary motion of the sun to the mean horary motion of the node in the quadratures, and there be taken the right line TH, a mean proportional between the part TS and the whole TK, this right line will be proportional to the sun's mean motion from the node.
     </p>
+
+    <!-- Original: unnumbered diagram at the top of page 438 (PDF 444), in the middle of the next paragraph (between "the semi-axis TH" and "and TN") -->
+    <figure xml:id="ch30-figure-1">
+        <caption/>
+        <image source="ch30-figure-1" width="55%">
+            <description>
+                <p>
+                    A circle with centre T, its vertical diameter from N at the top to <m>n</m> at the bottom, and its horizontal diameter from K at the left to M at the right.
+                    An ellipse inside it, through N and <m>n</m>, crosses the horizontal diameter at H on the left and L on the right; a short tick marks S on TK between H and T.
+                    A horizontal chord from F on the circle at the upper left to <m>f</m> on the circle at the upper right crosses the vertical diameter at G and meets the ellipse at B.
+                    The line from A on the circle through B to T runs on to <m>\beta</m> on the circle at the lower right; the line from F to T is drawn too.
+                    A dotted line from <m>a</m> on the circle, just above A, runs to T, crossing the ellipse at <m>b</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        <lq/>For let there be described the circle <m>\mathrm{NK}n\mathrm{M}</m> from the centre T and with the radius TK, and about the same centre, with the semi-axis TH
+        <!-- page 438 (PDF 444) -->
+        and TN, let there be described an ellipsis <m>\mathrm{NH}n\mathrm{L}</m>; and in the time in which the sun recedes from the node through the arc <m>\mathrm{N}a</m>, if there be drawn the right line <m>\mathrm{T}ba</m>, the area of the sector <m>\mathrm{NT}a</m> will be the exponent of the sum of the motions of the sun and node in the same time.
+        Let, therefore, the extremely small arc <m>a\mathrm{A}</m> be that which the right line <m>\mathrm{T}ba</m>, revolving according to the aforesaid law, will uniformly describe in a given particle of time, and the extremely small sector <m>\mathrm{TA}a</m> will be as the sum of the velocities with which the sun and node are carried two different ways in that time.
+        Now the sun's velocity is almost uniform, its inequality being so small as scarcely to produce the least inequality in the mean motion of the nodes.
+        The other part of this sum, namely, the mean quantity of the velocity of the node, is increased in the recess from the syzygies in a duplicate ratio of the sine of its distance from the sun (by Cor. Prop. XXXI<!-- XREF: ch29, Prop. XXXI, Cor. -->, of this Book), and, being greatest in its quadratures with the sun in K, is in the same ratio to the sun's velocity as SK to TS, that is, as (the difference of the squares of TK and TH, or) the rectangle KHM to <m>\mathrm{TH}^2</m>.
+        But the ellipsis NBH divides the sector <m>\mathrm{AT}a</m>, the exponent of the sum of these two velocities, into two parts <m>\mathrm{AB}ba</m> and <m>\mathrm{BT}b</m>, proportional to the velocities.
+        For produce BT to the circle in <m>\beta</m>, and from the point B let fall upon the greater axis the perpendicular BG, which being produced both ways may meet the circle in the points F and <m>f</m>; and because the space <m>\mathrm{AB}ba</m> is to the sector <m>\mathrm{TB}b</m> as the rectangle <m>\mathrm{AB}\beta</m> to <m>\mathrm{BT}^2</m> (that rectangle being equal to the difference of the squares of TA and TB, because the right line <m>\mathrm{A}\beta</m> is equally cut in T, and unequally in B), therefore when the space <m>\mathrm{AB}ba</m> is the greatest of all in K, this ratio will be the same as the ratio of the rectangle KHM to <m>\mathrm{HT}^2</m>.
+        But the greatest mean velocity of the node was shewn above to be in that very
+        <!-- page 439 (PDF 445) -->
+        ratio to the velocity of the sun; and therefore in the quadratures the sector <m>\mathrm{AT}a</m> is divided into parts proportional to the velocities.
+        And because the rectangle KHM is to <m>\mathrm{HT}^2</m> as <m>\mathrm{FB}f</m> to <m>\mathrm{BG}^2</m>, and the rectangle <m>\mathrm{AB}\beta</m> is equal to the rectangle <m>\mathrm{FB}f</m>, therefore the little area <m>\mathrm{AB}ba</m>, where it is greatest, is to the remaining sector <m>\mathrm{TB}b</m> as the rectangle <m>\mathrm{AB}\beta</m> to <m>\mathrm{BG}^2</m><!-- As printed: no full stop after "BG²", at the end of the line, before "But"; a full stop seems to be missing. -->
+        But the ratio of these little areas always was as the rectangle <m>\mathrm{AB}\beta</m> to <m>\mathrm{BT}^2</m>; and therefore the little area <m>\mathrm{AB}ba</m> in the place A is less than its correspondent little area in the quadratures in the duplicate ratio of<!-- The o of "of" is broken and shows as a thin curve. --> BG to BT, that is, in the duplicate ratio of the sine of the sun's distance from the node.
+        And therefore the sum of all the little areas <m>\mathrm{AB}ba</m>, to wit, the space ABN, will be as the motion of the node in the time in which the sun hath been going over the arc NA since he left the node; and the remaining space, namely, the elliptic sector NTB, will be as the<!-- The t of "the" is broken and barely shows. --> sun's mean motion in the same time.
+        And because the mean annual motion of the node is that motion which it performs in the time that the sun completes one period of its course, the mean motion of the node from the sun will be to the mean motion of the sun itself as the area of the circle to the area of the ellipsis; that is, as the right line TK to the right line TH, which is a mean proportional between TK and TS; or, which comes to the same as the mean proportional TH to the right line TS.
+    </p>
+
+    <!-- Original: Proposition II (printed "“PROPOSITION II.", with an opening quotation mark before the heading) -->
+    <proposition xml:id="ch30-proposition-2">
+        <statement>
+            <p>
+                <lq/>The mean motion of the moon's nodes being given, to find their true motion.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        <lq/>Let the angle A be the distance of the sun from the mean place of the node, or the sun's mean motion from the node.
+        Then if we take the angle B, whose tangent is to the tangent of the angle A as TH to TK, that is,
+        <!-- page 440 (PDF 446) -->
+        in the sub-duplicate ratio of the mean horary motion of the sun to the mean horary motion of the sun from the node, when the node is in the quadrature, that angle B will be the distance of the sun from the node's true place.
+        For join FT, and, by the demonstration of the <xref ref="ch30-proposition-1" text="custom">last Proposition</xref><fn xml:id="ch30-corrected-1">The original prints <q>Proportion</q>, an apparent typo for <q>Proposition</q>. The demonstration referred to is that of Proposition I, where FTN and ATN are shown to be the mean and true distances.</fn>, the angle FTN will be the distance of the sun from the mean place of the node, and the angle ATN the distance from the true place, and the tangents of these angles are between themselves as TK to TH.
+    </p>
+
+    <!-- Original: unnumbered diagram at the foot of page 439 (PDF 445), in the middle of the paragraph above (after "that is,"); the diagram of Prop. I printed again -->
+    <figure xml:id="ch30-figure-2">
+        <caption/>
+        <image source="ch30-figure-2" width="55%">
+            <description>
+                <p>
+                    The diagram of Proposition I printed again: a circle with centre T, vertical diameter N<ndash/><m>n</m>, horizontal diameter K<ndash/>M; an ellipse through N and <m>n</m> crossing KM at H and L, with S marked between H and T; the chord F<m>f</m> crossing NT at G and the ellipse at B; the line from A through B and T to <m>\beta</m>; the line FT; and a dotted line from <m>a</m> to T crossing the ellipse at <m>b</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Cor. (of Proposition II; printed "“ COR.", in small capitals, with an opening quotation mark) -->
+    <corollary xml:id="ch30-proposition-2-corollary">
+        <statement>
+            <p>
+                <lq/>Hence the angle FTA is the equation of the moon's nodes; and the sine of this angle, where it is greatest in the octants, is to the radius as KH to <m>\mathrm{TK} + \mathrm{TH}</m>.
+                But the sine of this equation in any other place A is to the greatest sine as the sine of the sums of the angles <m>\mathrm{FTN} + \mathrm{ATN}</m> to the radius; that is, nearly as the sine of double the distance of the sun from the mean place of the node (namely, <m>2\mathrm{FTN}</m>) to the radius.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Scholium (printed "“SCHOLIUM.", with an opening quotation mark before the heading) -->
+    <remark xml:id="ch30-scholium">
+        <title>Scholium</title>
+        <p>
+            <lq/>If the mean horary motion of the nodes in the quadratures be <m>16''\ 16'''\ 37^{\mathrm{iv}}.\ 42^{\mathrm{v}}.</m><!-- As printed: a full stop after "42v", before the lowercase "that is"; a comma seems to be meant. --> that is, in a whole sidereal year, <m>39^\circ\ 38'\ 7''\ 50'''</m>, TH will be to TK in the subduplicate ratio of the number <m>9{,}0827646</m> to the number <m>10{,}0827646</m>, that is, as <m>18{,}6524761</m> to <m>19{,}6524761</m>.
+            And, therefore, TH is to HK as <m>18{,}6524761</m> to 1; that is, as the motion of the sun in a sidereal year to the mean motion of the node <m>19^\circ\ 18'\ 1''\ 23\tfrac{2}{3}'''</m>.
+        </p>
+        <p>
+            <lq/>But if the mean motion of the moon's nodes in 20 Julian years is <m>386^\circ\ 50'\ 15''</m>, as is collected from the observations made use of in the theory of the moon, the mean motion of the nodes in one sidereal year will be <m>19^\circ\ 20'\ 31''\ 58'''</m>.<!-- As printed: a full stop before the lowercase "and TH"; a comma or semicolon seems to be meant. --> and TH will be to HK as <m>360^\circ</m> to <m>19^\circ\ 20'\ 31''\ 58'''</m>; that is, as <m>18{,}61214</m> to 1: and from hence the mean horary motion of the nodes in the quadratures will come out <m>16''\ 18'''\ 48^{\mathrm{iv}}</m>.
+            And the greatest equation of the nodes in the octants will be <m>1^\circ\ 29'\ 57''</m>.<rq/>
+        </p>
+    </remark>
+    <!-- The chapter ends here, partway down page 440 (PDF 446); Proposition XXXIV (ch31) follows. -->
 </chapter>
