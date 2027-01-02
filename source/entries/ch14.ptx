@@ -1,8 +1,944 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XII. Of the attractive forces of spherical bodies -->
 <chapter xml:id="ch14" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Of the attractive forces of spherical bodies</title>
+    <!-- page 218 (PDF 224) -->
+    <!-- Original: Section XII (printed "SECTION XII."; the title is printed in italic, with the æ ligature and a final full stop) -->
+    <title>Of the attractive forces of sphærical bodies</title>
+
+    <!-- Original: Proposition LXX. Theorem XXX. -->
+    <proposition xml:id="ch14-proposition-70">
+        <title>Theorem XXX</title>
+        <statement>
+            <p>
+                If to every point of a sphærical surface there tend equal centripetal forces decreasing in the duplicate ratio of the distances from those points; I say, that a corpuscle placed within that superficies will not be attracted by those forces any way.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 218 (PDF 224), set at the left of the text -->
+    <figure xml:id="ch14-figure-1">
+        <caption/>
+        <image source="ch14-figure-1" width="29%">
+            <description>
+                <p>
+                    A circle, the sphærical superficies HIKL.
+                    Two right lines cross at the point P inside it, a little above the centre: one runs from I on the left of the circle to L on the right, the other from H, just below I, to K, just above L.
+                    The small arcs HI and KL are cut off between them.
+                </p>
+            </description>
+        </image>
+    </figure>
+
     <p>
-        Not yet transcribed (printed pages 218-233).
+        Let HIKL, be that sphærical superficies, and P a corpuscle placed within.
+        Through P let there be drawn to this superficies to two lines HK, IL, intercepting very small arcs HI, KL; and because (by Cor. 3, Lem. VII<!-- XREF: ch3, Lemma VII, Cor. 3 -->) the triangles HPI, LPK are alike, those arcs will be proportional to the distances HP LP<!-- As printed: no comma between "HP" and "LP" (at a line end). -->; and any particles at HI and KL of the sphærical superficies, terminated by right lines passing through P, will be in the duplicate ratio of those distances.
+        Therefore the forces of these particles exerted upon the body P are equal between themselves.
+        For the forces are as the particles directly, and the squares of the distances inversely.
+        And these two ratios compose the ratio of equality.
+        The attractions therefore, being made equally towards contrary parts, destroy each other.
+        And by a like reasoning all the attractions through the whole sphærical superficies are destroyed by contrary attractions.
+        Therefore the body P will not be any way impelled by those attractions.
+        Q.E.D.
     </p>
+
+    <!-- Original: Proposition LXXI. Theorem XXXI. -->
+    <proposition xml:id="ch14-proposition-71">
+        <title>Theorem XXXI</title>
+        <statement>
+            <p>
+                The same things supposed as above, I say, that a corpuscle placed without the sphærical superficies is attracted towards the centre of the sphere with a force reciprocally proportional to the square of its distance from that centre.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let AHKB, <m>ahkb</m>, be two equal sphærical superficies described about
+        <!-- page 219 (PDF 225) -->
+        the centre S, <m>s</m>; their diameters AB, <m>ab</m>; and let P and <m>p</m> be two corpuscles situate without the spheres in those diameters produced.
+        Let there
+    </p>
+
+    <!-- Original: two unnumbered diagrams side by side, page 219 (PDF 225), set in the middle of a sentence -->
+    <figure xml:id="ch14-figure-2">
+        <caption/>
+        <image source="ch14-figure-2" width="36%">
+            <description>
+                <p>
+                    The first sphere, in capital letters.
+                    A circle about the centre S, with its diameter AB drawn horizontally and produced to the left to the corpuscle P outside the circle.
+                    From P two right lines run up to the right through the circle: PHK meets the circle at H and K, and PIL at I and L; the arcs HK and IL are cut off on the upper left and upper right of the circle.
+                    From S perpendiculars SD and SE fall on the lines PK and PL; SD cuts PL in F.
+                    From I a short perpendicular IR falls on PK, and a perpendicular IQ falls on the diameter, with Q just to the right of A.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch14-figure-3">
+        <caption/>
+        <image source="ch14-figure-3" width="37%">
+            <description>
+                <p>
+                    The second sphere, the same construction in small letters: a circle about the centre <m>s</m>, its diameter <m>ab</m> produced to the corpuscle <m>p</m> on the left, the lines <m>phk</m> and <m>pil</m>, the perpendiculars <m>sd</m> and <m>se</m> with <m>f</m> where <m>sd</m> cuts <m>pl</m>, and the short perpendiculars <m>ir</m> and <m>iq</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        be drawn from the corpuscles the lines PHK, PIL, <m>phk</m>, <m>pil</m>, cutting off from the great circles AHB, <m>ahb</m>, the equal arcs HK, <m>hk</m>, IL, <m>il</m>; and to those lines let fall the perpendiculars SD, <m>sd</m>, SE, <m>se</m>, IR, <m>ir</m>; of which let SD, <m>sd</m>, cut PL, <m>pl</m>, in F and <m>f</m>.
+        Let fall also to the diameters the perpendiculars IQ, <m>iq</m>.
+        Let now the angles DPE, <m>dpe</m>, vanish; and because DS and <m>ds</m>, ES and <m>es</m> are equal, the lines PE, PF, and <m>pe</m>, <m>pf</m>, and the lineolæ DF, <m>df</m> may be taken for equal; because their last ratio, when the angles DPE, <m>dpe</m> vanish together, is the ratio of equality.
+        These things then supposed, it will be, as PI to PF so is RI to DF, and as <m>pf</m> to <m>pi</m> so is <m>df</m> or DF to <m>ri</m>; and, <foreign xml:lang="la">ex æquo</foreign>, as <m>\mathrm{PI} \times pf</m> to <m>\mathrm{PF} \times pi</m> so is RI to <m>ri</m>, that is (by Cor. 3, Lem VII<!-- XREF: ch3, Lemma VII, Cor. 3 --><!-- As printed: no full stop after "Lem". -->), so is the arc IH to the arc <m>ih</m>.
+        Again, PI is to PS as IQ to SE, and <m>ps</m> to <m>pi</m> as <m>se</m> or SE to <m>iq</m>; and, <foreign xml:lang="la">ex æquo</foreign>, <m>\mathrm{PI} \times ps</m> to <m>\mathrm{PS} \times pi</m> as IQ to <m>iq</m>.
+        And compounding the ratios <m>\mathrm{PI}^2 \times pf \times ps</m> is to <m>pi^2 \times \mathrm{PF} \times \mathrm{PS}</m>, as <m>\mathrm{IH} \times \mathrm{IQ}</m> to <m>ih \times iq</m>; that is, as the circular superficies which is described by the arc IH, as the semi-circle AKB revolves about the diameter AB, is to the circular superficies described by the arc <m>ih</m> as the semi-circle <m>akb</m> revolves about the diameter <m>ab</m>.
+        And the forces with which these superficies attract the corpuscles P and <m>p</m> in the direction of lines tending to those superficies are by the hypothesis as the superficies themselves directly, and the squares of the distances of the superficies from those corpuscles inversely; that is, as <m>pf \times ps</m> to <m>\mathrm{PF} \times \mathrm{PS}</m>.
+        And these forces again are to the oblique parts of them which (by the resolution of forces as in Cor. 2, of the Laws<!-- XREF: ch2, Corollary II -->) tend to the centres in the directions of the lines PS, <m>ps</m>, as PI to PQ, and <m>pi</m> to <m>pq</m>; that is (because of the like triangles PIQ and PSF, <m>piq</m> and <m>psf</m>), as PS to PF and <m>ps</m> to <m>pf</m>.
+        Thence <foreign xml:lang="la">ex æquo</foreign>, the attraction of the corpuscle P towards S is to the attraction of the corpuscle <m>p</m> towards <m>s</m> as <m>\frac{\mathrm{PF} \times pf \times ps}{\mathrm{PS}}</m> is to <m>\frac{pf \times \mathrm{PF} \times \mathrm{PS}}{ps}</m>, that is, as <m>ps^2</m> to <m>\mathrm{PS}^2</m>.
+        And, by a like reasoning, the forces with which the superficies described by the revolution of the arcs KL, <m>kl</m> attract those corpuscles, will be as <m>ps^2</m> to <m>\mathrm{PS}^2</m>.
+        And in the same ratio will be the forces of all the circular superficies into which each of the sphærical superficies may be divided by taking <m>sd</m> always equal to SD, and <m>se</m> equal to SE.
+        And therefore, by composition, the forces of the entire sphærical superficies exerted upon those corpuscles will be in the same ratio.
+        Q.E.D<!-- As printed: no full stop after "Q.E.D". -->
+    </p>
+
+    <!-- page 220 (PDF 226) -->
+    <!-- Original: Proposition LXXII. Theorem XXXII. -->
+    <proposition xml:id="ch14-proposition-72">
+        <title>Theorem XXXII</title>
+        <statement>
+            <p>
+                If to the several points of a sphere there tend equal centripetal forces decreasing in a duplicate ratio of the distances from those points; and there be given both the density of the sphere and the ratio of the diameter of the sphere to the distance of the corpuscle from its centre; I say, that the force with which the corpuscle is attracted is proportional to the semi-diameter of the sphere.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For conceive two corpuscles to be severally attracted by two spheres, one by one, the other by the other, and their distances from the centres of the spheres to be proportional to the diameters of the spheres respectively, and the spheres to be resolved into like particles, disposed in a like situation to the corpuscles.
+        Then the attractions of one corpuscle towards the several particles of one sphere will be to the attractions of the other towards as many analogous particles of the other sphere in a ratio compounded of the ratio of the particles directly, and the duplicate ratio of the distances inversely.
+        But the particles are as the spheres, that is, in a triplicate ratio of the diameters, and the distances are as the diameters; and the first ratio directly with the last ratio taken twice inversely, becomes the ratio of diameter to diameter.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition LXXII) -->
+    <corollary xml:id="ch14-proposition-72-corollary-1">
+        <statement>
+            <p>
+                Hence if corpuscles revolve in circles about spheres composed of matter equally attracting, and the distances from the centres of the spheres be proportional to their diameters, the periodic times will be equal.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition LXXII) -->
+    <corollary xml:id="ch14-proposition-72-corollary-2">
+        <statement>
+            <p>
+                And, <foreign xml:lang="la">vice versa</foreign>, if the periodic times are equal, the distances will be proportional to the diameters.
+                These two Corollaries appear from Cor. 3, Prop. IV<!-- XREF: ch4, Proposition IV, Cor. 3 -->.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition LXXII) -->
+    <corollary xml:id="ch14-proposition-72-corollary-3">
+        <statement>
+            <p>
+                If to the several points of any two solids whatever, of like figure and equal density, there tend equal centripetal forces decreasing in a duplicate ratio of the distances from those points, the forces, with which corpuscles placed in a like situation to those two solids will be attracted by them, will be to each other as the diameters of the solids.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition LXXIII. Theorem XXXIII. -->
+    <proposition xml:id="ch14-proposition-73">
+        <title>Theorem XXXIII</title>
+        <statement>
+            <p>
+                If to the several points of a given sphere there tend equal centripetal forces decreasing in a duplicate ratio of the distances from the points; I say, that a corpuscle placed within the sphere is attracted by a force proportional to its distance from the centre.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 220 (PDF 226), set at the left of the text -->
+    <figure xml:id="ch14-figure-4">
+        <caption/>
+        <image source="ch14-figure-4" width="28%">
+            <description>
+                <p>
+                    Two concentric circles about the centre S.
+                    The outer circle, the sphere ABCD, is lettered A on the left, C at the top, B on the right and D at the bottom.
+                    The inner circle, the interior sphere PEQF, passes through the corpuscle P, drawn as a dot on its left side, and is lettered E at the top, Q on the right and F at the bottom.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In the sphere ABCD, described about the centre S, let there be placed the corpuscle P; and about the same centre S, with the interval SP, conceive described an interior sphere PEQF.
+        It is plain (by <xref ref="ch14-proposition-70" text="custom">Prop. LXX</xref>) that the concentric sphærical superficies, of which the difference AEBF of the spheres is composed, have no effect at all upon the body P, their
+        <!-- page 221 (PDF 227) -->
+        attractions being destroyed by contrary attractions.
+        There remains, therefore, only the attraction of the interior sphere PEQF.
+        And (by <xref ref="ch14-proposition-72" text="custom">Prop. LXXII</xref>) this is as the distance PS.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Scholium (unnumbered) -->
+    <remark xml:id="ch14-scholium-1">
+        <title>Scholium</title>
+        <p>
+            By the <term>superficies</term> of which I here imagine the solids composed, I do not mean superficies purely mathematical, but orbs so extremely thin, that their thickness is as nothing; that is, the evanescent orbs of which the sphere will at last consist, when the number of the orbs is increased, and their thickness diminished without end.
+            In like manner, by the <term>points</term> of which lines, surfaces, and solids are said to be composed, are to be understood equal particles, whose magnitude is perfectly inconsiderable.
+        </p>
+    </remark>
+
+    <!-- Original: Proposition LXXIV. Theorem XXXIV. -->
+    <proposition xml:id="ch14-proposition-74">
+        <title>Theorem XXXIV</title>
+        <statement>
+            <p>
+                The same things supposed, I say, that a corpuscle situate without the sphere is attracted with a force reciprocally proportional to the square of its distance from the centre.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For suppose the sphere to be divided into innumerable concentric sphærical superficies, and the attractions of the corpuscle arising from the several superficies will be reciprocally proportional to the square of the distance of the corpuscle from the centre of the sphere (by <xref ref="ch14-proposition-71" text="custom">Prop. LXXI</xref>).
+        And, by composition, the sum of those attractions, that is, the attraction of the corpuscle towards the entire sphere, will be in the same ratio.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition LXXIV) -->
+    <corollary xml:id="ch14-proposition-74-corollary-1">
+        <statement>
+            <p>
+                Hence the attractions of homogeneous spheres at equal distances from the centres will be as the spheres themselves.
+                For (by <xref ref="ch14-proposition-72" text="custom">Prop. LXXII</xref>) if the distances be proportional to the diameters of the spheres, the forces will be as the diameters.
+                Let the greater distance be diminished in that ratio; and the distances now being equal, the attraction will be increased in the duplicate of that ratio; and therefore will be to the other attraction in the triplicate of that ratio; that is, in the ratio of the spheres.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition LXXIV) -->
+    <corollary xml:id="ch14-proposition-74-corollary-2">
+        <statement>
+            <p>
+                At any distances whatever the attractions are as the spheres applied to the squares of the distances.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition LXXIV) -->
+    <corollary xml:id="ch14-proposition-74-corollary-3">
+        <statement>
+            <p>
+                If a corpuscle placed without an homogeneous sphere is attracted by a force reciprocally proportional to the square of its distance from the centre, and the sphere consists of attractive particles, the force of every particle will decrease in a duplicate ratio of the distance from each particle.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition LXXV. Theorem XXXV. -->
+    <proposition xml:id="ch14-proposition-75">
+        <title>Theorem XXXV</title>
+        <statement>
+            <p>
+                If to the several points of a given sphere there tend equal centripetal forces decreasing in a duplicate ratio of the distances from the points; I say, that another similar sphere will be attracted by it with a force reciprocally proportional to the square of the distance of the centres.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For the attraction of every particle is reciprocally as the square of its
+        <!-- page 222 (PDF 228) -->
+        distance from the centre of the attracting sphere (by <xref ref="ch14-proposition-74" text="custom">Prop. LXXIV</xref>), and is therefore the same as if that whole attracting force issued from one single corpuscle placed in the centre of this sphere.
+        But this attraction is as great as on the other hand the attraction of the same corpuscle would be, if that were itself attracted by the several particles of the attracted sphere with the same force with which they are attracted by it.
+        But that attraction of the corpuscle would be (by <xref ref="ch14-proposition-74" text="custom">Prop. LXXIV</xref>) reciprocally proportional to the square of its distance from the centre of the sphere; therefore the attraction of the sphere, equal thereto, is also in the same ratio.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition LXXV) -->
+    <corollary xml:id="ch14-proposition-75-corollary-1">
+        <statement>
+            <p>
+                The attractions of spheres towards other homogeneous spheres are as the attracting spheres applied to the squares of the distances of their centres from the centres of those which they attract.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition LXXV) -->
+    <corollary xml:id="ch14-proposition-75-corollary-2">
+        <statement>
+            <p>
+                The case is the same when the attracted sphere does also attract.
+                For the several points of the one attract the several points of the other with the same force with which they themselves are attracted by the others again; and therefore since in all attractions (by Law III<!-- XREF: ch2, Law III -->) the attracted and attracting point are both equally acted on, the force will be doubled by their mutual attractions, the proportions remaining.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition LXXV) -->
+    <corollary xml:id="ch14-proposition-75-corollary-3">
+        <statement>
+            <p>
+                Those several truths demonstrated above concerning the motion of bodies about the focus of the conic sections will take place when an attracting sphere is placed in the focus, and the bodies move without the sphere.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 4 (of Proposition LXXV) -->
+    <corollary xml:id="ch14-proposition-75-corollary-4">
+        <statement>
+            <p>
+                Those things which were demonstrated before of the motion of bodies about the centre of the conic sections take place when the motions are performed within the sphere.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition LXXVI. Theorem XXXVI. -->
+    <proposition xml:id="ch14-proposition-76">
+        <title>Theorem XXXVI</title>
+        <statement>
+            <p>
+                If spheres be however dissimilar (as to density of matter and attractive force) in the same ratio onward from the centre to the circumference; but every where similar, at every given distance from the centre, on all<!-- The second l of "all" is broken on the page and looks like i. --> sides round about; and the attractive force of every point decreases in the duplicate ratio of the distance of the body attracted; I say, that the whole force with which one of these spheres attracts the other will be reciprocally proportional to the square of the distance of the centres.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 222 (PDF 228), set at the left of the text -->
+    <figure xml:id="ch14-figure-5">
+        <caption/>
+        <image source="ch14-figure-5" width="48%">
+            <description>
+                <p>
+                    Two sets of concentric circles side by side, joined by a dotted line through their centres.
+                    On the left, three concentric spheres about the centre S: the outermost AB, lettered A at the top and B at the bottom, then CD, lettered C and D, and the innermost EF, lettered E and F.
+                    On the right, four concentric spheres about the centre P: the outermost GH, lettered G at the top and H at the bottom, then IK, then LM, and a small innermost circle about P.
+                    The dotted line runs from S to P.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Imagine several concentric similar spheres, AB, CD, EF, &amp;c., the innermost of which added to the outermost may compose a matter more dense towards the centre, or subducted from them may leave the same more lax and rare.
+        Then, by <xref ref="ch14-proposition-75" text="custom">Prop. LXXV</xref>, these spheres will attract other similar
+        <!-- page 223 (PDF 229) -->
+        concentric spheres GH, IK, LM, &amp;c., each the other, with forces reciprocally proportional to the square of the distance SP.
+        And, by composition or division, the sum of all those forces, or the excess of any of them above the others; that is, the entire force with which the whole sphere AB (composed of any concentric spheres or of their differences) will attract the whole sphere GH (composed of any concentric spheres or their differences) in the same ratio.
+        Let the number of the concentric spheres be increased <foreign xml:lang="la">in infinitum</foreign>, so that the density of the matter together with the attractive force may, in the progress from the circumference to the centre, increase or decrease according to any given law; and by the addition of matter not attractive, let the deficient density be supplied, that so the spheres may acquire any form desired; and the force with which one of these attracts the other will be still, by the former reasoning, in the same ratio of the square of the distance inversely.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition LXXVI) -->
+    <corollary xml:id="ch14-proposition-76-corollary-1">
+        <statement>
+            <p>
+                Hence if many spheres of this kind, similar in all respects, attract each other mutually, the accelerative attractions of each to each, at any equal distances of the centres, will be as the attracting spheres.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition LXXVI) -->
+    <corollary xml:id="ch14-proposition-76-corollary-2">
+        <statement>
+            <p>
+                And at any unequal distances, as the attracting spheres applied to the squares of the distances between the centres.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition LXXVI); a reader's pencil mark stands in the margin beside it, not transcribed -->
+    <corollary xml:id="ch14-proposition-76-corollary-3">
+        <statement>
+            <p>
+                The motive attractions, or the weights of the spheres towards one another, will be at equal distances of the centres as the attracting and attracted spheres conjunctly; that is, as the products arising from multiplying the spheres into each other.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 4 (of Proposition LXXVI) -->
+    <corollary xml:id="ch14-proposition-76-corollary-4">
+        <statement>
+            <p>
+                And at unequal distances, as those products directly, and the squares of the distances between the centres inversely.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 5 (of Proposition LXXVI) -->
+    <corollary xml:id="ch14-proposition-76-corollary-5">
+        <statement>
+            <p>
+                These proportions take place also when the attraction arises from the attractive virtue of both spheres mutually exerted upon each other.
+                For the attraction is only doubled by the conjunction of the forces, the proportions remaining as before.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 6 (of Proposition LXXVI) -->
+    <corollary xml:id="ch14-proposition-76-corollary-6">
+        <statement>
+            <p>
+                If spheres of this kind revolve about others at rest, each about each; and the distances between the centres of the quiescent and revolving bodies are proportional to the diameters of the quiescent bodies; the periodic times will be equal.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 7 (of Proposition LXXVI) -->
+    <corollary xml:id="ch14-proposition-76-corollary-7">
+        <statement>
+            <p>
+                And, again, if the periodic times are equal, the distances will be proportional to the diameters.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 8 (of Proposition LXXVI) -->
+    <corollary xml:id="ch14-proposition-76-corollary-8">
+        <statement>
+            <p>
+                All those truths above demonstrated, relating to the motions of bodies about the foci of conic sections, will take place when an attracting sphere, of any form and condition like that above described, is placed in the focus.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 9 (of Proposition LXXVI) -->
+    <corollary xml:id="ch14-proposition-76-corollary-9">
+        <statement>
+            <p>
+                And also when the revolving bodies are also attracting spheres of any condition like that above described.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- page 224 (PDF 230) -->
+    <!-- Original: Proposition LXXVII. Theorem XXXVII. -->
+    <proposition xml:id="ch14-proposition-77">
+        <title>Theorem XXXVII</title>
+        <statement>
+            <p>
+                If to the several points of spheres there tend centripetal forces proportional to the distances of the points from the attracted bodies; I say, that the compounded force with which two spheres attract each other mutually is as the distance between the centres of the spheres.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 224 (PDF 230), set at the left of the text -->
+    <figure xml:id="ch14-figure-6">
+        <caption/>
+        <image source="ch14-figure-6" width="41%">
+            <description>
+                <p>
+                    A circle, the sphere AEBF, about the centre S, with its axis drawn horizontally from B on the right through S and A, and produced to the left to the corpuscle P, drawn as a dot outside the circle.
+                    Two vertical chords, the planes EF and <m>ef</m> seen edgewise, cut the axis at G, between A and S, and at <m>g</m>, between S and B, at equal distances from S: E is at the top of the left chord and F at its bottom, <m>e</m> at the top of the right chord and <m>f</m> at its bottom.
+                    A dotted line runs from P to the point H on the chord EF, above G.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Case 1 (printed in small capitals, "Case 1.") -->
+    <paragraphs xml:id="ch14-proposition-77-case-1">
+        <title>Case 1</title>
+        <p>
+            Let AEBF be a sphere; S its centre;<!-- The mark after "centre" is faint, a low dot; read as a semicolon like the others in the list. --> P a corpuscle attracted; PASB the axis of the sphere passing through the centre of the corpuscle; EF, <m>ef</m> two planes cutting the sphere, and perpendicular to the axis, and equi-distant, one on one side, the other on the other, from the centre of the sphere; G and <m>g</m> the intersections of the planes and the axis; and H any point in the plane EF.
+            The centripetal force of the point H upon the corpuscle P, exerted in the direction of the line PH, is as the distance PH; and (by Cor. 2, of the Laws<!-- XREF: ch2, Corollary II -->) the same exerted in the direction of the line PG, or towards the centre S, is as the length PG.
+            Therefore the force of all the points in the plane EF (that is, of that whole plane) by which the corpuscle P is attracted towards the centre S is as the distance PG multiplied by the number of those points, that is, as the solid contained under that plane EF and the distance PG.
+            And in like manner the force of the plane <m>ef</m>, by which the corpuscle P is attracted towards the centre S, is as that plane drawn into its distance <m>\mathrm{P}g</m>, or as the equal plane EF drawn into that distance <m>\mathrm{P}g</m>; and the sum of the forces of both planes as the plane EF drawn into the sum of the distances <m>\mathrm{PG} + \mathrm{P}g</m>, that is, as that plane drawn into twice the distance PS of the centre and the corpuscle; that is, as twice the plane EF drawn into the distance PS, or as the sum of the equal planes <m>\mathrm{EF} + ef</m> drawn into the same distance.
+            And, by a like reasoning, the forces of all the planes in the whole sphere, equi-distant on each side from the centre of the sphere, are as the sum of those planes drawn into the distance PS, that is, as the whole sphere and the distance PS conjunctly.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 2 -->
+    <paragraphs xml:id="ch14-proposition-77-case-2">
+        <title>Case 2</title>
+        <p>
+            Let now the corpuscle P attract the sphere AEBF.
+            And, by the same reasoning, it will appear that the force with which the sphere is attracted is as the distance PS.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 3 -->
+    <paragraphs xml:id="ch14-proposition-77-case-3">
+        <title>Case 3</title>
+        <p>
+            Imagine another sphere composed of innumerable corpuscles P; and because the force with which every corpuscle is attracted is as the distance of the corpuscle from the centre of the first sphere, and as the same sphere conjunctly, and is therefore the same as if it all proceeded from a single corpuscle situate in the centre of the sphere, the entire force with which all the corpuscles in the second sphere are attracted, that is, with which that whole sphere is attracted, will be the same as if that sphere
+            <!-- page 225 (PDF 231) -->
+            were attracted by a force issuing from a single corpuscle in the centre of the first sphere; and is therefore proportional to the distance between the centres of the spheres.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 4 -->
+    <paragraphs xml:id="ch14-proposition-77-case-4">
+        <title>Case 4</title>
+        <p>
+            Let the spheres attract each other mutually, and the force will be doubled, but the proportion will remain.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered diagram, page 225 (PDF 231), set at the right of the text of Case 5 -->
+    <figure xml:id="ch14-figure-7">
+        <caption/>
+        <image source="ch14-figure-7" width="31%">
+            <description>
+                <p>
+                    A circle, the sphere AEBF, about the centre S, with its axis drawn horizontally from B on the left to A on the right.
+                    Two vertical chords, the planes <m>ef</m> and EF seen edgewise, cut the axis at <m>g</m> near B and at G near A, at equal distances from S: <m>e</m> is at the top of the left chord and <m>f</m> at its bottom, E at the top of the right chord and F at its bottom.
+                    The corpuscle <m>p</m> is marked on the axis between S and G.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Case 5 -->
+    <paragraphs xml:id="ch14-proposition-77-case-5">
+        <title>Case 5</title>
+        <p>
+            Let the corpuscle <m>p</m> be placed within the sphere AEBF; and because the force of the plane <m>ef</m> upon the corpuscle is as the solid contained under that plane and the distance <m>pg</m>; and the contrary force of the plane EF as the solid contained under that plane and the distance <m>p\mathrm{G}</m>; the force compounded of both will be as the difference of the solids, that is, as the sum of the equal planes drawn into half the difference of the distances; that is, as that sum drawn into <m>p\mathrm{S}</m>, the distance of the corpuscle from the centre of the sphere.
+            And, by a like reasoning, the attraction of all the planes EF, <m>ef</m>, throughout the whole sphere, that is, the attraction of the whole sphere, is conjunctly as the sum of all the planes, or as the whole sphere, and as <m>p\mathrm{S}</m>, the distance of the corpuscle from the centre of the sphere.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 6 (the full stop after "6" is faint) -->
+    <paragraphs xml:id="ch14-proposition-77-case-6">
+        <title>Case 6</title>
+        <p>
+            And if there be composed a new sphere out of innumerable corpuscles such as <m>p</m>, situate within the first sphere AEBF, it may be proved, as before, that the attraction, whether single of one sphere towards the other, or mutual of both towards each other, will be as the distance <m>p\mathrm{S}</m> of the centres.
+            Q.E.D.<!-- The first full stop of "Q.E.D." is faint on the page. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: Proposition LXXVIII. Theorem XXXVIII. -->
+    <proposition xml:id="ch14-proposition-78">
+        <title>Theorem XXXVIII</title>
+        <statement>
+            <p>
+                If spheres in the progress from the centre to the circumference be however dissimilar and unequable, but similar on every side round about at all<!-- The print of "at all" is faint and worn. --> given distances from the centre; and the attractive force of every point be as the distance of the attracted body; I say, that the entire force with which two spheres of this kind attract each other mutually is proportional to the distance between the centres of the spheres.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        This is demonstrated from <xref ref="ch14-proposition-77" text="custom">the foregoing Proposition</xref>, in the same manner as <xref ref="ch14-proposition-76" text="custom">Proposition LXXVI</xref> was demonstrated from <xref ref="ch14-proposition-75" text="custom">Proposition LXXV</xref>.
+    </p>
+
+    <!-- Original: Cor. (of Proposition LXXVIII) -->
+    <corollary xml:id="ch14-proposition-78-corollary">
+        <statement>
+            <p>
+                Those things that were above demonstrated in Prop. X<!-- XREF: ch4, Proposition X --> and LXIV<!-- XREF: ch13, Proposition LXIV -->, of the motion of bodies round the centres of conic sections, take place when all the attractions are made by the force of sphærical bodies of the condition above described, and the attracted bodies are spheres of the same kind.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Scholium (unnumbered) -->
+    <remark xml:id="ch14-scholium-2">
+        <title>Scholium</title>
+        <p>
+            I have now explained the two principal cases of attractions; to wit, when the centripetal forces decrease in a duplicate ratio of the distances, or increase in a simple ratio of the distances, causing the bodies in both
+            <!-- page 226 (PDF 232) -->
+            cases to revolve in conic sections, and composing sphærical bodies whose centripetal forces observe the same law of increase or decrease in the recess from the centre as the forces of the particles themselves do; which is very remarkable.
+            It would be tedious to run over the other cases, whose conclusions are less elegant and important, so particularly as I have done these.
+            I choose rather to comprehend and determine them all by one general method as follows.
+        </p>
+    </remark>
+
+    <!-- Original: Lemma XXIX. -->
+    <lemma xml:id="ch14-lemma-29">
+        <statement>
+            <p>
+                If about the centre S there be described any circle as AEB, and about the centre P there be also described two circles EF, <m>ef</m>, cutting the first in E and <m>e</m>, and the line PS in F and <m>f</m>; and there be let fall to PS the perpendiculars ED, <m>ed</m>; I say, that if the distance of the arcs EF, <m>ef</m> be supposed to be infinitely diminished, the last ratio of the evanescent<fn xml:id="ch14-corrected-1">The original prints <q>evanscent</q>, an apparent typo for <q>evanescent</q>.</fn> line <m>\mathrm{D}d</m> to the evanescent line <m>\mathrm{F}f</m> is the same as that of the line PE to the line PS.
+            </p>
+        </statement>
+    </lemma>
+
+    <p>
+        For if the line <m>\mathrm{P}e</m> cut the arc EF in <m>q</m>; and the right line <m>\mathrm{E}e</m>, which
+    </p>
+
+    <!-- Original: unnumbered diagram, page 226 (PDF 232), across the width of the page in the middle of a sentence -->
+    <figure xml:id="ch14-figure-8">
+        <caption/>
+        <image source="ch14-figure-8" width="74%">
+            <description>
+                <p>
+                    A circle AEB about the centre S, with the line PS drawn horizontally through it and produced a long way to the left to T; from the left the points on it are T, B, <m>f</m>, F, <m>d</m>, D, S, A and, outside the circle on the right, P.
+                    Near the top of the circle are the points <m>e</m> and E, close together; a dotted line runs from T up to <m>e</m>, along the right line <m>\mathrm{E}e</m> produced.
+                    Arcs about P run down from E to F and from <m>e</m> to <m>f</m>; the perpendiculars ED and <m>ed</m> fall on the axis; the point <m>q</m> is marked where <m>\mathrm{P}e</m> cuts the arc EF.
+                    Right lines join P to E and to <m>e</m>, E to S, and a dotted line falls from S to G on PE.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        coincides with the evanescent arc <m>\mathrm{E}e</m>, be produced, and meet the right line PS in T; and there be let fall from S to PE the perpendicular SG; then, because of the like triangles DTE, <m>d\mathrm{T}e</m><!-- A small mark like an apostrophe stands between the d and the T; read as a speck or part of the italic d. -->, DES, it will be as <m>\mathrm{D}d</m> to <m>\mathrm{E}e</m> so DT to TE, or DE to ES: and because the triangles, <m>\mathrm{E}eq</m>, ESG (by Lem. VIII<!-- XREF: ch3, Lemma VIII -->, and Cor. 3, Lem. VII<!-- XREF: ch3, Lemma VII, Cor. 3 -->) are similar, it will be as <m>\mathrm{E}e</m> to <m>eq</m> or <m>\mathrm{F}f</m> so ES to SG; and, <foreign xml:lang="la">ex æquo</foreign>, as <m>\mathrm{D}d</m> to <m>\mathrm{F}f</m> so DE to SG; that is (because of the similar triangles PDE, PGS), so is PE to PS.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Proposition LXXIX. Theorem XXXIX. -->
+    <proposition xml:id="ch14-proposition-79">
+        <title>Theorem XXXIX</title>
+        <statement>
+            <p>
+                Suppose a superficies as <m>\mathrm{EF}fe</m> to have its breadth infinitely diminished, and to be just vanishing; and that the same superficies by its revolution round the axis PS describes a sphærical concavo-convex solid, to the several equal particles of which there tend equal centripetal forces; I say, that the force with which that solid attracts a corpuscle situate in P is in a ratio compounded of the ratio of the solid <m>\mathrm{DE}^2 \times \mathrm{F}f</m> and the ratio of the force with which the given particle in the place <m>\mathrm{F}f</m> would attract the same corpuscle.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For if we consider, first, the force of the sphærical superficies FE which
+    </p>
+
+    <!-- page 227 (PDF 233) -->
+    <!-- Original: unnumbered diagram, page 227 (PDF 233), set at the right of the text -->
+    <figure xml:id="ch14-figure-9">
+        <caption/>
+        <image source="ch14-figure-9" width="40%">
+            <description>
+                <p>
+                    A circle about the centre S, with its axis drawn horizontally and produced to the right to P outside the circle; on the axis, from the left, are the points <m>f</m>, F, <m>d</m>, D, S and A.
+                    At the top of the circle are the points <m>e</m> and E, close together; a right line runs from E down to P.
+                    Arcs about P run down from E to F and from <m>e</m> to <m>f</m>, and the perpendiculars ED and <m>ed</m> fall on the axis; the point <m>r</m> is marked where the line <m>de</m> cuts the arc FE.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        is generated by the revolution of the arc FE, and is cut any where, as in <m>r</m>, by the line <m>de</m>, the annular part of the superficies<!-- The letters "fi" of "superficies" are broken on the page. --> generated by the revolution of the arc <m>r\mathrm{E}</m> will be as the lineola <m>\mathrm{D}d</m>, the radius of the sphere PE remaining the same; as <em>Archimedes</em> has demonstrated in his Book of the <pubtitle>Sphere and Cylinder</pubtitle>.
+        And the force of this superficies exerted in the direction of the lines PE or <m>\mathrm{P}r</m> situate all round in the conical superficies, will be as this annular superficies itself; that is as the lineola <m>\mathrm{D}d</m>, or, which is the same, as the rectangle under the given radius PE of the sphere and the lineola <m>\mathrm{D}d</m>; but that force, exerted in the direction of the line PS tending to the centre S, will be less in the ratio PD to PE, and therefore will be as <m>\mathrm{PD} \times \mathrm{D}d</m>.
+        Suppose now the line DF to be divided into innumerable little equal particles, each of which call <m>\mathrm{D}d</m>, and then the superficies FE will be divided into so many equal annuli, whose forces will be as the sum of all the rectangles <m>\mathrm{PD} \times \mathrm{D}d</m>, that is, as <m>\frac{1}{2}\mathrm{PF}^2 - \frac{1}{2}\mathrm{PD}^2</m>, and therefore as <m>\mathrm{DE}^2</m>.
+        Let now the superficies FE be drawn into the altitude <m>\mathrm{F}f</m>; and the force of the solid <m>\mathrm{EF}fe</m> exerted upon the corpuscle P will be as <m>\mathrm{DE}^2 \times \mathrm{F}f</m>; that is, if the force be given which any given particle as <m>\mathrm{F}f</m> exerts upon the corpuscle P at the distance PF.
+        But if that force be not given, the force of the solid <m>\mathrm{EF}fe</m> will be as the solid <m>\mathrm{DE}^2 \times \mathrm{F}f</m> and that force not given, conjunctly.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Proposition LXXX. Theorem XL. -->
+    <proposition xml:id="ch14-proposition-80">
+        <title>Theorem XL</title>
+        <statement>
+            <p>
+                If to the several equal parts of a sphere ABE described about the centre S there tend equal centripetal forces; and from the several points D in the axis of the sphere AB in which a corpuscle, as P<!-- The bowl of this P is broken on the page, so that it looks like F. -->, is placed, there be erected the perpendiculars DE meeting the sphere in E, and if in those perpendiculars the lengths DN be taken as the quantity <m>\frac{\mathrm{DE}^2 \times \mathrm{PS}}{\mathrm{PE}}</m>, and as the force which a particle of the sphere situate in the axis exerts at the distance PE upon the corpuscle P conjunctly; I say, that the whole force with which the corpuscle P is attracted towards the sphere is as the area ANB, comprehended under the axis of the sphere AB, and the curve line ANB, the locus of the point N.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 228 (PDF 234), set at the left of the text -->
+    <figure xml:id="ch14-figure-10">
+        <caption/>
+        <image source="ch14-figure-10" width="50%">
+            <description>
+                <p>
+                    A circle about the centre S, with its axis AB drawn horizontally and produced to the left to the corpuscle P outside the circle; on the axis, from the left, are P, A, S, D, <m>d</m>, F, <m>f</m> and B.
+                    At the top of the circle are E and <m>e</m>, close together; a right line joins P to E.
+                    From E and <m>e</m> arcs about P run down to F and <m>f</m>, and the perpendicular ED falls on the axis.
+                    Below the axis the curve line ANB runs from A down through N, under D, and up to B; the perpendicular <m>dn</m> is drawn beside DN.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For supposing the construction in the last <xref ref="ch14-lemma-29" text="custom">Lemma</xref> and <xref ref="ch14-proposition-79" text="custom">Theorem</xref> to stand, conceive the axis of the sphere AB to be divided into innumerable equal particles <m>\mathrm{D}d</m>, and the whole sphere to be divided into so many sphærical concavo-convex laminæ <m>\mathrm{EF}fe</m>; and erect the perpendicular <m>dn</m>.
+        By <xref ref="ch14-proposition-79" text="custom">the last Theorem</xref>, the force with which the laminæ <m>\mathrm{EF}fe</m> attracts the corpuscle P is as <m>\mathrm{DE}^2 \times \mathrm{F}f</m> and the force of one particle exerted at the
+        <!-- page 228 (PDF 234) -->
+        distance PE or PF, conjunctly.
+        But (by <xref ref="ch14-lemma-29" text="custom">the last Lemma</xref>) <m>\mathrm{D}d</m> is to <m>\mathrm{F}f</m> as PE to PS, and therefore <m>\mathrm{F}f</m> is equal to <m>\frac{\mathrm{PS} \times \mathrm{D}d}{\mathrm{PE}}</m>; and <m>\mathrm{DE}^2 \times \mathrm{F}f</m> is equal to <m>\mathrm{D}d \times \frac{\mathrm{DE}^2 \times \mathrm{PS}}{\mathrm{PE}}</m>; and therefore the force of the lamina <m>\mathrm{EF}fe</m> is as <m>\mathrm{D}d \times \frac{\mathrm{DE}^2 \times \mathrm{PS}}{\mathrm{PE}}</m> and the force of a particle exerted at the distance PF conjunctly; that is, by the supposition, as <m>\mathrm{DN} \times \mathrm{D}d</m>, or as the evanescent area <m>\mathrm{DN}nd</m>.
+        Therefore the forces of all the laminæ exerted upon the corpuscle P are as all the areas <m>\mathrm{DN}nd</m>, that is, the whole force of the sphere will be as the whole area ANB.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition LXXX) -->
+    <corollary xml:id="ch14-proposition-80-corollary-1">
+        <statement>
+            <p>
+                Hence if the centripetal force tending to the several particles remain always the same at all distances, and DN be made as <m>\frac{\mathrm{DE}^2 \times \mathrm{PS}}{\mathrm{PE}}</m>, the whole force with which the corpuscle is attracted by the sphere is as the area ANB.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition LXXX) -->
+    <corollary xml:id="ch14-proposition-80-corollary-2">
+        <statement>
+            <p>
+                If the centripetal force of the particles be reciprocally as the distance of the corpuscle attracted by it, and DN be made as <m>\frac{\mathrm{DE}^2 \times \mathrm{PS}}{\mathrm{PE}^2}</m>, the force with which the corpuscle P is attracted by the whole sphere will be as the area ANB.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition LXXX; "Cor." printed in ordinary type, not small capitals) -->
+    <corollary xml:id="ch14-proposition-80-corollary-3">
+        <statement>
+            <p>
+                If the centripetal force of the particles be reciprocally as the cube of the distance of the corpuscle attracted<fn xml:id="ch14-corrected-2">The original prints <q>attraeted</q>, an apparent typo for <q>attracted</q>.</fn> by it, and DN be made as <m>\frac{\mathrm{DE}^2 \times \mathrm{PS}}{\mathrm{PE}^4}</m>, the force with which the corpuscle is attracted by the whole sphere will be as the area ANB.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 4 (of Proposition LXXX) -->
+    <corollary xml:id="ch14-proposition-80-corollary-4">
+        <statement>
+            <p>
+                And universally if the centripetal force tending to the several particles of the sphere be supposed to be reciprocally as the quantity V; and DN be made as <m>\frac{\mathrm{DE}^2 \times \mathrm{PS}}{\mathrm{PE} \times \mathrm{V}}</m>; the force with which a corpuscle is attracted by the whole sphere will be as the area ANB.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition LXXXI. Problem XLI. -->
+    <proposition xml:id="ch14-proposition-81">
+        <title>Problem XLI</title>
+        <statement>
+            <p>
+                The things remaining as above, it is required to measure the area ANB.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        From the point P let there be drawn the right line PH touching the sphere in H; and to the axis PAB, letting fall the perpendicular HI, bisect PI in L; and (by Prop. XII, Book II, <pubtitle>Elem.</pubtitle>) <m>\mathrm{PE}^2</m> is equal to
+        <!-- page 229 (PDF 235) -->
+        <m>\mathrm{PS}^2 + \mathrm{SE}^2 + 2\mathrm{PSD}</m>.
+        But because the triangles SPH, SHI are alike, <m>\mathrm{SE}^2</m> or <m>\mathrm{SH}^2</m> is equal to the rectangle PSI,<!-- As printed: a comma after "PSI" before "Therefore". -->
+        Therefore <m>\mathrm{PE}^2</m> is equal to the rectangle contained under PS and <m>\mathrm{PS} + \mathrm{SI} + 2\mathrm{SD}</m>; that is, under PS and <m>2\mathrm{LS} + 2\mathrm{SD}</m>; that is, under PS and 2LD.
+        Moreover <m>\mathrm{DE}^2</m> is equal to <m>\mathrm{SE}^2 - \mathrm{SD}^2</m>, or <m>\mathrm{SE}^2 - \mathrm{LS}^2 + 2\mathrm{SLD} - \mathrm{LD}^2</m>, that is, <m>2\mathrm{SLD} - \mathrm{LD}^2 - \mathrm{ALB}</m>.
+        For <m>\mathrm{LS}^2 - \mathrm{SE}^2</m> or <m>\mathrm{LS}^2 - \mathrm{SA}^2</m> (by Prop. VI, Book II, <pubtitle>Elem.</pubtitle>) is equal to the rectangle ALB.
+        Therefore if instead of <m>\mathrm{DE}^2</m> we write <m>2\mathrm{SLD} - \mathrm{LD}^2 - \mathrm{ALB}</m>, the quantity <m>\frac{\mathrm{DE}^2 \times \mathrm{PS}}{\mathrm{PE} \times \mathrm{V}}</m>, which (by <xref ref="ch14-proposition-80-corollary-4" text="custom">Cor. 4 of the foregoing Prop.</xref>) is as the length of the ordinate DN, will now resolve itself into three parts <m>\frac{2\mathrm{SLD} \times \mathrm{PS}}{\mathrm{PE} \times \mathrm{V}} - \frac{\mathrm{LD}^2 \times \mathrm{PS}}{\mathrm{PE} \times \mathrm{V}} - \frac{\mathrm{ALB} \times \mathrm{PS}}{\mathrm{PE} \times \mathrm{V}}</m>; where if instead of V we write the inverse ratio of the centripetal force, and instead of PE the mean proportional between PS and 2LD, those three parts will become ordinates to so many curve lines, whose areas are discovered by the common methods.
+        Q.E.D.
+    </p>
+
+    <!-- Original: unnumbered diagram, page 229 (PDF 235), set at the right of the text -->
+    <figure xml:id="ch14-figure-11">
+        <caption/>
+        <image source="ch14-figure-11" width="50%">
+            <description>
+                <p>
+                    A circle about the centre S, with its axis drawn horizontally from B on the right through D, S, I and A, and produced to the left through L to the point P outside the circle.
+                    Two right lines run from P to the top of the circle: PH touches the circle at H, and PE meets it at E.
+                    The perpendicular HI falls from H on the axis, and the perpendicular ED falls from E to D and is produced below the axis to N; right lines join H and E to S.
+                    Below the axis a curve line runs from A down through N and up to B.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Example 1 (printed in small capitals, "Example 1.") -->
+    <example xml:id="ch14-proposition-81-example-1">
+        <p>
+            If the centripetal force tending to the several particles of the sphere be reciprocally as the distance; instead of V write PE the distance, then <m>2\mathrm{PS} \times \mathrm{LD}</m> for <m>\mathrm{PE}^2</m>; and DN will become as <m>\mathrm{SL} - \frac{1}{2}\mathrm{LD} - \frac{\mathrm{ALB}}{2\mathrm{LD}}</m>.
+            Suppose DN equal to its double <m>2\mathrm{SL} - \mathrm{LD} - \frac{\mathrm{ALB}}{\mathrm{LD}}</m>; and 2SL the given part of the ordinate drawn into the length AB will describe the rectangular area <m>2\mathrm{SL} \times \mathrm{AB}</m>; and the indefinite part LD, drawn perpendicularly into the same length with a continued motion, in such sort as in its motion one way or another it may either by increasing or decreasing remain always equal to the length LD, will describe the area <m>\frac{\mathrm{LB}^2 - \mathrm{LA}^2}{2}</m>, that is, the area <m>\mathrm{SL} \times \mathrm{AB}</m>; which taken from the former area <m>2\mathrm{SL} \times \mathrm{AB}</m>, leaves the area <m>\mathrm{SL} \times \mathrm{AB}</m>.
+            But the third part <m>\frac{\mathrm{ALB}}{\mathrm{LD}}</m>, drawn after the same manner with a continued motion perpendicularly into the same length, will describe the area of an hyperbola, which subducted from the area <m>\mathrm{SL} \times \mathrm{AB}</m> will leave ANB the area sought.
+            Whence arises this construction of the Problem.
+            At the points, L, A, B, erect the perpendiculars <m>\mathrm{L}l</m>, <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>; making <m>\mathrm{A}a</m> equal to LB, and <m>\mathrm{B}b</m> equal to LA.
+            Making <m>\mathrm{L}l</m> and LB asymptotes,<!-- The mark after "asymptotes" looks like a full stop; read as a comma, since the sentence runs on in lower case. --> describe through the points <m>a</m>, <m>b</m>,
+            <!-- page 230 (PDF 236) -->
+            the hyperbolic curve<!-- Letters of "hyperbolic curve" are broken on the page. --> <m>ab</m>.
+            And the chord <m>ba</m> being drawn, will inclose the area <m>aba</m> equal to the area sought ANB.
+        </p>
+    </example>
+
+    <!-- Original: unnumbered diagram, page 229 (PDF 235), at the foot of the page to the right of the text of Example 1 -->
+    <figure xml:id="ch14-figure-12">
+        <caption/>
+        <image source="ch14-figure-12" width="24%">
+            <description>
+                <p>
+                    The construction of Example 1.
+                    A horizontal line runs from L through A to B.
+                    Perpendiculars are erected at L, to <m>l</m>, at A, to <m>a</m>, and at B, to <m>b</m>, the perpendicular at A being much taller than that at B.
+                    A hyperbolic curve, concave upward, runs from <m>a</m> down to <m>b</m>, and the chord <m>ba</m> is drawn above it.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Example 2 (printed in small capitals, "Example 2.") -->
+    <example xml:id="ch14-proposition-81-example-2">
+        <p>
+            If the centripetal force tending to the several particles of the sphere be reciprocally as the cube of the distance, or (which is the same thing) as that cube applied to any given plane; write <m>\frac{\mathrm{PE}^3}{2\mathrm{AS}^2}</m> for V, and <m>2\mathrm{PS} \times \mathrm{LD}</m> for <m>\mathrm{PE}^2</m>; and DN will become as <m>\frac{\mathrm{SL} \times \mathrm{AS}^2}{\mathrm{PS} \times \mathrm{LD}} - \frac{\mathrm{AS}^2}{2\mathrm{PS}} - \frac{\mathrm{ALB} \times \mathrm{AS}^2}{2\mathrm{PS} \times \mathrm{LD}^2}</m> that is (because PS, AS, SI are continually proportional), as <m>\frac{\mathrm{LSI}}{\mathrm{LD}} - \frac{1}{2}\mathrm{SI} - \frac{\mathrm{ALB} \times \mathrm{SI}}{2\mathrm{LD}^2}</m><!-- The denominator of this 1/2 is blotted on the page; read as 2, like the 1/2 SI in the next sentence. -->.
+            If we draw then these three parts into the<fn xml:id="ch14-corrected-3">The original prints <q>th</q>, an apparent typo for <q>the</q>.</fn> length AB, the first <m>\frac{\mathrm{LSI}}{\mathrm{LD}}</m> will generate the area of an hyperbola; the second <m>\frac{1}{2}\mathrm{SI}</m> the area <m>\frac{1}{2}\mathrm{AB} \times \mathrm{SI}</m>; the third <m>\frac{\mathrm{ALB} \times \mathrm{SI}}{2\mathrm{LD}^2}</m> the area <m>\frac{\mathrm{ALB} \times \mathrm{SI}}{2\mathrm{LA}} - \frac{\mathrm{ALB} \times \mathrm{SI}}{2\mathrm{LB}}</m>, that is, <m>\frac{1}{2}\mathrm{AB} \times \mathrm{SI}</m>.
+            From the first subduct the sum of the second and third, and there will remain ANB, the area sought.
+            Whence arises this construction of the problem.
+            At the points L, A, S, B, erect the perpendiculars <m>\mathrm{L}l</m><!-- As printed: no comma after "Ll". --> <m>\mathrm{A}a</m><!-- As printed: no comma after "Aa". --> <m>\mathrm{S}s</m>, <m>\mathrm{B}b</m>, of which suppose <m>\mathrm{S}s</m> equal to SI; and through the point <m>s</m>, to the asymptotes <m>\mathrm{L}l</m>, LB, describe the hyperbola <m>asb</m> meeting the perpendiculars <m>\mathrm{A}a</m>, <m>\mathrm{B}b</m>, in <m>a</m> and <m>b</m>; and the rectangle 2ASI, subducted from the hyperbolic<fn xml:id="ch14-corrected-4">The original prints <q>hyberbolic</q>, an apparent typo for <q>hyperbolic</q>.</fn> area <m>\mathrm{A}asb\mathrm{B}</m>, will leave ANB the area sought.
+        </p>
+    </example>
+
+    <!-- Original: unnumbered diagram, page 230 (PDF 236), set at the left of the text of Example 2 -->
+    <figure xml:id="ch14-figure-13">
+        <caption/>
+        <image source="ch14-figure-13" width="25%">
+            <description>
+                <p>
+                    The construction of Example 2.
+                    A horizontal line carries the points L, A, I, S and B.
+                    Perpendiculars are erected at L, to <m>l</m>, at A, to <m>a</m>, at S, to <m>s</m>, and at B, to <m>b</m>.
+                    A hyperbola, concave upward, runs from <m>a</m> down through <m>s</m> to <m>b</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Example 3 (printed in small capitals, "Example 3.") -->
+    <example xml:id="ch14-proposition-81-example-3">
+        <p>
+            If the centripetal force tending to the several particles of the spheres decrease in a quadruplicate ratio of the distance from the particles; write <m>\frac{\mathrm{PE}^4}{2\mathrm{AS}^3}</m> for V, then <m>\sqrt{2\mathrm{PS} \times \mathrm{LD}}</m><fn xml:id="ch14-corrected-5">The original prints <m>2\mathrm{PS} + \mathrm{LD}</m> under the radical, an apparent misprint for <m>2\mathrm{PS} \times \mathrm{LD}</m>. <m>\mathrm{PE}</m> is the mean proportional between <m>\mathrm{PS}</m> and <m>2\mathrm{LD}</m>, as the demonstration and Examples 1 and 2 state, and the expression for <m>\mathrm{DN}</m> that follows is computed from this.</fn> for PE, and DN will become as <m>\frac{\mathrm{SI}^2 \times \mathrm{SL}}{\sqrt{2\mathrm{SI}}} \times \frac{1}{\sqrt{\mathrm{LD}^3}} - \frac{\mathrm{SI}^2}{2\sqrt{2\mathrm{SI}}} \times \frac{1}{\sqrt{\mathrm{LD}}} - \frac{\mathrm{SI}^2 \times \mathrm{ALB}}{2\sqrt{2\mathrm{SI}}} \times \frac{1}{\sqrt{\mathrm{LD}^5}}</m>.<!-- The radical in √2SI is printed without a vinculum; it covers 2SI, as the algebra requires. -->
+            These three parts drawn into the length AB, produce so many areas, viz.
+            <!-- The three areas stand on lines of their own in a column beside the figure; each bracket is an overline (vinculum) across the difference. -->
+            <md>
+                <mrow>\frac{2\mathrm{SI}^2 \times \mathrm{SL}}{\sqrt{2\mathrm{SI}}} \text{ into } \overline{\frac{1}{\sqrt{\mathrm{LA}}} - \frac{1}{\sqrt{\mathrm{LB}}}};</mrow>
+                <mrow>\frac{\mathrm{SI}^2}{\sqrt{2\mathrm{SI}}} \text{ into } \overline{\sqrt{\mathrm{LB}} - \sqrt{\mathrm{LA}}}; \text{ and}</mrow>
+                <mrow>\frac{\mathrm{SI}^2 \times \mathrm{ALB}}{3\sqrt{2\mathrm{SI}}} \text{ into } \overline{\frac{1}{\sqrt{\mathrm{LA}^3}} - \frac{1}{\sqrt{\mathrm{LB}^3}}}.</mrow>
+            </md>
+            And these after due reduction come forth <m>\frac{2\mathrm{SI}^2 \times \mathrm{SL}}{\mathrm{LI}}</m>, <m>\mathrm{SI}^2</m>, and <m>\mathrm{SI}^2 +</m>
+            <!-- page 231 (PDF 237) -->
+            <m>\frac{2\mathrm{SI}^3}{3\mathrm{LI}}</m>.
+            And these by subducting the last from the first, become <m>\frac{4\mathrm{SI}^3}{3\mathrm{LI}}</m>.
+            Therefore the entire force with which the corpuscle P is attracted towards the centre of the sphere is as <m>\frac{\mathrm{SI}^3}{\mathrm{PI}}</m>, that is, reciprocally as <m>\mathrm{PS}^3 \times \mathrm{PI}</m><!-- As printed: no full stop before "Q.E.I." -->
+            Q.E.I.
+        </p>
+    </example>
+
+    <!-- Original: unnumbered diagram, page 230 (PDF 236), set at the left of the three areas of Example 3 -->
+    <figure xml:id="ch14-figure-14">
+        <caption/>
+        <image source="ch14-figure-14" width="48%">
+            <description>
+                <p>
+                    A circle about the centre S, with its axis drawn horizontally from B on the right through D, S, I and A, and produced to the left through L to the point P outside the circle.
+                    Two right lines run from P to the top of the circle: PH touches the circle at H, and PE meets it at E.
+                    The perpendicular HI falls from H on the axis, and the perpendicular ED falls from E to D and is produced below the axis to N; right lines join H and E to S.
+                    Below the axis a curve line runs from A down through N and up to B.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        By the same method one may determine the attraction of a corpuscle situate within the sphere, but more expeditiously by <xref ref="ch14-proposition-82" text="custom">the following Theorem</xref>.
+    </p>
+
+    <!-- Original: Proposition LXXXII. Theorem XLI. -->
+    <proposition xml:id="ch14-proposition-82">
+        <title>Theorem XLI</title>
+        <statement>
+            <p>
+                In a sphere described about the centre S with the interval SA, if there be taken SI, SA, SP continually proportional; I say, that the attraction of a corpuscle within the sphere in any place I is to its attraction without the sphere in the place P in a ratio compounded of the subduplicate ratio of IS, PS, the distances from the centre, and the subduplicate ratio of the centripetal forces tending to the centre in those places P and I.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 231 (PDF 237), set at the right of the text -->
+    <figure xml:id="ch14-figure-15">
+        <caption/>
+        <image source="ch14-figure-15" width="46%">
+            <description>
+                <p>
+                    A circle about the centre S, with its axis drawn horizontally from B on the right through D, S, I and A, and produced to the left to the point P outside the circle; the corpuscle in I, inside the circle, is drawn as a dot.
+                    A right line runs from P to the point E at the top of the circle, and right lines join E to I and to S.
+                    The perpendicular ED falls from E to D and is produced below the axis to N; below the axis a curve line runs from A down through N and up to B.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        As if the centripetal forces of the particles of the sphere be reciprocally as the distances of the corpuscle attracted by them; the force with which the corpuscle situate in I is attracted by the entire sphere will be to the force with which it is attracted in P in a ratio compounded of the subduplicate ratio of the distance SI to the distance SP, and the subduplicate ratio of the centripetal force in the place I arising from any particle in the centre to the centripetal force in the place P arising from the same particle in the centre; that is, in the subduplicate ratio of the distances SI, SP to each other reciprocally.
+        These two subduplicate ratios compose the ratio of equality, and therefore the attractions in I and P produced by the whole sphere are equal.
+        By the like calculation, if the forces of the particles of the sphere are reciprocally in a duplicate ratio of the distances, it will be found that the attraction in I is to the attraction in P as the distance SP to the semi-diameter SA of the sphere.
+        If those forces are reciprocally in a triplicate ratio of the distances, the attractions in I and P will be to each other as <m>\mathrm{SP}^2</m> to <m>\mathrm{SA}^2</m>; if in a quadruplicate ratio, as <m>\mathrm{SP}^3</m> to <m>\mathrm{SA}^3</m>.
+        Therefore since the attraction in P was found in this last case to be reciprocally as <m>\mathrm{PS}^3 \times \mathrm{PI}</m>, the attraction in I will be reciprocally as <m>\mathrm{SA}^3 \times \mathrm{PI}</m>, that is, because <m>\mathrm{SA}^3</m> is given reciprocally as PI.
+        And the progression is the same <foreign xml:lang="la">in infinitum</foreign>.
+        The demonstration of this Theorem is as follows:
+    </p>
+
+    <p>
+        The things remaining as above constructed, and a corpuscle being in any
+        <!-- page 232 (PDF 238) -->
+        place P, the ordinate DN was found to be as <m>\frac{\mathrm{DE}^2 \times \mathrm{PS}}{\mathrm{PE} \times \mathrm{V}}</m>.
+        Therefore if IE be drawn, that ordinate for any other place of the corpuscle, as I, will become (<foreign xml:lang="la">mutatis mutandis</foreign>) as <m>\frac{\mathrm{DE}^2 \times \mathrm{IS}}{\mathrm{IE} \times \mathrm{V}}</m>.
+        Suppose the centripetal forces<!-- A blot stands between "centripetal" and "forces". --> flowing from any point of the sphere, as E, to be to each other at the distances IE and PE as <m>\mathrm{PE}^n</m> to <m>\mathrm{IE}^n</m> (where the number <m>n</m> denotes the index of the powers of PE and IE), and those ordinates will become as <m>\frac{\mathrm{DE}^2 \times \mathrm{PS}}{\mathrm{PE} \times \mathrm{PE}^n}</m> and <m>\frac{\mathrm{DE}^2 \times \mathrm{IS}}{\mathrm{IE} \times \mathrm{IE}^n}</m> whose ratio to each other is as <m>\mathrm{PS} \times \mathrm{IE} \times \mathrm{IE}^n</m> to <m>\mathrm{IS} \times \mathrm{PE} \times \mathrm{PE}^n</m>.
+        Because SI, SE, SP are in continued proportion, the triangles SPE, SEI are alike; and thence IE is to PE as IS to SE or SA.
+        For the ratio of IE to PE write the ratio of IS to SA; and the ratio of the ordinates becomes that of <m>\mathrm{PS} \times \mathrm{IE}^n</m> to <m>\mathrm{SA} \times \mathrm{PE}^n</m>.
+        But the ratio of PS to SA is subduplicate of that of the distances PS, SI; and the ratio of <m>\mathrm{IE}^n</m> to <m>\mathrm{PE}^n</m> (because IE is to PE as IS to SA) is subduplicate of that of the forces at the distances PS, IS.
+        Therefore the ordinates, and consequently the areas which the ordinates describe, and the attractions proportional to them, are in a ratio compounded of those subduplicate ratios.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Proposition LXXXIII. Problem XLII. -->
+    <proposition xml:id="ch14-proposition-83">
+        <title>Problem XLII</title>
+        <statement>
+            <p>
+                To find the force with which a corpuscle placed in the centre of a sphere is attracted towards any segment of that sphere whatsoever.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 232 (PDF 238), set at the left of the text -->
+    <figure xml:id="ch14-figure-16">
+        <caption/>
+        <image source="ch14-figure-16" width="26%">
+            <description>
+                <p>
+                    The segment RBSD of a sphere whose centre is the body P.
+                    A vertical right line, the edge of the plane RDS, runs from R at the top through E, D and G to S at the bottom; a horizontal line runs from P on the left through D and F to B.
+                    The arc RBS, of the sphere, bulges to the right from R through B to S; inside it the arc EFG, of the sphærical superficies about P, runs from E through F to G.
+                    A curve runs from D down to the right through N to I; the perpendicular FN falls from F to N, and a short vertical line from B to I.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let P be a body in the centre of that sphere and RBSD a segment thereof contained under the plane RDS, and the sphærical superficies RBS.
+        Let DB be cut in F by a sphærical superficies EFG described from the centre P, and let the segment be divided into the parts BREFGS, FEDG.
+        Let us suppose that segment to be not a purely mathematical but a physical superficies, having some, but a perfectly inconsiderable thickness.
+        Let that thickness be called O, and (by what <em>Archimedes</em> has demonstrated) that superficies will be as <m>\mathrm{PF} \times \mathrm{DF} \times \mathrm{O}</m>.
+        Let us suppose besides the attractive forces of the particles of the sphere to be reciprocally as that power of the distances, of which <m>n</m> is index; and the force with which the superficies EFG attracts the body P will be (by <xref ref="ch14-proposition-79" text="custom">Prop. LXXIX</xref>) as <m>\frac{\mathrm{DE}^2 \times \mathrm{O}}{\mathrm{PF}^n}</m>, that is, as <m>\frac{2\mathrm{DF} \times \mathrm{O}}{\mathrm{PF}^{n-1}} - \frac{\mathrm{DF}^2 \times \mathrm{O}}{\mathrm{PF}^n}</m><!-- The exponent n - 1 is set with n and 1 raised and the minus sign on the line. -->.
+        Let the perpendicular FN drawn into
+        <!-- page 233 (PDF 239) -->
+        O be proportional to this quantity; and the curvilinear area BDI, which the ordinate FN, drawn through the length DB with a continued motion will describe, will be as the whole force with which the whole segment RBSD attracts the body P.
+        Q.E.I.
+    </p>
+
+    <!-- Original: Proposition LXXXIV. Problem XLIII. -->
+    <proposition xml:id="ch14-proposition-84">
+        <title>Problem XLIII</title>
+        <statement>
+            <p>
+                To find the force with which a corpuscle, placed without the centre of a sphere in the axis of any segment, is attracted by that segment.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 233 (PDF 239), set at the right of the text -->
+    <figure xml:id="ch14-figure-17">
+        <caption/>
+        <image source="ch14-figure-17" width="36%">
+            <description>
+                <p>
+                    A circle with its axis ADB drawn horizontally and produced to the left to the body P outside the circle; the centre of the circle is marked by a short tick between A and D.
+                    The vertical chord EK, the base of the segment EBK, crosses the axis at D.
+                    An arc about P, the sphærical superficies EFK, runs from E through F, on the axis between D and B, to K.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let the body P placed in the axis ADB of the segment EBK be attracted by that segment.
+        About the centre P, with the interval PE, let the sphærical superficies EFK be described; and let it divide the segment into two parts EBKFE and EFKDE.
+        Find the force of the first of those parts by <xref ref="ch14-proposition-81" text="custom">Prop. LXXXI</xref>, and the force of the latter part by <xref ref="ch14-proposition-83" text="custom">Prop. LXXXIII</xref>, and the sum of the forces will be the force of the whole segment EBKDE.
+        Q.E.I.
+    </p>
+
+    <!-- Original: Scholium (unnumbered) -->
+    <remark xml:id="ch14-scholium-3">
+        <title>Scholium</title>
+        <p>
+            The attractions of sphærical bodies being now explained, it comes next in order to treat of the laws of attraction in other bodies consisting in like manner of attractive particles; but to treat of them particularly is not necessary to my design.
+            It will be sufficient to subjoin some general propositions relating to the forces of such bodies, and the motions thence arising, because the knowledge of these will be of some little use in philosophical inquiries.
+        </p>
+    </remark>
 </chapter>

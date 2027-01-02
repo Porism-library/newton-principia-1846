@@ -1,0 +1,73 @@
+entry: ch14
+decisions:
+  - pdf_page: 232
+    where: "Lemma XXIX, statement"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'evanscent'
+    corrected: 'evanescent'
+    prints: '"evanscent"'
+    means: '"evanescent"'
+    note: "the page clearly prints evanscent; the same word is spelled evanescent later in the line"
+  - pdf_page: 234
+    where: "Prop. LXXX, Cor. 3"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'attraeted'
+    corrected: 'attracted'
+    prints: '"attraeted"'
+    means: '"attracted"'
+    note: "the 300 dpi zoom shows an e with its bar after attra, unlike the c of corpuscle on the same line"
+  - pdf_page: 235
+    where: "Prop. LXXXI, Example 1, \"leaves the area SL × AB\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["E", "B"]
+    note: "The page prints SL × AB with a badly printed B. In the full-size photograph the letter has a closed upper bowl, like the B in 'ALB' and in 'But' on the same page. No E has one. Only its lower bowl is faint. The transcription's AE was a misreading and now says AB; the reading mark and its reader note are removed. The mathematics agrees (2SL × AB − SL × AB = SL × AB, and the next sentence subtracts from 'the area SL × AB'), but the reading rests on the letter's shape. This agrees with the second reviewer, who read a damaged B. The first reviewer took it for an E at 300 dpi, a misreading of the faint lower half. The book is right, so this is no misprint."
+  - pdf_page: 236
+    where: "Prop. LXXXI, Example 2, \"into th length AB\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'three parts into th'
+    corrected: 'three parts into the'
+    prints: '"th"'
+    means: '"the"'
+    note: "the line ends 'into th' with no e; the next line begins 'length'"
+  - pdf_page: 236
+    where: "Prop. LXXXI, Example 2, construction"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'hyberbolic'
+    corrected: 'hyperbolic'
+    prints: '"hyberbolic"'
+    means: '"hyperbolic"'
+    note: "the page clearly prints hyberbolic"
+  - pdf_page: 236
+    where: "Prop. LXXXI, Example 3, \"then √(2PS + LD) for PE\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\sqrt{2\mathrm{PS} + \mathrm{LD}}'
+    corrected: '\sqrt{2\mathrm{PS} \times \mathrm{LD}}'
+    prints: '$2\mathrm{PS} + \mathrm{LD}$ under the radical'
+    means: '$2\mathrm{PS} \times \mathrm{LD}$'
+    reason: '$\mathrm{PE}$ is the mean proportional between $\mathrm{PS}$ and $2\mathrm{LD}$, as the demonstration and Examples 1 and 2 state, and the expression for $\mathrm{DN}$ that follows is computed from this.'
+    note: "the zoom shows a clear plus; PE² = PS × 2LD (PDF 235, and '2PS × LD for PE²' in Examples 1 and 2), and the DN that follows comes out only with ×"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All six findings are slips of the original, confirmed on the page: four misspellings (evanscent, attraeted, th, hyberbolic), AE for AB in Example 1, and + for × under the radical in Example 3. Each is marked CORRECTED 1-6 and its 'As printed' comment removed. The text is otherwise unchanged; the punctuation 'As printed' comments stay, since missing punctuation is not a slip."
