@@ -1,0 +1,27 @@
+entry: ch28
+decisions:
+  - pdf_page: 395
+    where: "Phænomenon V, first word of the statement"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Then'
+    corrected: 'That'
+    prints: '"Then"'
+    means: '"That"'
+    reason: 'The later clause "but that the areas ..." and every other Phænomenon begin with "That".'
+    note: "the page image clearly prints \"Then the primary planets\"; the parallel \"but that\" clause and Phænomena I-IV and VI all open with \"That\""
+  - pdf_page: 395
+    where: "Phænomenon V, paragraph after the statement, \"This a noted proposition\""
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'This a'
+    corrected: 'This is a'
+    prints: 'no "is" between "This" and "a"'
+    reason: 'The sentence has no verb without it.'
+    note: "the page image clearly prints \"This a noted proposition\"; the verb \"is\" was dropped by the printer Left as printed: the decision does not say what the note should give."
+summary: "The reviewer found no transcription errors; both findings are slips of the original on PDF 395 (\"Then\" for \"That\", \"This a\" for \"This is a\"), confirmed on the page image and passed on as misprint corrections 1 and 2 in place of the old as-printed comments."
