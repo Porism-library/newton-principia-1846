@@ -314,7 +314,7 @@
     </figure>
 
     <p>
-        For since AK is as the resistance, that is, as <m>\mathrm{AP}^2 \times 2\mathrm{BAP}</m><!-- As printed: "×" between "AP²" and "2BAP"; "+" is meant, as in "AP² + 2BAP" in the same line. -->; assume any given quantity Z, and put AK equal to <m>\frac{\mathrm{AP}^2 + 2\mathrm{BAP}}{\mathrm{Z}}</m>; then (by <xref ref="ch18-lemma-2" text="custom">Lem. II of this Book</xref>)
+        For since AK is as the resistance, that is, as <m>\mathrm{AP}^2 + 2\mathrm{BAP}</m><fn xml:id="ch19-corrected-1">The original prints <m>\mathrm{AP}^2 \times 2\mathrm{BAP}</m>, an apparent misprint for <m>\mathrm{AP}^2 + 2\mathrm{BAP}</m>. The resistance is taken as the sum of these two parts throughout Props. XIII and XIV, and in the same sentence AK, which is as the resistance, is put equal to <m>(\mathrm{AP}^2 + 2\mathrm{BAP})/\mathrm{Z}</m>.</fn>; assume any given quantity Z, and put AK equal to <m>\frac{\mathrm{AP}^2 + 2\mathrm{BAP}}{\mathrm{Z}}</m>; then (by <xref ref="ch18-lemma-2" text="custom">Lem. II of this Book</xref>)
         <!-- page 284 (PDF 290): the page turns between "Lem." and "II of this Book)" -->
         the moment KL of AK will be equal to <m>\frac{2\mathrm{APQ} + 2\mathrm{BA} \times \mathrm{PQ}}{\mathrm{Z}}</m> or <m>\frac{2\mathrm{BPQ}}{\mathrm{Z}}</m>, and the moment KLON of the area <m>\mathrm{A}b\mathrm{NK}</m> will be equal to <m>\frac{2\mathrm{BPQ} \times \mathrm{LO}}{\mathrm{Z}}</m> or <m>\frac{\mathrm{BPQ} \times \mathrm{BD}^3}{2\mathrm{Z} \times \mathrm{CK} \times \mathrm{AB}}</m>.
     </p>
