@@ -1,8 +1,422 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. Of the motions of bodies which are resisted partly in the ratio of the velocities, and partly in the duplicate of the same ratio -->
 <chapter xml:id="ch19" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 279 (PDF 285): the section begins at the head of the page -->
+    <!-- Original: Section III (printed "SECTION III."; the title is printed in italic, with a final full stop) -->
     <title>Of the motions of bodies which are resisted partly in the ratio of the velocities, and partly in the duplicate of the same ratio</title>
+
+    <!-- Original: Proposition XI. Theorem VIII. -->
+    <proposition xml:id="ch19-proposition-11">
+        <title>Theorem VIII</title>
+        <statement>
+            <p>
+                If a body be resisted partly in the ratio and partly in the duplicate ratio of its velocity, and moves in a similar medium by its innate force only; and the times be taken in arithmetical progression; then quantities reciprocally proportional to the velocities, increased by a certain given quantity, will be in geometrical progression.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 279 (PDF 285), set at the right of the text -->
+    <figure xml:id="ch19-figure-1">
+        <caption/>
+        <image source="ch19-figure-1" width="31%">
+            <description>
+                <p>
+                    Two rectangular asymptotes: a vertical line from H down to C, and a horizontal line from C through G, A, D and <m>d</m>.
+                    A hyperbola comes down from near H through B and E to <m>e</m>.
+                    Perpendiculars rise from A to B and from D to E; the one at D is continued below the asymptote to F.
+                    A dotted perpendicular rises from <m>d</m> to <m>e</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
     <p>
-        Not yet transcribed (printed pages 279-286).
+        With the centre C, and the rectangular asymptotes <m>\mathrm{CAD}d</m><!-- The C of "CADd" is broken on the page. --> and CH, describe an hyperbola <m>\mathrm{BE}e</m>, and let AB, DE, <m>de</m>, be parallel to the asymptote CH.
+        In the asymptote CD let A, G be given points; and if the time be expounded by the hyperbolic area ABED uniformly increasing, I say, that the velocity may be expressed by the length DF, whose reciprocal GD, together with the given line CG, compose the length CD increasing in a geometrical progression.
     </p>
+
+    <p>
+        For let the areola <m>\mathrm{DE}ed</m> be the least given increment of the time, and <m>\mathrm{D}d</m> will be reciprocally as DE, and therefore directly as CD.
+        Therefore the decrement of <m>\frac{1}{\mathrm{GD}}</m>, which (by <xref ref="ch18-lemma-2" text="custom">Lem. II, Book II</xref>) is <m>\frac{\mathrm{D}d}{\mathrm{GD}^2}</m>, will be also as <m>\frac{\mathrm{CD}}{\mathrm{GD}^2}</m> or <m>\frac{\mathrm{CG} + \mathrm{GD}}{\mathrm{GD}^2}</m><!-- A short detached dash stands after this fraction, at the height of the fraction bar, before the comma: a stray piece of rule, left out. -->, that is, as <m>\frac{1}{\mathrm{GD}} + \frac{\mathrm{CG}}{\mathrm{GD}^2}</m>.
+        Therefore the time ABED uniformly increasing by the addition of the given particles <m>\mathrm{ED}de</m>, it follows that <m>\frac{1}{\mathrm{GD}}</m> decreases in the same ratio with the velocity.
+        For the decrement of the velocity is as the resistance, that is (by the supposition), as the sum of two quantities, whereof one is as the velocity, and the other as the square of the velocity; and the decrement of <m>\frac{1}{\mathrm{GD}}</m> is as the sum of the quantities <m>\frac{1}{\mathrm{GD}}</m> and <m>\frac{\mathrm{CG}}{\mathrm{GD}^2}</m>, whereof the first is <m>\frac{1}{\mathrm{GD}}</m> itself, and the last <m>\frac{\mathrm{CG}}{\mathrm{GD}^2}</m> is as <m>\frac{1}{\mathrm{GD}^2}</m>: therefore <m>\frac{1}{\mathrm{GD}}</m> is as the velocity, the decrements of both being analogous.
+        And if the quantity GD reciprocally proportional to <m>\frac{1}{\mathrm{GD}}</m>, be augmented by the given quantity CG; the sum CD, the time ABED uniformly increasing, will increase in<!-- The i of "in" has barely printed. --> a geometrical progression.
+        Q.E.D.
+    </p>
+
+    <!-- page 280 (PDF 286) -->
+    <!-- Original: Cor. 1 (of Proposition XI) -->
+    <corollary xml:id="ch19-proposition-11-corollary-1">
+        <statement>
+            <p>
+                Therefore, if, having the points A and G given, the time be expounded by the hyperbolic area ABED, the velocity may be expounded by <m>\frac{1}{\mathrm{GD}}</m> the reciprocal of GD.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition XI) -->
+    <corollary xml:id="ch19-proposition-11-corollary-2">
+        <statement>
+            <p>
+                And by taking GA to GD as the reciprocal of the velocity at the beginning to the reciprocal of the velocity at the end of any time ABED, the point G will be found.
+                And that point being found the velocity may be found from any other time given.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition XII. Theorem IX. -->
+    <proposition xml:id="ch19-proposition-12">
+        <title>Theorem IX</title>
+        <statement>
+            <p>
+                The same things being supposed, I say, that if the spaces described are taken in arithmetical progression, the velocities augmented by a certain given quantity will be in geometrical progression.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 280 (PDF 286), set at the left of the text -->
+    <figure xml:id="ch19-figure-2">
+        <caption/>
+        <image source="ch19-figure-2" width="37%">
+            <description>
+                <p>
+                    Two rectangular asymptotes: a vertical line from H down to C, and a horizontal line from C through G, A, D, <m>d</m> and R.
+                    A dashed hyperbola comes down from near H through B, E and <m>e</m> to S.
+                    Perpendiculars rise from A to B, from D to E, from <m>d</m> to <m>e</m> (dotted), and from R to S.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In the asymptote CD let there be given the point R, and, erecting the perpendicular RS meeting the hyperbola in S, let the space described be expounded by the hyperbolic area RSED; and the velocity will be as the length GD, which, together with the given line CG, composes a length CD decreasing in a geometrical progression, while the space RSED increases in an arithmetical progression.
+    </p>
+
+    <p>
+        For, because the increment<!-- The m of "increment" is broken on the page. --> <m>\mathrm{ED}de</m> of the space is given, the lineola <m>\mathrm{D}d</m>, which is the decrement of GD, will be reciprocally as ED, and therefore directly as CD; that is, as the sum of the same GD and the given length CG.
+        But the decrement of the velocity, in a time reciprocally proportional thereto, in which the given particle of space <m>\mathrm{D}de\mathrm{E}</m> is described, is as the resistance and the time conjunctly, that is, directly as the sum of<!-- The f of "of" is broken on the page and looks like a t. --> two quantities, whereof one is as the velocity, the other as the square of the velocity, and inversely as the velocity<!-- The o of "velocity" is broken on the page. -->; and therefore directly as the sum of two quantities, one of which is given, the other is as the velocity.
+        Therefore the decrement both of the velocity and the line GD is as a given quantity and a decreasing quantity conjunctly; and, because the decrements are analogous, the decreasing quantities will always be analogous; viz., the velocity, and the line GD.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. 1 (of Proposition XII) -->
+    <corollary xml:id="ch19-proposition-12-corollary-1">
+        <statement>
+            <p>
+                If the velocity be expounded by the length GD, the space described will be as the hyperbolic area DESR.<!-- The S of "DESR" is broken on the page and looks like an 8. -->
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2 (of Proposition XII) -->
+    <corollary xml:id="ch19-proposition-12-corollary-2">
+        <statement>
+            <p>
+                And if the point R<!-- UNREADABLE: PDF page 286, the letter after "the point" has not printed (only a speck shows); supplied as R, which "taking GR to GD" in the same sentence requires. --> be assumed any how, the point G will be found, by taking GR to GD as the velocity at the beginning to the velocity after any space RSED is described.
+                The point G being given, the space is given from the given velocity: and the contrary.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 3 (of Proposition XII; printed "Cor. 3." with the r broken) -->
+    <corollary xml:id="ch19-proposition-12-corollary-3">
+        <statement>
+            <p>
+                Whence since (by <xref ref="ch19-proposition-11" text="custom">Prop. XI</xref>) the velocity is given from the given
+                <!-- page 281 (PDF 287) -->
+                time, and (by this Prop.) the space is given from the given velocity; the space will be given from the given time: and the contrary.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition XIII. Theorem X. -->
+    <proposition xml:id="ch19-proposition-13">
+        <title>Theorem X</title>
+        <statement>
+            <p>
+                Supposing that a body attracted downwards by an uniform gravity ascends or descends in a right line; and that the same is resisted partly in the ratio of its velocity, and partly in the duplicate ratio thereof: I say, that, if right lines parallel to the diameters of a circle and an hyperbola be drawn through the ends of the conjugate diameters, and the velocities be as some segments of those parallels drawn from a given point, the times will be as the sectors of the areas cut off by right lines drawn from the centre to the ends of the segments; and the contrary.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered diagram, page 281 (PDF 287), set at the right of the text -->
+    <figure xml:id="ch19-figure-3">
+        <caption/>
+        <image source="ch19-figure-3" width="29%">
+            <description>
+                <p>
+                    A quadrant of a circle with centre D: the radius DB runs up from D to B, the radius DF runs right from D to F, and the arc runs from B through E and T down to F.
+                    The line BAP runs right from B, parallel to DF, with A, Q and P on it.
+                    Straight lines run from D to A, cutting the arc in E, and from D to Q and to P, crossing at V and T near the arc.
+                    A dotted arc through <m>t</m> runs outside the quadrant, from near A down to F.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Case 1 (printed in small capitals, "Case 1.") -->
+    <paragraphs xml:id="ch19-proposition-13-case-1">
+        <title>Case 1</title>
+        <p>
+            Suppose first that the body is ascending, and from the centre D, with any semi-diameter DB, describe a quadrant BETF of a circle, and through the end B of the semi-diameter DB draw the indefinite line BAP, parallel to the semi-diameter DF.
+            In that line let there be given the point A, and take the segment AP proportional to the velocity.
+            And since one part of the resistance is as the velocity, and another part as the square of the velocity, let the whole resistance be as <m>\mathrm{AP}^2 + 2\mathrm{BAP}</m>.
+            Join DA, DP, cutting the circle in E and T, and let the gravity be expounded by <m>\mathrm{DA}^2</m>, so that the gravity shall be to the resistance in P as <m>\mathrm{DA}^2</m> to <m>\mathrm{AP}^2 + 2\mathrm{BAP}</m>; and the time of the whole ascent will be as the sector EDT of the circle.
+        </p>
+        <p>
+            For draw DVQ, cutting off the moment PQ of the velocity AP, and the moment DTV of the sector DET answering to a given moment of time; and that decrement PQ of the velocity will be as the sum of the forces of gravity <m>\mathrm{DA}^2</m> and of resistance <m>\mathrm{AP}^2 + 2\mathrm{BAP}</m>, that is (by Prop. XII,<!-- The comma after "XII" is faint, at the end of the line. --> Book II, <pubtitle>Elem.</pubtitle>), as <m>\mathrm{DP}^2</m>.
+            Then the area DPQ, which is proportional to PQ, is as <m>\mathrm{DP}^2</m>, and the area DTV, which is to the area DPQ as <m>\mathrm{DT}^2</m> to <m>\mathrm{DP}^2</m>, is as the given quantity <m>\mathrm{DT}^2</m>.
+            Therefore the area EDT decreases uniformly according to the rate of the future time, by subduction of given particles DTV, and is therefore proportional to the time of the whole ascent.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered diagram, page 281 (PDF 287), set at the right of the text -->
+    <figure xml:id="ch19-figure-4">
+        <caption/>
+        <image source="ch19-figure-4" width="44%">
+            <description>
+                <p>
+                    A rectangle with D at its lower left corner and B at its upper left; its top side runs right from B through A to Q and P, and its bottom side runs right from D through F and G.
+                    Straight lines run up from D to A, continued to E, and from D to Q and to P, crossing at V and T.
+                    A hyperbola rises from F through <m>t</m> and T to E, and a dotted curve rises from near F through <m>u</m> towards A.
+                    A perpendicular rises from G to T.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Case 2 (printed in small capitals, "Case 2.") -->
+    <paragraphs xml:id="ch19-proposition-13-case-2">
+        <title>Case 2</title>
+        <p>
+            If the velocity in the ascent of the body be expounded by the length AP as before, and the resistance be made as <m>\mathrm{AP}^2 + 2\mathrm{BAP}</m>, and if the force of gravity be less than can be expressed by <m>\mathrm{DA}^2</m>; take BD of such a length, that <m>\mathrm{AB}^2 - \mathrm{BD}^2</m> may be proportional to the gravity, and let DF be perpendicular and equal
+            <!-- page 282 (PDF 288) -->
+            to DB, and through the vertex F describe the hyperbola FTVE, whose conjugate semi-diameters are DB and DF, and which cuts DA in E, and DP, DQ in T and V; and the time of the whole ascent will be as the hyperbolic sector TDE.
+        </p>
+        <p>
+            For the decrement PQ of the velocity, produced in a given particle of time, is as the sum of the resistance <m>\mathrm{AP}^2 + 2\mathrm{BAP}</m> and of the gravity <m>\mathrm{AB}^2 - \mathrm{BD}^2</m>, that is, as <m>\mathrm{BP}^2 - \mathrm{BD}^2</m>.
+            But the area DTV is to the area DPQ as <m>\mathrm{DT}^2</m> to <m>\mathrm{DP}^2</m>; and, therefore, if GT be drawn perpendicular to DF,<!-- The comma after "DF" is broken on the page and shows as a full stop. --> as <m>\mathrm{GT}^2</m> or <m>\mathrm{GD}^2 - \mathrm{DF}^2</m> to <m>\mathrm{BD}^2</m>, and as <m>\mathrm{GD}^2</m> to <m>\mathrm{BP}^2</m>, and, by division, as <m>\mathrm{DF}^2</m> to <m>\mathrm{BP}^2 - \mathrm{BD}^2</m>.
+            Therefore since the area DPQ is as PQ, that is, as <m>\mathrm{BP}^2 - \mathrm{BD}^2</m>, the area DTV will be as the given quantity <m>\mathrm{DF}^2</m>.
+            Therefore the area EDT decreases uniformly in each of the equal particles of time, by the subduction of so many given particles DTV, and therefore is proportional to the time.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered diagram, page 282 (PDF 288), set at the left of the text -->
+    <figure xml:id="ch19-figure-5">
+        <caption/>
+        <image source="ch19-figure-5" width="28%">
+            <description>
+                <p>
+                    A vertical line runs up from D through B to G.
+                    A horizontal line runs right from B through A, P and Q, and a shorter one right from G to T.
+                    A rectangular hyperbola rises from B through E and T to V, and a dotted curve rises from near B through <m>t</m>.
+                    Straight lines run up from D through A and E, through P and T, and through Q to V.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Case 3 (printed in small capitals, "Case 3.") -->
+    <paragraphs xml:id="ch19-proposition-13-case-3">
+        <title>Case 3</title>
+        <p>
+            Let AP be the velocity in the descent of the body, and <m>\mathrm{AP}^2 + 2\mathrm{BAP}</m> the force of resistance, and <m>\mathrm{BD}^2 - \mathrm{AB}^2</m> the force of gravity, the angle DBA being a right one.
+            And if with the centre D, and the principal vertex B, there be described a rectangular hyperbola BETV cutting DA, DP, and DQ produced in E, T, and V; the sector DET of this hyperbola will be as the whole time of descent.
+        </p>
+        <p>
+            For the increment PQ of the velocity, and the area DPQ proportional to it, is as the excess of the gravity above the resistance, that is, as <m>\mathrm{BD}^2 - \mathrm{AB}^2 - 2\mathrm{BAP} - \mathrm{AP}^2</m> or <m>\mathrm{BD}^2 - \mathrm{BP}^2</m>.
+            And the area DTV is to the area DPQ as <m>\mathrm{DT}^2</m> to <m>\mathrm{DP}^2</m>; and therefore as <m>\mathrm{GT}^2</m> or <m>\mathrm{GD}^2 - \mathrm{BD}^2</m> to <m>\mathrm{BP}^2</m>, and as <m>\mathrm{GD}^2</m> to <m>\mathrm{BD}^2</m>, and, by division, as <m>\mathrm{BD}^2</m> to <m>\mathrm{BD}^2 - \mathrm{BP}^2</m>.
+            Therefore since the area DPQ is as <m>\mathrm{BD}^2 - \mathrm{BP}^2</m>, the area DTV will be as the given quantity <m>\mathrm{BD}^2</m>.
+            Therefore the area EDT increases uniformly in the several equal particles of time by the addition of as many given particles DTV, and therefore is proportional to the time of the descent.
+            Q.E.D.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Cor. (of Proposition XIII) -->
+    <corollary xml:id="ch19-proposition-13-corollary">
+        <statement>
+            <p>
+                If with the centre D and the semi-diameter DA there be drawn through the vertex A an arc <m>\mathrm{A}t</m> similar to the arc ET, and similarly subtending the angle ADT, the velocity AP will be to the velocity which the body in the time EDT, in a non-resisting space, can lose in its ascent, or acquire in its descent, as the area of the triangle DAP to the area of the sector <m>\mathrm{DA}t</m>; and therefore is given from the time given.
+                For the velocity in a non-resisting medium is proportional to the time, and therefore to this sector; in a resisting medium, it is as the triangle; and in both mediums, where it is least, it approaches to the ratio of equality, as the sector and triangle do<!-- As printed: no full stop after "do", at the end of the paragraph and the page. -->
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- page 283 (PDF 289) -->
+    <!-- Original: Scholium (unnumbered; after Proposition XIII) -->
+    <remark xml:id="ch19-scholium-1">
+        <title>Scholium</title>
+        <p>
+            One may demonstrate also that case in the ascent of the body, where the force of gravity is less than can be expressed by <m>\mathrm{DA}^2</m> or <m>\mathrm{AB}^2 + \mathrm{BD}^2</m>, and greater than can be expressed by <m>\mathrm{AB}^2 - \mathrm{DB}^2</m>, and must be expressed by <m>\mathrm{AB}^2</m>.
+            But I hasten to other things.<!-- The full stop is faint. -->
+        </p>
+    </remark>
+
+    <!-- Original: Proposition XIV. Theorem XI. -->
+    <proposition xml:id="ch19-proposition-14">
+        <title>Theorem XI</title>
+        <statement>
+            <p>
+                The same things being supposed, I say, that the space described in the ascent or descent is as the difference of the area by which the time is expressed, and of some other area which is augmented or diminished in an arithmetical progression; if the forces compounded of the resistance and the gravity be taken in a geometrical progression.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Take AC (in these three figures) proportional to the gravity, and AK to the resistance; but take them on the same side of the point A, if the body is descending, otherwise on the contrary.
+        Erect <m>\mathrm{A}b</m>, which make to DB as <m>\mathrm{DB}^2</m> to 4BAC: and to the rectangular asymptotes CK, CH, describe the hyperbola <m>b\mathrm{N}</m>; and, erecting KN perpendicular to CK, the area <m>\mathrm{A}b\mathrm{NK}</m> will be augmented or diminished in an arithmetical progression, while the forces CK are taken in a geometrical progression.
+        I say, therefore, that the distance of the body from its greatest altitude is as the excess of the area <m>\mathrm{A}b\mathrm{NK}</m> above the area DET.
+    </p>
+
+    <!-- Original: three unnumbered diagrams, page 283 (PDF 289), set across the page between "if the" and "body is descending" -->
+    <figure xml:id="ch19-figure-6">
+        <caption/>
+        <image source="ch19-figure-6" width="23%">
+            <description>
+                <p>
+                    The first case, with a circle.
+                    A vertical asymptote runs up from C to H, and a horizontal line runs right from C through B, A, L, K, Q and P.
+                    A hyperbola comes down from the top through <m>b</m>, O and N; perpendiculars rise from A to <m>b</m>, from L to O and from K to N.
+                    Below the line, the quadrant of a circle with centre D runs from B through E, V and T down to F, with the radius from D up to B; straight lines run from D to A through E, and from D to Q and to P, crossing at V and T.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch19-figure-7">
+        <caption/>
+        <image source="ch19-figure-7" width="41%">
+            <description>
+                <p>
+                    The second case, with an hyperbola.
+                    A horizontal line runs right from B through C, A, Q, P, L and K; a vertical asymptote rises from C to H, and a perpendicular rises from A to the hyperbola at <m>b</m>.
+                    The hyperbola comes down from near the top through <m>b</m> to O and N, above L and K.
+                    Below the line, a rectangle runs from B down to D and right to F; straight lines run up from D through A to E, and from D to Q and to P, crossing at V and T, and a curve rises from F through T.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch19-figure-8">
+        <caption/>
+        <image source="ch19-figure-8" width="45%">
+            <description>
+                <p>
+                    The third case, the descent.
+                    A vertical asymptote runs up from C to H, and a horizontal line runs right from C through L, K, Q and A to B, with a vertical line from B down to D.
+                    A hyperbola comes down from the upper left through O, N and <m>b</m>, with perpendiculars from L to O and from K to N.
+                    Straight lines run down to D from V through Q, from T through P, and through E and A; a curve runs from B through E up towards V.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For since AK is as the resistance, that is, as <m>\mathrm{AP}^2 \times 2\mathrm{BAP}</m><!-- As printed: "×" between "AP²" and "2BAP"; "+" is meant, as in "AP² + 2BAP" in the same line. -->; assume any given quantity Z, and put AK equal to <m>\frac{\mathrm{AP}^2 + 2\mathrm{BAP}}{\mathrm{Z}}</m>; then (by <xref ref="ch18-lemma-2" text="custom">Lem. II of this Book</xref>)
+        <!-- page 284 (PDF 290): the page turns between "Lem." and "II of this Book)" -->
+        the moment KL of AK will be equal to <m>\frac{2\mathrm{APQ} + 2\mathrm{BA} \times \mathrm{PQ}}{\mathrm{Z}}</m> or <m>\frac{2\mathrm{BPQ}}{\mathrm{Z}}</m>, and the moment KLON of the area <m>\mathrm{A}b\mathrm{NK}</m> will be equal to <m>\frac{2\mathrm{BPQ} \times \mathrm{LO}}{\mathrm{Z}}</m> or <m>\frac{\mathrm{BPQ} \times \mathrm{BD}^3}{2\mathrm{Z} \times \mathrm{CK} \times \mathrm{AB}}</m>.
+    </p>
+
+    <!-- Original: Case 1 (printed in small capitals, "Case 1.") -->
+    <paragraphs xml:id="ch19-proposition-14-case-1">
+        <title>Case 1</title>
+        <p>
+            Now if the body ascends, and the gravity be as <m>\mathrm{AB}^2 + \mathrm{BD}^2</m><!-- As printed: no comma after "BD²", at the end of the line; the exponent is printed heavy. --> BET being a circle, the line AC, which is proportional to the gravity, will be <m>\frac{\mathrm{AB}^2 + \mathrm{BD}^2}{\mathrm{Z}}</m>, and <m>\mathrm{DP}^2</m> or <m>\mathrm{AP}^2 + 2\mathrm{BAP} + \mathrm{AB}^2 + \mathrm{BD}^2</m> will be <m>\mathrm{AK} \times \mathrm{Z} + \mathrm{AC} \times \mathrm{Z}</m> or <m>\mathrm{CK} \times \mathrm{Z}</m>; and therefore the area DTV will be to the area DPQ as <m>\mathrm{DT}^2</m> or <m>\mathrm{DB}^2</m> to <m>\mathrm{CK} \times \mathrm{Z}</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Case 2 (printed in small capitals, "Case 2.") -->
+    <paragraphs xml:id="ch19-proposition-14-case-2">
+        <title>Case 2</title>
+        <p>
+            If the body ascends, and the gravity be as <m>\mathrm{AB}^2 - \mathrm{BD}^2</m>, the line AC will be <m>\frac{\mathrm{AB}^2 - \mathrm{BD}^2}{\mathrm{Z}}</m>, and <m>\mathrm{DT}^2</m> will be to <m>\mathrm{DP}^2</m> as <m>\mathrm{DF}^2</m> or <m>\mathrm{DB}^2</m> to <m>\mathrm{BP}^2 - \mathrm{BD}^2</m> or <m>\mathrm{AP}^2 + 2\mathrm{BAP} + \mathrm{AB}^2 - \mathrm{BD}^2</m>, that is, to <m>\mathrm{AK} \times \mathrm{Z} + \mathrm{AC} \times \mathrm{Z}</m> or <m>\mathrm{CK} \times \mathrm{Z}</m>.
+            And therefore the area DTV will be to the area DPQ as <m>\mathrm{DB}^2</m> to <m>\mathrm{CK} \times \mathrm{Z}</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: the three diagrams of page 283 printed again, page 284 (PDF 290), set across the page between "to AK × Z +" and "AC × Z" -->
+    <figure xml:id="ch19-figure-9">
+        <caption/>
+        <image source="ch19-figure-9" width="24%">
+            <description>
+                <p>
+                    The first diagram of the proposition again, the case of the circle: the asymptotes CH and CP, the hyperbola through <m>b</m>, O and N over A, L and K, and below the line the quadrant with centre D through E, V and T down to F, with the lines from D to A, Q and P.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch19-figure-10">
+        <caption/>
+        <image source="ch19-figure-10" width="40%">
+            <description>
+                <p>
+                    The second diagram of the proposition again, the case of the hyperbola: the line from B through C, A, Q, P, L and K, the hyperbola through <m>b</m>, O and N, and below the line the rectangle from B down to D and across to F, with the lines from D through A to E, and to Q and P, crossing at V and T.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <figure xml:id="ch19-figure-11">
+        <caption/>
+        <image source="ch19-figure-11" width="44%">
+            <description>
+                <p>
+                    The third diagram of the proposition again, the descent: the asymptotes CH and CB, the hyperbola through O, N and <m>b</m> over L and K, and the lines running down from V, T, P, E, Q and A to D below B.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Case 3 (printed in small capitals, "Case 3.") -->
+    <paragraphs xml:id="ch19-proposition-14-case-3">
+        <title>Case 3</title>
+        <p>
+            And by the same reasoning, if the body descends, and therefore the gravity is as <m>\mathrm{BD}^2 - \mathrm{AB}^2</m>, and the line AC becomes equal to <m>\frac{\mathrm{BD}^2 - \mathrm{AB}^2}{\mathrm{Z}}</m>; the area DTV will be to the area DPQ as <m>\mathrm{DB}^2</m> to <m>\mathrm{CK} \times \mathrm{Z}</m>: as above.
+        </p>
+    </paragraphs>
+
+    <p>
+        Since, therefore, these areas are always in this ratio, if for the area
+        <!-- page 285 (PDF 291) -->
+        DTV, by which the moment of the time, always equal to itself, is expressed, there be put any determinate rectangle, as <m>\mathrm{BD} \times m</m>, the area DPQ, that is, <m>\frac{1}{2}\mathrm{BD} \times \mathrm{PQ}</m>, will be to <m>\mathrm{BD} \times m</m> as <m>\mathrm{CK} \times \mathrm{Z}</m> to <m>\mathrm{BD}^2</m>.
+        And thence <m>\mathrm{PQ} \times \mathrm{BD}^3</m> becomes equal to <m>2\mathrm{BD} \times m \times \mathrm{CK} \times \mathrm{Z}</m>, and the moment KLON of the area <m>\mathrm{A}b\mathrm{NK}</m>, found before, becomes <m>\frac{\mathrm{BP} \times \mathrm{BD} \times m}{\mathrm{AB}}</m><!-- Two short dashes stand after this fraction, at the height of the fraction bar, before the full stop: stray pieces of rule, left out. -->.
+        From the area DET subduct its moment DTV or <m>\mathrm{BD} \times m</m>, and there will remain <m>\frac{\mathrm{AP} \times \mathrm{BD} \times m}{\mathrm{AB}}</m>.
+        Therefore the difference of the moments, that is, the moment of the difference of the areas, is equal to <m>\frac{\mathrm{AP} \times \mathrm{BD} \times m}{\mathrm{AB}}</m>; and therefore (because of the given quantity <m>\frac{\mathrm{BD} \times m}{\mathrm{AB}}</m>) as the velocity AP; that is, as the moment of the space which the body describes in its ascent or descent.
+        And therefore the difference of the areas, and that space, increasing or decreasing by proportional moments, and beginning together or vanishing together, are proportional.
+        Q.E.D.
+    </p>
+
+    <!-- Original: Cor. (of Proposition XIV) -->
+    <corollary xml:id="ch19-proposition-14-corollary">
+        <statement>
+            <p>
+                If the length, which arises by applying the area DET to the line BD, be called M; and another length V be taken in that ratio to the length M,<!-- The comma after "M" is broken on the page and shows as a full stop. --> which the line DA has to the line DE; the space which a body, in a resisting medium, describes in its whole ascent or descent, will be to the space which a body, in a non-resisting medium, falling from rest, can describe in the same time, as the difference of the aforesaid areas to <m>\frac{\mathrm{BD} \times \mathrm{V}^2}{\mathrm{AB}}</m>; and therefore is given from the time given.
+                For the space in a non-resisting medium is in a duplicate ratio of the time, or as <m>\mathrm{V}^2</m>; and,<!-- The comma after "and" is broken on the page and shows as a full stop. --> because BD and AB are given, as <m>\frac{\mathrm{BD} \times \mathrm{V}^2}{\mathrm{AB}}</m>.
+                This area is equal to the area <m>\frac{\mathrm{DA}^2 \times \mathrm{BD} \times \mathrm{M}^2}{\mathrm{DE}^2 \times \mathrm{AB}}</m> and the moment of M is <m>m</m>; and therefore the moment of this area is <m>\frac{\mathrm{DA}^2 \times \mathrm{BD} \times 2\mathrm{M} \times m}{\mathrm{DE}^2 \times \mathrm{AB}}</m><!-- A short dash stands after this fraction, at the height of the fraction bar, before the full stop: a stray piece of rule, left out. -->.
+                But this moment is to the moment of the difference of the aforesaid areas DET and <m>\mathrm{A}b\mathrm{NK}</m>, viz., to <m>\frac{\mathrm{AP} \times \mathrm{BD} \times m}{\mathrm{AB}}</m>, as <m>\frac{\mathrm{DA}^2 \times \mathrm{BD} \times \mathrm{M}}{\mathrm{DE}^2}</m> to <m>\frac{1}{2}\mathrm{BD} \times \mathrm{AP}</m>, or as <m>\frac{\mathrm{DA}^2}{\mathrm{DE}^2}</m> into DET to DAP; and, therefore, when the areas DET<!-- The E of "DET" is broken on the page. --> and DAP are least, in the ratio of equality.
+                Therefore the area <m>\frac{\mathrm{BD} \times \mathrm{V}^2}{\mathrm{AB}}</m> and the difference of the areas DET and <m>\mathrm{A}b\mathrm{NK}</m>, when all these areas are least, have equal moments; and are<!-- The a of "are" is broken on the page. --> therefore equal.
+                Therefore since the velocities, and therefore also the spaces<!-- The p of "spaces" is broken on the page. --> in both mediums described together, in the beginning of the descent,<!-- The comma after "descent" is broken on the page and shows as a full stop. --> or the end of the ascent, approach to equality, and therefore are then
+                <!-- page 286 (PDF 292) -->
+                one to another as the area <m>\frac{\mathrm{BD} \times \mathrm{V}^2}{\mathrm{AB}}</m>, and the difference of the areas DET and <m>\mathrm{A}b\mathrm{NK}</m>; and moreover since the space, in a non-resisting medium, is perpetually as <m>\frac{\mathrm{BD} \times \mathrm{V}^2}{\mathrm{AB}}</m>, and the space, in a resisting medium, is perpetually as the difference of the areas DET and <m>\mathrm{A}b\mathrm{NK}</m>; it necessarily follows, that the spaces, in both mediums, described in any equal times, are one to another as that area <m>\frac{\mathrm{BD} \times \mathrm{V}^2}{\mathrm{AB}}</m>, and the difference of the areas DET and <m>\mathrm{A}b\mathrm{NK}</m>.
+                Q.E.D.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Scholium (unnumbered; end of Section III) -->
+    <remark xml:id="ch19-scholium-2">
+        <title>Scholium</title>
+        <p>
+            The resistance of spherical bodies in fluids arises partly from the tenacity, partly from the attrition, and partly from the density of the medium.
+            And that part of the resistance which arises from the density of the fluid is, as I said, in a duplicate ratio of the velocity; the other part, which arises from the tenacity of the fluid, is uniform, or as the moment of the time; and, therefore, we might now proceed to the motion of bodies, which are resisted partly by an uniform force, or in the ratio of the moments of the time, and partly in the duplicate ratio of the velocity.
+            But it is sufficient to have cleared the way to this speculation in <xref ref="ch18-proposition-8" text="custom">Prop. VIII</xref> and <xref ref="ch18-proposition-9" text="custom">IX</xref> foregoing, and their Corollaries.
+            For in those Propositions, instead of the uniform resistance made to an ascending body arising from its gravity, one may substitute the uniform resistance which arises from the tenacity of the medium, when the body moves by its <foreign xml:lang="la">vis insita</foreign> alone; and when the body ascends in a right line, add this uniform resistance to the force of gravity, and subduct it when the body descends in a right line.
+            One might also go on to the motion of bodies which are resisted in part uniformly, in part in the ratio of the velocity, and in part in the duplicate ratio of the same velocity.
+            And I have opened a way to this in <xref ref="ch19-proposition-13" text="custom">Prop. XIII</xref> and <xref ref="ch19-proposition-14" text="custom">XIV</xref> foregoing, in which the uniform resistance arising from the tenacity of the medium may be substituted for the force of gravity, or be compounded with it as before.
+            But I hasten to other things.
+        </p>
+    </remark>
 </chapter>
