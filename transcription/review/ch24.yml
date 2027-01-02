@@ -1,0 +1,56 @@
+entry: ch24
+decisions:
+  - pdf_page: 362
+    where: "Proof of Prop. XLI, \"it will deflect again on each hand and this it will do\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the page leaves a wide space after \"hand\" with no mark; the transcription keeps it with its comment. Missing punctuation is not a slip to correct, and semicolon or comma would both do, so no single correction exists"
+  - pdf_page: 363
+    where: "Cor. of Prop. XLI, second proof, \"into the spaces NO, KL this way and that way\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the page prints no comma after KL, as the file has; an optional comma is not a slip of the original"
+  - pdf_page: 363
+    where: "Prop. XLII, Case 1, \"divided from each other by as / any intermediate valleys\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'by as any'
+    corrected: 'by as many'
+    prints: '"as any"'
+    means: '"as many"'
+    reason: 'An "m" has dropped out at the start of the line, which is indented where the letter should stand.'
+    note: "the zoom shows \"by as\" at the line end and \"any\" set in from the margin on the next line, the space of a dropped m; \"by as any\" makes no sense and only \"as many\" fits"
+  - pdf_page: 369
+    where: "Proof of Prop. XLVII, \"A point, as E, moving acccording to this law\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'acccording'
+    corrected: 'according'
+    prints: '"acccording"'
+    means: '"according"'
+    note: "the page clearly prints three c's; a misspelled word"
+  - pdf_page: 371
+    where: "Statement of Prop. XLVIII, end (\"proportional to its condensation\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the page prints no full stop after \"condensation\", as the file has with its comment; missing punctuation is not a slip that Porism corrects"
+  - pdf_page: 373
+    where: "First line of the page, \"the lineola EG is urged\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the e is broken and looks like c (\"lincola\"); the file already has the right reading \"lineola\", and a comment is not needed"
+summary: "The reviewer found no transcription errors. Two slips of the original go forward for correction (\"by as any\" for \"by as many\" on PDF 363, \"acccording\" on PDF 369). The three findings about missing punctuation and the broken letter in \"lineola\" are rejected."
