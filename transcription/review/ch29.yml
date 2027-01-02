@@ -1,0 +1,170 @@
+entry: ch29
+decisions:
+  - pdf_page: 398
+    pdf_pages: [398, 403, 413, 435, 436, 440]
+    where: "Punctuation kept as printed: PDF 398 'feet. or more accurately'; 403 'granted'; 413 '125 1/2. and 100 to 101'; 435 (PDF 436 foot) 'former sum'; 436 Prop. XXXI statement; 440 'the abbreviation of the time'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The reviewer confirms the transcription is faithful. A full stop for a comma or a missing full stop is punctuation, which the rules for slips of the original leave as printed with no note; the existing comments stay and nothing changes."
+  - pdf_page: 411
+    where: "Prop. XIX, 'that is 57300 Paris toises. M Picart, measuring'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The reviewer found at 300 dpi that the line ends 'toises.  M' with no full stop after the M. The transcription had supplied 'M.' silently. It now reads 'M' as printed, with a comment. A missing full stop is not a slip that gets a correction note."
+  - pdf_page: 411
+    pdf_pages: [411, 412]
+    where: "Prop. XIX, 'was 8 degrees, and 31 / 11 5/6″'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The full-size photograph shows '31' clearly at the end of the line, with no minute mark after it and nothing in the margin. The entry prints '31' as the page does, and a comment now records that the mark is missing. The sense is not in doubt: the difference of latitude is given as 8 degrees, then 31, then 11 5/6 seconds, so the reader takes 31 as minutes. It is kept as printed with no note."
+  - pdf_page: 413
+    where: "Prop. XIX, 'the centrifugal force 1/289 will make the excess of the height in the leg ACca only 1/289 part'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'leg <m>\mathrm{AC}ca</m> only <m>\frac{1}{289}</m>'
+    corrected: 'leg <m>\mathrm{AC}ca</m> only <m>\frac{1}{229}</m>'
+    prints: '$\frac{1}{289}$ for the excess of the height'
+    means: '$\frac{1}{229}$'
+    reason: 'By the rule of proportion stated, $\frac{4}{505} : \frac{1}{100} = \frac{1}{289} : x$ gives $x = \frac{505}{115600}$, about $\frac{1}{229}$. The conclusion "as 230 to 229" in the same sentence, and Proposition XX, use this value.'
+    note: "Zoomed at 600 dpi by the transcriber and confirmed by the reviewer: the page prints 289. Only 229 makes the proportion and the stated conclusion 230 to 229 agree, and nothing later relies on 289 here. The first 1/289 (the centrifugal force) is right and unchanged."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 416
+    where: "Prop. XX, 'And, first of all, in the year 1 72, M. Richer'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'the year 1 72'
+    corrected: 'the year 1672'
+    prints: '"1 72", with a blank for the third figure'
+    means: '"1672"'
+    reason: 'Richer made his observations at Cayenne in 1672; the account goes on in order to Halley in 1677 and Varin in 1682.'
+    note: "The page image shows '1 72' with a blank where the third figure should be. The transcription had supplied 1672 with only an XML comment. The text now prints '1 72' as the page does, and the correction goes through the note mechanism. 1?72 can only be 1672: pendulum clocks date from 1656, and the later voyages follow in order."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 417
+    where: "Prop. XX, list of islands, 'Gaudaloupe'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '<em>Gaudaloupe</em>'
+    corrected: '<em>Guadaloupe</em>'
+    prints: '"Gaudaloupe"'
+    means: '"Guadaloupe"'
+    note: "The page image shows 'Gaudaloupe'. Ten lines above, the same page spells it 'Guadaloupe'. The letters are transposed."
+  - pdf_page: 417
+    where: "Prop. XX, latitudes of the islands, '14° 40′′'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '14^{\circ}\ 40'''''
+    corrected: '14^{\circ}\ 40'''
+    prints: '$14^{\circ}\ 40''''$'
+    means: '$14^{\circ}\ 40''$'
+    reason: 'Every latitude in the list is given in degrees and minutes, and seconds cannot follow degrees directly.'
+    note: "The page image clearly shows a double prime after 40, where every other latitude in the list uses minutes."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 422
+    where: "Prop. XXIV, 'diate time that aproaches nearer'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'aproaches'
+    corrected: 'approaches'
+    prints: '"aproaches"'
+    means: '"approaches"'
+    note: "A misspelled word, confirmed by the transcriber and the reviewer."
+  - pdf_page: 423
+    pdf_pages: [423, 434]
+    where: "Prop. XXIV, 'in any places RT,'; Prop. XXX Cor. 1, 'the perpendiculars PK Mk'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Each is a comma missing between two point labels. That is punctuation, and it stays as printed with its comment and no note. The sense is clear: the next clause names 'R, S, T'."
+  - pdf_page: 428
+    where: "Prop. XXVI, 'the synodical revolution of the moon is finished in 27d. 7h. 43 .'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '27^{\mathrm{d}}.\ 7^{\mathrm{h}}.\ 43</m>'
+    corrected: '27^{\mathrm{d}}.\ 7^{\mathrm{h}}.\ 43''</m>'
+    prints: '$27^{\mathrm{d}}.\ 7^{\mathrm{h}}.\ 43$ with no minute mark'
+    means: '$27^{\mathrm{d}}.\ 7^{\mathrm{h}}.\ 43''$'
+    reason: 'The period is given everywhere else in the book as 27 days, 7 hours, 43 minutes, and the ratio 1080853 to 1000000 in the next sentence is computed from 43 minutes.'
+    note: "The page image shows '43 .' with no prime. The four other places in this entry that give this period all print 43'."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 428
+    where: "Prop. XXVI, 'the moon's synodical period is really 29d. 12h. 44′'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "On the full-size photograph the second figure is a damaged sort: an upright with a short stroke at its top left and no foot serif. The sure 1s on this page and on PDF 441 ('12h.', '341°') have a broad foot, and the 4s have a foot too. The upright stands about 11 px from the stem of the first 4, where the 1 in a sure '41' ('341°', PDF 441, same photograph) stands 8 px from it. A 4 would stand about 9.5 px away. So the print does not decide between a broken 4 and a 1, and no copy a person could be shown is better. The text keeps 44′ on the strength of the mathematics, not of the print: the ratio 1080853 to 1000000 in the same sentence is 29d 12h 44m to 27d 7h 43m (41m gives 1.080777), and PDF 430 prints the period twice as 44′. The reading mark is taken out, and the comment in the entry now says what the page shows."
+  - pdf_page: 437
+    where: "Prop. XXXI, 'if fg was to ce as fy to cY'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: '<m>fy</m>'
+    corrected: '<m>f\mathrm{Y}</m>'
+    prints: '$fy$'
+    means: '$f\mathrm{Y}$'
+    reason: 'The figure has a point Y, where the two tangents meet the axis, and no point y; the same ratio is restated a few lines below as $f\mathrm{Y}$ to $c\mathrm{Y}$.'
+    note: "The page image shows an italic lowercase y. The restatement 'if fg was to ce as fY to cY', and the fraction ce × fY / cY, force Y."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 441
+    where: "Prop. XXXII, 'the area of the semi-circle is to the area of the figure NeFn ... nearly as 795 to 60'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    note: "Full-size photograph. The second number is settled: a worn 6, then the right side of a 0 before the full stop. The page prints 60, which the computation also needs. Still open is the last figure of the first number. It is worn, as are the 7 and the 9 beside it: a detached curved top stroke over a bowl that begins heavy at the upper left and ends in a ball at the lower left, with open space on the right between top and bowl. That open right side is what a 5 shows (compare '55‴' and '53‴' on the same page), where a 3 has its heavy upper curve. But the curved top is more like a 3, although the worn bar of the 7 beside it looks curved too. The computation decides which number is meant, not what is printed: $19^{\\circ}\\,49'\\,3''\\,55'''$ times 60/793 is $1^{\\circ}\\,29'\\,58''$, the motion the page gives next, while 60/795 gives $1^{\\circ}\\,29'\\,44''$. So 793 is meant, and if the page prints 795 it is a misprint. The text keeps 795 for now, with a reading note."
+    reading: 2
+    reader_note: 'The last figure of 795 is worn in the scan and may be a 5 or a 3. The computation that follows requires 793: $19^{\circ}\ 49'' 3'''' 55''''''$ reduced in the ratio 60 to 793 gives the $1^{\circ}\ 29'' 58'''' 2''''''$ stated next.'
+    card:
+      ask: "In the ratio 'nearly as 79_ to 60', is the worn last figure of the first number a 5 or a 3?"
+      place: "Prop. XXXII, p. 435"
+      after: "infinite series nearly as"
+      box: [44, 978, 660, 28]
+      marks: [[533, 983, 12, 18]]
+      compare:
+        - pdf_page: 441
+          box: [44, 1080, 90, 26]
+          marks: [[52, 1083, 10, 16], [62, 1083, 11, 16]]
+          shows: "certainly 5, then certainly 3"
+          place: "p. 435, four lines below"
+        - pdf_page: 441
+          box: [44, 1028, 70, 26]
+          marks: [[52, 1034, 9, 16], [61, 1034, 9, 16]]
+          shows: "certainly 5, twice"
+          place: "p. 435, two lines below"
+      ours: "795 to 60"
+      choices:
+        - "A 5. The page prints 795, a misprint: the text becomes 793, with a note that the original prints 795."
+        - "A 3. The page prints 793: the text becomes 793, with no note."
+      suggest: A
+      why: "The space on the right between the top stroke and the bowl is open, as in the sure 5s; a 3 has a heavy curve there. The computation that follows needs 793 either way."
+    number: 1
+    printed_page: '435'
+    asked: https://github.com/Porism-library/newton-principia-1846/issues/32
+summary: "Ten of the 12 findings led to changes, in 11 decisions, because the PDF 417 finding covers two slips. Eight are slips of the original sent for correction notes, among them 1/289 for 1/229 (PDF 413), the blank year '1 72' (PDF 416), fy for fY (PDF 437) and missing or wrong minute marks. Two are damaged figures read from the arithmetic as questions with reader notes: 44' (PDF 428) and '795 to 60' (PDF 441, where 793 is also possible). One silently added full stop was removed (M Picart, PDF 411). The punctuation-only findings were rejected as settled."
